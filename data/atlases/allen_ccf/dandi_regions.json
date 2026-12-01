@@ -8,7 +8,7 @@
     "dandisets": [
       "000003"
     ],
-    "total_file_count": 6469,
+    "total_file_count": 6438,
     "total_dandiset_count": 38,
     "total_dandisets": [
       "000003",
@@ -352,7 +352,7 @@
     "acronym": "CA1",
     "name": "Field CA1",
     "color_hex_triplet": "7ED04B",
-    "file_count": 2939,
+    "file_count": 2908,
     "dandiset_count": 36,
     "dandisets": [
       "000017",
@@ -392,7 +392,7 @@
       "002047",
       "002096"
     ],
-    "total_file_count": 2939,
+    "total_file_count": 2908,
     "total_dandiset_count": 36,
     "total_dandisets": [
       "000017",
@@ -2027,7 +2027,7 @@
       "001637",
       "001701"
     ],
-    "total_file_count": 8809,
+    "total_file_count": 8778,
     "total_dandiset_count": 39,
     "total_dandisets": [
       "000003",
@@ -11832,7 +11832,7 @@
     "dandisets": [
       "000017"
     ],
-    "total_file_count": 4475,
+    "total_file_count": 4444,
     "total_dandiset_count": 37,
     "total_dandisets": [
       "000017",
@@ -13003,7 +13003,7 @@
     "file_count": 0,
     "dandiset_count": 0,
     "dandisets": [],
-    "total_file_count": 27177,
+    "total_file_count": 27146,
     "total_dandiset_count": 60,
     "total_dandisets": [
       "000003",
@@ -13075,7 +13075,7 @@
     "file_count": 0,
     "dandiset_count": 0,
     "dandisets": [],
-    "total_file_count": 27536,
+    "total_file_count": 27505,
     "total_dandiset_count": 61,
     "total_dandisets": [
       "000003",
@@ -13148,7 +13148,7 @@
     "file_count": 0,
     "dandiset_count": 0,
     "dandisets": [],
-    "total_file_count": 29824,
+    "total_file_count": 29793,
     "total_dandiset_count": 64,
     "total_dandisets": [
       "000003",
@@ -13224,7 +13224,7 @@
     "file_count": 0,
     "dandiset_count": 0,
     "dandisets": [],
-    "total_file_count": 41901,
+    "total_file_count": 41870,
     "total_dandiset_count": 69,
     "total_dandisets": [
       "000003",
@@ -13305,7 +13305,7 @@
     "file_count": 0,
     "dandiset_count": 0,
     "dandisets": [],
-    "total_file_count": 47751,
+    "total_file_count": 47720,
     "total_dandiset_count": 71,
     "total_dandisets": [
       "000003",
