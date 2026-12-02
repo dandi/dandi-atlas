@@ -55,6 +55,7 @@
   "001051": "Large-scale Neuropixels recordings through SHIELD implant during visual change detection task with dynamic gating of engagement",
   "001084": "Targeted micro-fiber arrays for measuring and manipulating localized multi-scale neural dynamics over large, deep brain volumes during behavior",
   "001097": "Encoding of female mating dynamics by a hypothalamic line attractor",
+  "001170": "Mesoscale Two-Photon Calcium Imaging of Population Level Odor Responses from the Mouse Olfactory Bulb",
   "001184": "Brain-wide microstrokes affect the stability of memory circuits in the hippocampus",
   "001191": "Allen Institute Openscope - Loop project",
   "001196": "Allen Institute OpenScope - Vismo",
@@ -102,5 +103,7 @@
   "002030": "One-photon calcium imaging of dorsal CA1 with synchronized behaviour in mice freely exploring a circular open field",
   "002047": "Hippocampal CA1 one-photon calcium imaging and pose-tracked behavior in wild-type and 5xFAD mice across four behavioral paradigms",
   "002050": "Shared and task-specific choice codes coexist across cortical populations",
-  "002096": "Disrupting translation in CA1 pyramidal cells blocks novelty-induced increases in population firing rate while preserving newly formed assemblies"
+  "002096": "Disrupting translation in CA1 pyramidal cells blocks novelty-induced increases in population firing rate while preserving newly formed assemblies",
+  "002100": "Dendrite-wide voltage and Ca2+ imaging reveals structures of dendritic excitations during behavior",
+  "002101": "Targeted cannabinoid receptor knockdown enhances the efficacy of GABAergic inhibition for closed-loop optogenetic seizure control"
 }
