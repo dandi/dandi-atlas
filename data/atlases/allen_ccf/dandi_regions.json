@@ -8,7 +8,7 @@
     "dandisets": [
       "000003"
     ],
-    "total_file_count": 6553,
+    "total_file_count": 6560,
     "total_dandiset_count": 40,
     "total_dandisets": [
       "000003",
@@ -2031,7 +2031,7 @@
       "001637",
       "001701"
     ],
-    "total_file_count": 8893,
+    "total_file_count": 8900,
     "total_dandiset_count": 41,
     "total_dandisets": [
       "000003",
@@ -3887,7 +3887,7 @@
     "acronym": "CA2",
     "name": "Field CA2",
     "color_hex_triplet": "7ED04B",
-    "file_count": 468,
+    "file_count": 475,
     "dandiset_count": 17,
     "dandisets": [
       "000017",
@@ -3908,7 +3908,7 @@
       "001701",
       "002100"
     ],
-    "total_file_count": 468,
+    "total_file_count": 475,
     "total_dandiset_count": 17,
     "total_dandisets": [
       "000017",
@@ -11470,6 +11470,226 @@
       "001637"
     ]
   },
+  "425": {
+    "acronym": "VISpl",
+    "name": "Posterolateral visual area",
+    "color_hex_triplet": "08858C",
+    "file_count": 102,
+    "dandiset_count": 1,
+    "dandisets": [
+      "001701"
+    ],
+    "total_file_count": 304,
+    "total_dandiset_count": 2,
+    "total_dandisets": [
+      "000690",
+      "001701"
+    ]
+  },
+  "543": {
+    "acronym": "ENTm2",
+    "name": "Entorhinal area, medial part, dorsal zone, layer 2",
+    "color_hex_triplet": "32B825",
+    "file_count": 79,
+    "dandiset_count": 3,
+    "dandisets": [
+      "000248",
+      "000690",
+      "001701"
+    ],
+    "total_file_count": 79,
+    "total_dandiset_count": 3,
+    "total_dandisets": [
+      "000248",
+      "000690",
+      "001701"
+    ]
+  },
+  "902": {
+    "acronym": "VISpl5",
+    "name": "Posterolateral visual area, layer 5",
+    "color_hex_triplet": "08858C",
+    "file_count": 81,
+    "dandiset_count": 2,
+    "dandisets": [
+      "000690",
+      "001701"
+    ],
+    "total_file_count": 81,
+    "total_dandiset_count": 2,
+    "total_dandisets": [
+      "000690",
+      "001701"
+    ]
+  },
+  "664": {
+    "acronym": "ENTm3",
+    "name": "Entorhinal area, medial part, dorsal zone, layer 3",
+    "color_hex_triplet": "32B825",
+    "file_count": 124,
+    "dandiset_count": 3,
+    "dandisets": [
+      "000248",
+      "000690",
+      "001701"
+    ],
+    "total_file_count": 124,
+    "total_dandiset_count": 3,
+    "total_dandisets": [
+      "000248",
+      "000690",
+      "001701"
+    ]
+  },
+  "727": {
+    "acronym": "ENTm5",
+    "name": "Entorhinal area, medial part, dorsal zone, layer 5",
+    "color_hex_triplet": "32B825",
+    "file_count": 121,
+    "dandiset_count": 3,
+    "dandisets": [
+      "000248",
+      "000690",
+      "001701"
+    ],
+    "total_file_count": 121,
+    "total_dandiset_count": 3,
+    "total_dandisets": [
+      "000248",
+      "000690",
+      "001701"
+    ]
+  },
+  "743": {
+    "acronym": "ENTm6",
+    "name": "Entorhinal area, medial part, dorsal zone, layer 6",
+    "color_hex_triplet": "32B825",
+    "file_count": 74,
+    "dandiset_count": 3,
+    "dandisets": [
+      "000248",
+      "000690",
+      "001701"
+    ],
+    "total_file_count": 74,
+    "total_dandiset_count": 3,
+    "total_dandisets": [
+      "000248",
+      "000690",
+      "001701"
+    ]
+  },
+  "377": {
+    "acronym": "VISpl6a",
+    "name": "Posterolateral visual area, layer 6a",
+    "color_hex_triplet": "08858C",
+    "file_count": 23,
+    "dandiset_count": 2,
+    "dandisets": [
+      "000690",
+      "001701"
+    ],
+    "total_file_count": 23,
+    "total_dandiset_count": 2,
+    "total_dandisets": [
+      "000690",
+      "001701"
+    ]
+  },
+  "269": {
+    "acronym": "VISpl2/3",
+    "name": "Posterolateral visual area, layer 2/3",
+    "color_hex_triplet": "08858C",
+    "file_count": 38,
+    "dandiset_count": 1,
+    "dandisets": [
+      "001701"
+    ],
+    "total_file_count": 38,
+    "total_dandiset_count": 1,
+    "total_dandisets": [
+      "001701"
+    ]
+  },
+  "869": {
+    "acronym": "VISpl4",
+    "name": "Posterolateral visual area, layer 4",
+    "color_hex_triplet": "08858C",
+    "file_count": 41,
+    "dandiset_count": 2,
+    "dandisets": [
+      "000690",
+      "001701"
+    ],
+    "total_file_count": 41,
+    "total_dandiset_count": 2,
+    "total_dandisets": [
+      "000690",
+      "001701"
+    ]
+  },
+  "750": {
+    "acronym": "VISpl1",
+    "name": "Posterolateral visual area, layer 1",
+    "color_hex_triplet": "08858C",
+    "file_count": 19,
+    "dandiset_count": 1,
+    "dandisets": [
+      "001701"
+    ],
+    "total_file_count": 19,
+    "total_dandiset_count": 1,
+    "total_dandisets": [
+      "001701"
+    ]
+  },
+  "312782632": {
+    "acronym": "VISpor1",
+    "name": "Postrhinal area, layer 1",
+    "color_hex_triplet": "08858C",
+    "file_count": 19,
+    "dandiset_count": 1,
+    "dandisets": [
+      "001701"
+    ],
+    "total_file_count": 19,
+    "total_dandiset_count": 1,
+    "total_dandisets": [
+      "001701"
+    ]
+  },
+  "312782636": {
+    "acronym": "VISpor2/3",
+    "name": "Postrhinal area, layer 2/3",
+    "color_hex_triplet": "08858C",
+    "file_count": 19,
+    "dandiset_count": 1,
+    "dandisets": [
+      "001701"
+    ],
+    "total_file_count": 19,
+    "total_dandiset_count": 1,
+    "total_dandisets": [
+      "001701"
+    ]
+  },
+  "312782644": {
+    "acronym": "VISpor5",
+    "name": "Postrhinal area, layer 5",
+    "color_hex_triplet": "08858C",
+    "file_count": 22,
+    "dandiset_count": 2,
+    "dandisets": [
+      "000690",
+      "001701"
+    ],
+    "total_file_count": 22,
+    "total_dandiset_count": 2,
+    "total_dandisets": [
+      "000690",
+      "001701"
+    ]
+  },
   "95": {
     "acronym": "AI",
     "name": "Agranular insular area",
@@ -11843,7 +12063,7 @@
     "dandisets": [
       "000017"
     ],
-    "total_file_count": 4559,
+    "total_file_count": 4566,
     "total_dandiset_count": 39,
     "total_dandisets": [
       "000017",
@@ -12038,82 +12258,6 @@
       "001417",
       "001568",
       "001637",
-      "001701"
-    ]
-  },
-  "543": {
-    "acronym": "ENTm2",
-    "name": "Entorhinal area, medial part, dorsal zone, layer 2",
-    "color_hex_triplet": "32B825",
-    "file_count": 79,
-    "dandiset_count": 3,
-    "dandisets": [
-      "000248",
-      "000690",
-      "001701"
-    ],
-    "total_file_count": 79,
-    "total_dandiset_count": 3,
-    "total_dandisets": [
-      "000248",
-      "000690",
-      "001701"
-    ]
-  },
-  "664": {
-    "acronym": "ENTm3",
-    "name": "Entorhinal area, medial part, dorsal zone, layer 3",
-    "color_hex_triplet": "32B825",
-    "file_count": 124,
-    "dandiset_count": 3,
-    "dandisets": [
-      "000248",
-      "000690",
-      "001701"
-    ],
-    "total_file_count": 124,
-    "total_dandiset_count": 3,
-    "total_dandisets": [
-      "000248",
-      "000690",
-      "001701"
-    ]
-  },
-  "727": {
-    "acronym": "ENTm5",
-    "name": "Entorhinal area, medial part, dorsal zone, layer 5",
-    "color_hex_triplet": "32B825",
-    "file_count": 121,
-    "dandiset_count": 3,
-    "dandisets": [
-      "000248",
-      "000690",
-      "001701"
-    ],
-    "total_file_count": 121,
-    "total_dandiset_count": 3,
-    "total_dandisets": [
-      "000248",
-      "000690",
-      "001701"
-    ]
-  },
-  "743": {
-    "acronym": "ENTm6",
-    "name": "Entorhinal area, medial part, dorsal zone, layer 6",
-    "color_hex_triplet": "32B825",
-    "file_count": 74,
-    "dandiset_count": 3,
-    "dandisets": [
-      "000248",
-      "000690",
-      "001701"
-    ],
-    "total_file_count": 74,
-    "total_dandiset_count": 3,
-    "total_dandisets": [
-      "000248",
-      "000690",
       "001701"
     ]
   },
@@ -12580,74 +12724,6 @@
       "000690"
     ]
   },
-  "869": {
-    "acronym": "VISpl4",
-    "name": "Posterolateral visual area, layer 4",
-    "color_hex_triplet": "08858C",
-    "file_count": 41,
-    "dandiset_count": 2,
-    "dandisets": [
-      "000690",
-      "001701"
-    ],
-    "total_file_count": 41,
-    "total_dandiset_count": 2,
-    "total_dandisets": [
-      "000690",
-      "001701"
-    ]
-  },
-  "902": {
-    "acronym": "VISpl5",
-    "name": "Posterolateral visual area, layer 5",
-    "color_hex_triplet": "08858C",
-    "file_count": 81,
-    "dandiset_count": 2,
-    "dandisets": [
-      "000690",
-      "001701"
-    ],
-    "total_file_count": 81,
-    "total_dandiset_count": 2,
-    "total_dandisets": [
-      "000690",
-      "001701"
-    ]
-  },
-  "377": {
-    "acronym": "VISpl6a",
-    "name": "Posterolateral visual area, layer 6a",
-    "color_hex_triplet": "08858C",
-    "file_count": 23,
-    "dandiset_count": 2,
-    "dandisets": [
-      "000690",
-      "001701"
-    ],
-    "total_file_count": 23,
-    "total_dandiset_count": 2,
-    "total_dandisets": [
-      "000690",
-      "001701"
-    ]
-  },
-  "312782644": {
-    "acronym": "VISpor5",
-    "name": "Postrhinal area, layer 5",
-    "color_hex_triplet": "08858C",
-    "file_count": 22,
-    "dandiset_count": 2,
-    "dandisets": [
-      "000690",
-      "001701"
-    ],
-    "total_file_count": 22,
-    "total_dandiset_count": 2,
-    "total_dandisets": [
-      "000690",
-      "001701"
-    ]
-  },
   "312782648": {
     "acronym": "VISpor6a",
     "name": "Postrhinal area, layer 6a",
@@ -12933,82 +13009,6 @@
       "001421"
     ]
   },
-  "425": {
-    "acronym": "VISpl",
-    "name": "Posterolateral visual area",
-    "color_hex_triplet": "08858C",
-    "file_count": 102,
-    "dandiset_count": 1,
-    "dandisets": [
-      "001701"
-    ],
-    "total_file_count": 304,
-    "total_dandiset_count": 2,
-    "total_dandisets": [
-      "000690",
-      "001701"
-    ]
-  },
-  "269": {
-    "acronym": "VISpl2/3",
-    "name": "Posterolateral visual area, layer 2/3",
-    "color_hex_triplet": "08858C",
-    "file_count": 38,
-    "dandiset_count": 1,
-    "dandisets": [
-      "001701"
-    ],
-    "total_file_count": 38,
-    "total_dandiset_count": 1,
-    "total_dandisets": [
-      "001701"
-    ]
-  },
-  "750": {
-    "acronym": "VISpl1",
-    "name": "Posterolateral visual area, layer 1",
-    "color_hex_triplet": "08858C",
-    "file_count": 19,
-    "dandiset_count": 1,
-    "dandisets": [
-      "001701"
-    ],
-    "total_file_count": 19,
-    "total_dandiset_count": 1,
-    "total_dandisets": [
-      "001701"
-    ]
-  },
-  "312782632": {
-    "acronym": "VISpor1",
-    "name": "Postrhinal area, layer 1",
-    "color_hex_triplet": "08858C",
-    "file_count": 19,
-    "dandiset_count": 1,
-    "dandisets": [
-      "001701"
-    ],
-    "total_file_count": 19,
-    "total_dandiset_count": 1,
-    "total_dandisets": [
-      "001701"
-    ]
-  },
-  "312782636": {
-    "acronym": "VISpor2/3",
-    "name": "Postrhinal area, layer 2/3",
-    "color_hex_triplet": "08858C",
-    "file_count": 19,
-    "dandiset_count": 1,
-    "dandisets": [
-      "001701"
-    ],
-    "total_file_count": 19,
-    "total_dandiset_count": 1,
-    "total_dandisets": [
-      "001701"
-    ]
-  },
   "695": {
     "acronym": "CTXpl",
     "name": "Cortical plate",
@@ -13016,7 +13016,7 @@
     "file_count": 0,
     "dandiset_count": 0,
     "dandisets": [],
-    "total_file_count": 27273,
+    "total_file_count": 27280,
     "total_dandiset_count": 63,
     "total_dandisets": [
       "000003",
@@ -13091,7 +13091,7 @@
     "file_count": 0,
     "dandiset_count": 0,
     "dandisets": [],
-    "total_file_count": 27632,
+    "total_file_count": 27639,
     "total_dandiset_count": 64,
     "total_dandisets": [
       "000003",
@@ -13167,7 +13167,7 @@
     "file_count": 0,
     "dandiset_count": 0,
     "dandisets": [],
-    "total_file_count": 29920,
+    "total_file_count": 29927,
     "total_dandiset_count": 67,
     "total_dandisets": [
       "000003",
@@ -13246,7 +13246,7 @@
     "file_count": 0,
     "dandiset_count": 0,
     "dandisets": [],
-    "total_file_count": 41997,
+    "total_file_count": 42004,
     "total_dandiset_count": 72,
     "total_dandisets": [
       "000003",
@@ -13330,7 +13330,7 @@
     "file_count": 0,
     "dandiset_count": 0,
     "dandisets": [],
-    "total_file_count": 47847,
+    "total_file_count": 47854,
     "total_dandiset_count": 74,
     "total_dandisets": [
       "000003",
