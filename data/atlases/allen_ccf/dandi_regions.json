@@ -57,7 +57,7 @@
     "acronym": "VISp",
     "name": "Primary visual area",
     "color_hex_triplet": "08858C",
-    "file_count": 2256,
+    "file_count": 2296,
     "dandiset_count": 21,
     "dandisets": [
       "000017",
@@ -82,7 +82,7 @@
       "001791",
       "001876"
     ],
-    "total_file_count": 3654,
+    "total_file_count": 3694,
     "total_dandiset_count": 31,
     "total_dandisets": [
       "000017",
@@ -8709,7 +8709,7 @@
     "dandisets": [
       "001172"
     ],
-    "total_file_count": 17718,
+    "total_file_count": 17758,
     "total_dandiset_count": 42,
     "total_dandisets": [
       "000017",
@@ -12175,7 +12175,7 @@
       "000021",
       "000022"
     ],
-    "total_file_count": 10637,
+    "total_file_count": 10677,
     "total_dandiset_count": 32,
     "total_dandisets": [
       "000017",
@@ -13075,7 +13075,7 @@
     "file_count": 0,
     "dandiset_count": 0,
     "dandisets": [],
-    "total_file_count": 27345,
+    "total_file_count": 27385,
     "total_dandiset_count": 65,
     "total_dandisets": [
       "000003",
@@ -13152,7 +13152,7 @@
     "file_count": 0,
     "dandiset_count": 0,
     "dandisets": [],
-    "total_file_count": 27704,
+    "total_file_count": 27744,
     "total_dandiset_count": 66,
     "total_dandisets": [
       "000003",
@@ -13230,7 +13230,7 @@
     "file_count": 0,
     "dandiset_count": 0,
     "dandisets": [],
-    "total_file_count": 29992,
+    "total_file_count": 30032,
     "total_dandiset_count": 69,
     "total_dandisets": [
       "000003",
@@ -13311,7 +13311,7 @@
     "file_count": 0,
     "dandiset_count": 0,
     "dandisets": [],
-    "total_file_count": 42069,
+    "total_file_count": 42109,
     "total_dandiset_count": 74,
     "total_dandisets": [
       "000003",
@@ -13397,7 +13397,7 @@
     "file_count": 0,
     "dandiset_count": 0,
     "dandisets": [],
-    "total_file_count": 47919,
+    "total_file_count": 47959,
     "total_dandiset_count": 76,
     "total_dandisets": [
       "000003",
