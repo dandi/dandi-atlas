@@ -57,8 +57,8 @@
     "acronym": "VISp",
     "name": "Primary visual area",
     "color_hex_triplet": "08858C",
-    "file_count": 2296,
-    "dandiset_count": 21,
+    "file_count": 2303,
+    "dandiset_count": 22,
     "dandisets": [
       "000017",
       "000021",
@@ -80,10 +80,11 @@
       "001196",
       "001701",
       "001791",
-      "001876"
+      "001876",
+      "002105"
     ],
-    "total_file_count": 3694,
-    "total_dandiset_count": 31,
+    "total_file_count": 3701,
+    "total_dandiset_count": 32,
     "total_dandisets": [
       "000017",
       "000021",
@@ -115,7 +116,8 @@
       "001637",
       "001701",
       "001791",
-      "001876"
+      "001876",
+      "002105"
     ]
   },
   "409": {
@@ -8709,8 +8711,8 @@
     "dandisets": [
       "001172"
     ],
-    "total_file_count": 17758,
-    "total_dandiset_count": 42,
+    "total_file_count": 17765,
+    "total_dandiset_count": 43,
     "total_dandisets": [
       "000017",
       "000021",
@@ -8753,7 +8755,8 @@
       "001868",
       "001876",
       "001960",
-      "002050"
+      "002050",
+      "002105"
     ]
   },
   "671": {
@@ -12175,8 +12178,8 @@
       "000021",
       "000022"
     ],
-    "total_file_count": 10677,
-    "total_dandiset_count": 32,
+    "total_file_count": 10684,
+    "total_dandiset_count": 33,
     "total_dandisets": [
       "000017",
       "000021",
@@ -12209,7 +12212,8 @@
       "001637",
       "001701",
       "001791",
-      "001876"
+      "001876",
+      "002105"
     ]
   },
   "480149258": {
@@ -13075,8 +13079,8 @@
     "file_count": 0,
     "dandiset_count": 0,
     "dandisets": [],
-    "total_file_count": 27385,
-    "total_dandiset_count": 65,
+    "total_file_count": 27392,
+    "total_dandiset_count": 66,
     "total_dandisets": [
       "000003",
       "000017",
@@ -13142,7 +13146,8 @@
       "002050",
       "002096",
       "002100",
-      "002101"
+      "002101",
+      "002105"
     ]
   },
   "688": {
@@ -13152,8 +13157,8 @@
     "file_count": 0,
     "dandiset_count": 0,
     "dandisets": [],
-    "total_file_count": 27744,
-    "total_dandiset_count": 66,
+    "total_file_count": 27751,
+    "total_dandiset_count": 67,
     "total_dandisets": [
       "000003",
       "000017",
@@ -13220,7 +13225,8 @@
       "002050",
       "002096",
       "002100",
-      "002101"
+      "002101",
+      "002105"
     ]
   },
   "567": {
@@ -13230,8 +13236,8 @@
     "file_count": 0,
     "dandiset_count": 0,
     "dandisets": [],
-    "total_file_count": 30032,
-    "total_dandiset_count": 69,
+    "total_file_count": 30039,
+    "total_dandiset_count": 70,
     "total_dandisets": [
       "000003",
       "000017",
@@ -13301,7 +13307,8 @@
       "002050",
       "002096",
       "002100",
-      "002101"
+      "002101",
+      "002105"
     ]
   },
   "8": {
@@ -13311,8 +13318,8 @@
     "file_count": 0,
     "dandiset_count": 0,
     "dandisets": [],
-    "total_file_count": 42109,
-    "total_dandiset_count": 74,
+    "total_file_count": 42116,
+    "total_dandiset_count": 75,
     "total_dandisets": [
       "000003",
       "000017",
@@ -13387,7 +13394,8 @@
       "002050",
       "002096",
       "002100",
-      "002101"
+      "002101",
+      "002105"
     ]
   },
   "997": {
@@ -13397,8 +13405,8 @@
     "file_count": 0,
     "dandiset_count": 0,
     "dandisets": [],
-    "total_file_count": 47959,
-    "total_dandiset_count": 76,
+    "total_file_count": 47966,
+    "total_dandiset_count": 77,
     "total_dandisets": [
       "000003",
       "000017",
@@ -13475,7 +13483,8 @@
       "002050",
       "002096",
       "002100",
-      "002101"
+      "002101",
+      "002105"
     ]
   },
   "239": {

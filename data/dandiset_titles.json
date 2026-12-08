@@ -107,5 +107,6 @@
   "002050": "Shared and task-specific choice codes coexist across cortical populations",
   "002096": "Disrupting translation in CA1 pyramidal cells blocks novelty-induced increases in population firing rate while preserving newly formed assemblies",
   "002100": "Dendrite-wide voltage and Ca2+ imaging reveals structures of dendritic excitations during behavior",
-  "002101": "Targeted cannabinoid receptor knockdown enhances the efficacy of GABAergic inhibition for closed-loop optogenetic seizure control"
+  "002101": "Targeted cannabinoid receptor knockdown enhances the efficacy of GABAergic inhibition for closed-loop optogenetic seizure control",
+  "002105": "High-throughput and Machine Learning Optimization of Fluorescent Sensors for Multiplexed Imaging in vivo"
 }

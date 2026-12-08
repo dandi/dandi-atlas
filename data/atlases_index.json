@@ -5,8 +5,8 @@
       "name": "Allen CCF v3",
       "species": "Mouse",
       "preview": "data/atlases/allen_ccf/atlas_card_allen_ccf.png",
-      "dandiset_count": 76,
-      "file_count": 47959,
+      "dandiset_count": 77,
+      "file_count": 47966,
       "regions_with_data": 607,
       "dandisets": [
         "000003",
@@ -84,7 +84,8 @@
         "002050",
         "002096",
         "002100",
-        "002101"
+        "002101",
+        "002105"
       ]
     },
     {
