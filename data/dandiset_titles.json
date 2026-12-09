@@ -9,6 +9,7 @@
   "000050": "Allen Institute - Run Tuning in the Mouse Visual Cortex",
   "000056": "Internally organized mechanisms of the head direction sense",
   "000070": "Neural population dynamics during reaching",
+  "000121": "Structure and variability of delay activity in premotor cortex",
   "000128": "MC_Maze: macaque primary motor and dorsal premotor cortex spiking activity during delayed reaching",
   "000129": "MC_RTT: Macaque motor cortex spiking activity during self-paced reaching (Superior arm-movement decoding from cortex)",
   "000138": "MC_Maze_Large: macaque primary motor and dorsal premotor cortex spiking activity during delayed reaching",
@@ -98,7 +99,7 @@
   "001791": "Voltage dynamics of cortical dendrites in vivo",
   "001832": "Cholinergic interneuron control of GABAergic circuits targeting spiny projection neurons is disrupted in parkinsonian models",
   "001838": "Global/Local Oddball project macaque monkey multi-area neurophysiology",
-  "001839": "Data supporting \"Social Exclusion Amplifies Behavioral Responses to Physical Pain via Insular Neuromodulation\"",
+  "001839": "Data supporting \"The insular cortex tracks the socially-inferred value of  inaccessible reward\"",
   "001868": "Chronic electrophysiology and two-photon calcium imaging of mouse primary somatosensory cortex during intracortical microstimulation learning",
   "001876": "Mesoscale two-photon voltage imaging of single  Layer 5 somata and their corresponding apical dendrites in mouse visual cortex",
   "001960": "Data for \"Large-scale electrophysiological mapping relates intrinsic properties to network dynamics in vivo\"",
@@ -108,5 +109,6 @@
   "002096": "Disrupting translation in CA1 pyramidal cells blocks novelty-induced increases in population firing rate while preserving newly formed assemblies",
   "002100": "Dendrite-wide voltage and Ca2+ imaging reveals structures of dendritic excitations during behavior",
   "002101": "Targeted cannabinoid receptor knockdown enhances the efficacy of GABAergic inhibition for closed-loop optogenetic seizure control",
-  "002105": "High-throughput and Machine Learning Optimization of Fluorescent Sensors for Multiplexed Imaging in vivo"
+  "002105": "High-throughput and Machine Learning Optimization of Fluorescent Sensors for Multiplexed Imaging in vivo",
+  "002170": "Prodromal Alterations in Striatal Circuitry in a Progressive Model of Parkinson’s Disease"
 }

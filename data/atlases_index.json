@@ -5,8 +5,8 @@
       "name": "Allen CCF v3",
       "species": "Mouse",
       "preview": "data/atlases/allen_ccf/atlas_card_allen_ccf.png",
-      "dandiset_count": 77,
-      "file_count": 47966,
+      "dandiset_count": 78,
+      "file_count": 47996,
       "regions_with_data": 607,
       "dandisets": [
         "000003",
@@ -85,7 +85,8 @@
         "002096",
         "002100",
         "002101",
-        "002105"
+        "002105",
+        "002170"
       ]
     },
     {
@@ -110,11 +111,12 @@
       "name": "NMT v2.0 sym",
       "species": "Macaque",
       "preview": "data/atlases/nmt/atlas_card_nmt.png",
-      "dandiset_count": 17,
-      "file_count": 1408,
+      "dandiset_count": 18,
+      "file_count": 1438,
       "regions_with_data": 9,
       "dandisets": [
         "000070",
+        "000121",
         "000128",
         "000129",
         "000138",
