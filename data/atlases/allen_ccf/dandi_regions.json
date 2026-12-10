@@ -1726,7 +1726,7 @@
     "acronym": "STR",
     "name": "Striatum",
     "color_hex_triplet": "98D6F9",
-    "file_count": 873,
+    "file_count": 874,
     "dandiset_count": 15,
     "dandisets": [
       "000302",
@@ -1745,7 +1745,7 @@
       "001832",
       "002170"
     ],
-    "total_file_count": 2010,
+    "total_file_count": 2011,
     "total_dandiset_count": 19,
     "total_dandisets": [
       "000017",
@@ -13238,7 +13238,7 @@
     "file_count": 0,
     "dandiset_count": 0,
     "dandisets": [],
-    "total_file_count": 30069,
+    "total_file_count": 30070,
     "total_dandiset_count": 71,
     "total_dandisets": [
       "000003",
@@ -13321,7 +13321,7 @@
     "file_count": 0,
     "dandiset_count": 0,
     "dandisets": [],
-    "total_file_count": 42146,
+    "total_file_count": 42147,
     "total_dandiset_count": 76,
     "total_dandisets": [
       "000003",
@@ -13409,7 +13409,7 @@
     "file_count": 0,
     "dandiset_count": 0,
     "dandisets": [],
-    "total_file_count": 47996,
+    "total_file_count": 47997,
     "total_dandiset_count": 78,
     "total_dandisets": [
       "000003",
@@ -13955,7 +13955,7 @@
     "file_count": 0,
     "dandiset_count": 0,
     "dandisets": [],
-    "total_file_count": 2299,
+    "total_file_count": 2300,
     "total_dandiset_count": 19,
     "total_dandisets": [
       "000017",
