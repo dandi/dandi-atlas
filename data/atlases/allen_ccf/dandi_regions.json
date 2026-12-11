@@ -8,7 +8,7 @@
     "dandisets": [
       "000003"
     ],
-    "total_file_count": 6560,
+    "total_file_count": 6588,
     "total_dandiset_count": 40,
     "total_dandisets": [
       "000003",
@@ -183,7 +183,7 @@
       "001051",
       "001196"
     ],
-    "total_file_count": 1222,
+    "total_file_count": 1229,
     "total_dandiset_count": 18,
     "total_dandisets": [
       "000021",
@@ -358,7 +358,7 @@
     "acronym": "CA1",
     "name": "Field CA1",
     "color_hex_triplet": "7ED04B",
-    "file_count": 3019,
+    "file_count": 3028,
     "dandiset_count": 37,
     "dandisets": [
       "000017",
@@ -399,7 +399,7 @@
       "002096",
       "002101"
     ],
-    "total_file_count": 3019,
+    "total_file_count": 3028,
     "total_dandiset_count": 37,
     "total_dandisets": [
       "000017",
@@ -453,7 +453,7 @@
       "000458",
       "001051"
     ],
-    "total_file_count": 361,
+    "total_file_count": 404,
     "total_dandiset_count": 12,
     "total_dandisets": [
       "000017",
@@ -474,7 +474,7 @@
     "acronym": "RT",
     "name": "Reticular nucleus of the thalamus",
     "color_hex_triplet": "FF909F",
-    "file_count": 189,
+    "file_count": 190,
     "dandiset_count": 13,
     "dandisets": [
       "000017",
@@ -491,7 +491,7 @@
       "001417",
       "001637"
     ],
-    "total_file_count": 189,
+    "total_file_count": 190,
     "total_dandiset_count": 13,
     "total_dandisets": [
       "000017",
@@ -696,7 +696,7 @@
     "acronym": "TH",
     "name": "Thalamus",
     "color_hex_triplet": "FF7080",
-    "file_count": 673,
+    "file_count": 674,
     "dandiset_count": 17,
     "dandisets": [
       "000017",
@@ -717,7 +717,7 @@
       "001417",
       "001637"
     ],
-    "total_file_count": 5655,
+    "total_file_count": 5666,
     "total_dandiset_count": 22,
     "total_dandisets": [
       "000017",
@@ -821,7 +821,7 @@
     "acronym": "LSr",
     "name": "Lateral septal nucleus, rostral (rostroventral) part",
     "color_hex_triplet": "90CBED",
-    "file_count": 244,
+    "file_count": 256,
     "dandiset_count": 12,
     "dandisets": [
       "000017",
@@ -837,7 +837,7 @@
       "001417",
       "001637"
     ],
-    "total_file_count": 244,
+    "total_file_count": 256,
     "total_dandiset_count": 12,
     "total_dandisets": [
       "000017",
@@ -978,7 +978,7 @@
     "acronym": "fi",
     "name": "fimbria",
     "color_hex_triplet": "CCCCCC",
-    "file_count": 161,
+    "file_count": 162,
     "dandiset_count": 9,
     "dandisets": [
       "000302",
@@ -991,7 +991,7 @@
       "001417",
       "001637"
     ],
-    "total_file_count": 161,
+    "total_file_count": 162,
     "total_dandiset_count": 9,
     "total_dandisets": [
       "000302",
@@ -1009,7 +1009,7 @@
     "acronym": "fiber tracts",
     "name": "fiber tracts",
     "color_hex_triplet": "CCCCCC",
-    "file_count": 272,
+    "file_count": 273,
     "dandiset_count": 10,
     "dandisets": [
       "000302",
@@ -1023,7 +1023,7 @@
       "001568",
       "001637"
     ],
-    "total_file_count": 4889,
+    "total_file_count": 4966,
     "total_dandiset_count": 18,
     "total_dandisets": [
       "000165",
@@ -1165,7 +1165,7 @@
     "acronym": "DG-mo",
     "name": "Dentate gyrus, molecular layer",
     "color_hex_triplet": "7ED04B",
-    "file_count": 495,
+    "file_count": 498,
     "dandiset_count": 14,
     "dandisets": [
       "000248",
@@ -1183,7 +1183,7 @@
       "001637",
       "001701"
     ],
-    "total_file_count": 495,
+    "total_file_count": 498,
     "total_dandiset_count": 14,
     "total_dandisets": [
       "000248",
@@ -1206,7 +1206,7 @@
     "acronym": "Eth",
     "name": "Ethmoid nucleus of the thalamus",
     "color_hex_triplet": "FF909F",
-    "file_count": 125,
+    "file_count": 126,
     "dandiset_count": 12,
     "dandisets": [
       "000021",
@@ -1222,7 +1222,7 @@
       "001326",
       "001637"
     ],
-    "total_file_count": 125,
+    "total_file_count": 126,
     "total_dandiset_count": 12,
     "total_dandisets": [
       "000021",
@@ -1243,7 +1243,7 @@
     "acronym": "LP",
     "name": "Lateral posterior nucleus of the thalamus",
     "color_hex_triplet": "FF909F",
-    "file_count": 622,
+    "file_count": 623,
     "dandiset_count": 18,
     "dandisets": [
       "000017",
@@ -1265,7 +1265,7 @@
       "001637",
       "001701"
     ],
-    "total_file_count": 622,
+    "total_file_count": 623,
     "total_dandiset_count": 18,
     "total_dandisets": [
       "000017",
@@ -1292,7 +1292,7 @@
     "acronym": "LSc",
     "name": "Lateral septal nucleus, caudal (caudodorsal) part",
     "color_hex_triplet": "90CBED",
-    "file_count": 100,
+    "file_count": 101,
     "dandiset_count": 7,
     "dandisets": [
       "000017",
@@ -1303,7 +1303,7 @@
       "001417",
       "001637"
     ],
-    "total_file_count": 100,
+    "total_file_count": 101,
     "total_dandiset_count": 7,
     "total_dandisets": [
       "000017",
@@ -1334,7 +1334,7 @@
     "acronym": "aco",
     "name": "anterior commissure, olfactory limb",
     "color_hex_triplet": "CCCCCC",
-    "file_count": 20,
+    "file_count": 25,
     "dandiset_count": 4,
     "dandisets": [
       "000302",
@@ -1342,7 +1342,7 @@
       "001260",
       "001326"
     ],
-    "total_file_count": 20,
+    "total_file_count": 25,
     "total_dandiset_count": 4,
     "total_dandisets": [
       "000302",
@@ -1389,7 +1389,7 @@
     "acronym": "DG-po",
     "name": "Dentate gyrus, polymorph layer",
     "color_hex_triplet": "7ED04B",
-    "file_count": 285,
+    "file_count": 286,
     "dandiset_count": 14,
     "dandisets": [
       "000248",
@@ -1407,7 +1407,7 @@
       "001637",
       "001701"
     ],
-    "total_file_count": 285,
+    "total_file_count": 286,
     "total_dandiset_count": 14,
     "total_dandisets": [
       "000248",
@@ -1430,7 +1430,7 @@
     "acronym": "DG-sg",
     "name": "Dentate gyrus, granule cell layer",
     "color_hex_triplet": "66A83D",
-    "file_count": 412,
+    "file_count": 413,
     "dandiset_count": 14,
     "dandisets": [
       "000248",
@@ -1448,7 +1448,7 @@
       "001637",
       "001701"
     ],
-    "total_file_count": 412,
+    "total_file_count": 413,
     "total_dandiset_count": 14,
     "total_dandisets": [
       "000248",
@@ -1665,7 +1665,7 @@
     "acronym": "LSv",
     "name": "Lateral septal nucleus, ventral part",
     "color_hex_triplet": "90CBED",
-    "file_count": 50,
+    "file_count": 53,
     "dandiset_count": 7,
     "dandisets": [
       "000302",
@@ -1676,7 +1676,7 @@
       "001417",
       "001637"
     ],
-    "total_file_count": 50,
+    "total_file_count": 53,
     "total_dandiset_count": 7,
     "total_dandisets": [
       "000302",
@@ -1726,7 +1726,7 @@
     "acronym": "STR",
     "name": "Striatum",
     "color_hex_triplet": "98D6F9",
-    "file_count": 874,
+    "file_count": 896,
     "dandiset_count": 15,
     "dandisets": [
       "000302",
@@ -1745,7 +1745,7 @@
       "001832",
       "002170"
     ],
-    "total_file_count": 2011,
+    "total_file_count": 2075,
     "total_dandiset_count": 19,
     "total_dandisets": [
       "000017",
@@ -1773,7 +1773,7 @@
     "acronym": "VL",
     "name": "lateral ventricle",
     "color_hex_triplet": "AAAAAA",
-    "file_count": 376,
+    "file_count": 381,
     "dandiset_count": 14,
     "dandisets": [
       "000021",
@@ -1791,7 +1791,7 @@
       "001417",
       "001637"
     ],
-    "total_file_count": 692,
+    "total_file_count": 701,
     "total_dandiset_count": 14,
     "total_dandisets": [
       "000021",
@@ -1846,7 +1846,7 @@
     "acronym": "ccb",
     "name": "corpus callosum, body",
     "color_hex_triplet": "CCCCCC",
-    "file_count": 164,
+    "file_count": 167,
     "dandiset_count": 9,
     "dandisets": [
       "000302",
@@ -1859,7 +1859,7 @@
       "001637",
       "001701"
     ],
-    "total_file_count": 164,
+    "total_file_count": 167,
     "total_dandiset_count": 9,
     "total_dandisets": [
       "000302",
@@ -2037,7 +2037,7 @@
       "001637",
       "001701"
     ],
-    "total_file_count": 8900,
+    "total_file_count": 8929,
     "total_dandiset_count": 41,
     "total_dandisets": [
       "000003",
@@ -2316,7 +2316,7 @@
     "acronym": "alv",
     "name": "alveus",
     "color_hex_triplet": "CCCCCC",
-    "file_count": 613,
+    "file_count": 623,
     "dandiset_count": 11,
     "dandisets": [
       "000165",
@@ -2331,7 +2331,7 @@
       "001637",
       "001701"
     ],
-    "total_file_count": 613,
+    "total_file_count": 623,
     "total_dandiset_count": 11,
     "total_dandisets": [
       "000165",
@@ -2407,7 +2407,7 @@
     "acronym": "or",
     "name": "optic radiation",
     "color_hex_triplet": "CCCCCC",
-    "file_count": 375,
+    "file_count": 385,
     "dandiset_count": 10,
     "dandisets": [
       "000409",
@@ -2421,7 +2421,7 @@
       "001568",
       "001637"
     ],
-    "total_file_count": 375,
+    "total_file_count": 385,
     "total_dandiset_count": 10,
     "total_dandisets": [
       "000409",
@@ -2440,7 +2440,7 @@
     "acronym": "scwm",
     "name": "supra-callosal cerebral white matter",
     "color_hex_triplet": "CCCCCC",
-    "file_count": 259,
+    "file_count": 263,
     "dandiset_count": 7,
     "dandisets": [
       "000409",
@@ -2451,7 +2451,7 @@
       "001568",
       "001637"
     ],
-    "total_file_count": 259,
+    "total_file_count": 263,
     "total_dandiset_count": 7,
     "total_dandisets": [
       "000409",
@@ -2623,7 +2623,7 @@
     "acronym": "CA3",
     "name": "Field CA3",
     "color_hex_triplet": "7ED04B",
-    "file_count": 1021,
+    "file_count": 1028,
     "dandiset_count": 18,
     "dandisets": [
       "000017",
@@ -2645,7 +2645,7 @@
       "001637",
       "001701"
     ],
-    "total_file_count": 1070,
+    "total_file_count": 1077,
     "total_dandiset_count": 19,
     "total_dandisets": [
       "000017",
@@ -2688,7 +2688,7 @@
     "acronym": "ProS",
     "name": "Prosubiculum",
     "color_hex_triplet": "58BA48",
-    "file_count": 290,
+    "file_count": 291,
     "dandiset_count": 15,
     "dandisets": [
       "000021",
@@ -2707,7 +2707,7 @@
       "001568",
       "001637"
     ],
-    "total_file_count": 290,
+    "total_file_count": 291,
     "total_dandiset_count": 15,
     "total_dandisets": [
       "000021",
@@ -2731,7 +2731,7 @@
     "acronym": "cing",
     "name": "cingulum bundle",
     "color_hex_triplet": "CCCCCC",
-    "file_count": 331,
+    "file_count": 341,
     "dandiset_count": 10,
     "dandisets": [
       "000409",
@@ -2745,7 +2745,7 @@
       "001637",
       "001701"
     ],
-    "total_file_count": 331,
+    "total_file_count": 341,
     "total_dandiset_count": 10,
     "total_dandisets": [
       "000409",
@@ -2764,7 +2764,7 @@
     "acronym": "LD",
     "name": "Lateral dorsal nucleus of thalamus",
     "color_hex_triplet": "FF909F",
-    "file_count": 224,
+    "file_count": 225,
     "dandiset_count": 13,
     "dandisets": [
       "000017",
@@ -2781,7 +2781,7 @@
       "001637",
       "001701"
     ],
-    "total_file_count": 224,
+    "total_file_count": 225,
     "total_dandiset_count": 13,
     "total_dandisets": [
       "000017",
@@ -2803,7 +2803,7 @@
     "acronym": "PO",
     "name": "Posterior complex of the thalamus",
     "color_hex_triplet": "FF909F",
-    "file_count": 238,
+    "file_count": 239,
     "dandiset_count": 12,
     "dandisets": [
       "000017",
@@ -2819,7 +2819,7 @@
       "001417",
       "001637"
     ],
-    "total_file_count": 238,
+    "total_file_count": 239,
     "total_dandiset_count": 12,
     "total_dandisets": [
       "000017",
@@ -2869,7 +2869,7 @@
     "acronym": "VPL",
     "name": "Ventral posterolateral nucleus of the thalamus",
     "color_hex_triplet": "FF8084",
-    "file_count": 164,
+    "file_count": 165,
     "dandiset_count": 11,
     "dandisets": [
       "000017",
@@ -2884,7 +2884,7 @@
       "001417",
       "001637"
     ],
-    "total_file_count": 164,
+    "total_file_count": 165,
     "total_dandiset_count": 11,
     "total_dandisets": [
       "000017",
@@ -2904,7 +2904,7 @@
     "acronym": "VPM",
     "name": "Ventral posteromedial nucleus of the thalamus",
     "color_hex_triplet": "FF8084",
-    "file_count": 255,
+    "file_count": 256,
     "dandiset_count": 13,
     "dandisets": [
       "000017",
@@ -2921,7 +2921,7 @@
       "001417",
       "001637"
     ],
-    "total_file_count": 255,
+    "total_file_count": 256,
     "total_dandiset_count": 13,
     "total_dandisets": [
       "000017",
@@ -2999,7 +2999,7 @@
     "acronym": "SEZ",
     "name": "subependymal zone",
     "color_hex_triplet": "AAAAAA",
-    "file_count": 175,
+    "file_count": 179,
     "dandiset_count": 9,
     "dandisets": [
       "000409",
@@ -3012,7 +3012,7 @@
       "001417",
       "001637"
     ],
-    "total_file_count": 175,
+    "total_file_count": 179,
     "total_dandiset_count": 9,
     "total_dandisets": [
       "000409",
@@ -3594,7 +3594,7 @@
     "acronym": "ar",
     "name": "auditory radiation",
     "color_hex_triplet": "CCCCCC",
-    "file_count": 74,
+    "file_count": 77,
     "dandiset_count": 7,
     "dandisets": [
       "000409",
@@ -3605,7 +3605,7 @@
       "001417",
       "001637"
     ],
-    "total_file_count": 74,
+    "total_file_count": 77,
     "total_dandiset_count": 7,
     "total_dandisets": [
       "000409",
@@ -3653,7 +3653,7 @@
     "acronym": "AON",
     "name": "Anterior olfactory nucleus",
     "color_hex_triplet": "54BF94",
-    "file_count": 69,
+    "file_count": 78,
     "dandiset_count": 5,
     "dandisets": [
       "000409",
@@ -3662,7 +3662,7 @@
       "001260",
       "001326"
     ],
-    "total_file_count": 69,
+    "total_file_count": 78,
     "total_dandiset_count": 5,
     "total_dandisets": [
       "000409",
@@ -3676,7 +3676,7 @@
     "acronym": "CP",
     "name": "Caudoputamen",
     "color_hex_triplet": "98D6F9",
-    "file_count": 398,
+    "file_count": 405,
     "dandiset_count": 12,
     "dandisets": [
       "000017",
@@ -3692,7 +3692,7 @@
       "001417",
       "001637"
     ],
-    "total_file_count": 398,
+    "total_file_count": 405,
     "total_dandiset_count": 12,
     "total_dandisets": [
       "000017",
@@ -3713,7 +3713,7 @@
     "acronym": "ACB",
     "name": "Nucleus accumbens",
     "color_hex_triplet": "80CDF8",
-    "file_count": 110,
+    "file_count": 125,
     "dandiset_count": 6,
     "dandisets": [
       "000017",
@@ -3723,7 +3723,7 @@
       "001260",
       "001326"
     ],
-    "total_file_count": 110,
+    "total_file_count": 125,
     "total_dandiset_count": 6,
     "total_dandisets": [
       "000017",
@@ -3738,7 +3738,7 @@
     "acronym": "OLF",
     "name": "Olfactory areas",
     "color_hex_triplet": "9AD2BD",
-    "file_count": 238,
+    "file_count": 268,
     "dandiset_count": 11,
     "dandisets": [
       "000017",
@@ -3753,7 +3753,7 @@
       "001417",
       "001637"
     ],
-    "total_file_count": 727,
+    "total_file_count": 799,
     "total_dandiset_count": 14,
     "total_dandisets": [
       "000017",
@@ -3776,7 +3776,7 @@
     "acronym": "OT",
     "name": "Olfactory tubercle",
     "color_hex_triplet": "80CDF8",
-    "file_count": 45,
+    "file_count": 46,
     "dandiset_count": 4,
     "dandisets": [
       "000017",
@@ -3784,7 +3784,7 @@
       "001260",
       "001326"
     ],
-    "total_file_count": 45,
+    "total_file_count": 46,
     "total_dandiset_count": 4,
     "total_dandisets": [
       "000017",
@@ -3893,7 +3893,7 @@
     "acronym": "CA2",
     "name": "Field CA2",
     "color_hex_triplet": "7ED04B",
-    "file_count": 475,
+    "file_count": 481,
     "dandiset_count": 17,
     "dandisets": [
       "000017",
@@ -3914,7 +3914,7 @@
       "001701",
       "002100"
     ],
-    "total_file_count": 475,
+    "total_file_count": 481,
     "total_dandiset_count": 17,
     "total_dandisets": [
       "000017",
@@ -4002,7 +4002,7 @@
     "acronym": "PIR",
     "name": "Piriform area",
     "color_hex_triplet": "6ACBBA",
-    "file_count": 81,
+    "file_count": 86,
     "dandiset_count": 5,
     "dandisets": [
       "000017",
@@ -4011,7 +4011,7 @@
       "001260",
       "001326"
     ],
-    "total_file_count": 81,
+    "total_file_count": 86,
     "total_dandiset_count": 5,
     "total_dandisets": [
       "000017",
@@ -4031,7 +4031,7 @@
       "000409",
       "000473"
     ],
-    "total_file_count": 359,
+    "total_file_count": 362,
     "total_dandiset_count": 7,
     "total_dandisets": [
       "000017",
@@ -4047,7 +4047,7 @@
     "acronym": "ccg",
     "name": "genu of corpus callosum",
     "color_hex_triplet": "CCCCCC",
-    "file_count": 111,
+    "file_count": 118,
     "dandiset_count": 7,
     "dandisets": [
       "000409",
@@ -4058,7 +4058,7 @@
       "001417",
       "001637"
     ],
-    "total_file_count": 111,
+    "total_file_count": 118,
     "total_dandiset_count": 7,
     "total_dandisets": [
       "000409",
@@ -4436,7 +4436,7 @@
       "001051",
       "001260"
     ],
-    "total_file_count": 289,
+    "total_file_count": 290,
     "total_dandiset_count": 11,
     "total_dandisets": [
       "000017",
@@ -4884,13 +4884,13 @@
     "acronym": "LA",
     "name": "Lateral amygdalar nucleus",
     "color_hex_triplet": "90EB8D",
-    "file_count": 17,
+    "file_count": 18,
     "dandiset_count": 2,
     "dandisets": [
       "000409",
       "001260"
     ],
-    "total_file_count": 17,
+    "total_file_count": 18,
     "total_dandiset_count": 2,
     "total_dandisets": [
       "000409",
@@ -4916,7 +4916,7 @@
     "acronym": "DP",
     "name": "Dorsal peduncular area",
     "color_hex_triplet": "A4DAA4",
-    "file_count": 177,
+    "file_count": 192,
     "dandiset_count": 11,
     "dandisets": [
       "000017",
@@ -4931,7 +4931,7 @@
       "001417",
       "001637"
     ],
-    "total_file_count": 177,
+    "total_file_count": 192,
     "total_dandiset_count": 11,
     "total_dandisets": [
       "000017",
@@ -5020,7 +5020,7 @@
     "acronym": "LGv",
     "name": "Ventral part of the lateral geniculate complex",
     "color_hex_triplet": "FF909F",
-    "file_count": 208,
+    "file_count": 210,
     "dandiset_count": 14,
     "dandisets": [
       "000021",
@@ -5038,7 +5038,7 @@
       "001417",
       "001637"
     ],
-    "total_file_count": 208,
+    "total_file_count": 210,
     "total_dandiset_count": 14,
     "total_dandisets": [
       "000021",
@@ -5327,7 +5327,7 @@
     "acronym": "IG",
     "name": "Induseum griseum",
     "color_hex_triplet": "7ED04B",
-    "file_count": 39,
+    "file_count": 40,
     "dandiset_count": 8,
     "dandisets": [
       "000409",
@@ -5339,7 +5339,7 @@
       "001417",
       "001637"
     ],
-    "total_file_count": 39,
+    "total_file_count": 40,
     "total_dandiset_count": 8,
     "total_dandisets": [
       "000409",
@@ -5371,7 +5371,7 @@
     "acronym": "SH",
     "name": "Septohippocampal nucleus",
     "color_hex_triplet": "90CBED",
-    "file_count": 26,
+    "file_count": 29,
     "dandiset_count": 4,
     "dandisets": [
       "000409",
@@ -5379,7 +5379,7 @@
       "001417",
       "001637"
     ],
-    "total_file_count": 26,
+    "total_file_count": 29,
     "total_dandiset_count": 4,
     "total_dandisets": [
       "000409",
@@ -5747,13 +5747,13 @@
     "acronym": "NDB",
     "name": "Diagonal band nucleus",
     "color_hex_triplet": "96A7D3",
-    "file_count": 11,
+    "file_count": 12,
     "dandiset_count": 2,
     "dandisets": [
       "000409",
       "001260"
     ],
-    "total_file_count": 11,
+    "total_file_count": 12,
     "total_dandiset_count": 2,
     "total_dandisets": [
       "000409",
@@ -6628,7 +6628,7 @@
       "000458",
       "001051"
     ],
-    "total_file_count": 484,
+    "total_file_count": 488,
     "total_dandiset_count": 9,
     "total_dandisets": [
       "000017",
@@ -6653,7 +6653,7 @@
       "000458",
       "001051"
     ],
-    "total_file_count": 975,
+    "total_file_count": 1074,
     "total_dandiset_count": 12,
     "total_dandisets": [
       "000017",
@@ -6707,7 +6707,7 @@
       "000458",
       "001791"
     ],
-    "total_file_count": 681,
+    "total_file_count": 702,
     "total_dandiset_count": 9,
     "total_dandisets": [
       "000458",
@@ -6730,7 +6730,7 @@
     "dandisets": [
       "000458"
     ],
-    "total_file_count": 47,
+    "total_file_count": 49,
     "total_dandiset_count": 4,
     "total_dandisets": [
       "000458",
@@ -6751,7 +6751,7 @@
       "000579",
       "001051"
     ],
-    "total_file_count": 421,
+    "total_file_count": 429,
     "total_dandiset_count": 9,
     "total_dandisets": [
       "000017",
@@ -6769,7 +6769,7 @@
     "acronym": "fa",
     "name": "corpus callosum, anterior forceps",
     "color_hex_triplet": "CCCCCC",
-    "file_count": 73,
+    "file_count": 87,
     "dandiset_count": 8,
     "dandisets": [
       "000458",
@@ -6781,7 +6781,7 @@
       "001417",
       "001637"
     ],
-    "total_file_count": 170,
+    "total_file_count": 184,
     "total_dandiset_count": 11,
     "total_dandisets": [
       "000409",
@@ -6801,7 +6801,7 @@
     "acronym": "fp",
     "name": "corpus callosum, posterior forceps",
     "color_hex_triplet": "CCCCCC",
-    "file_count": 114,
+    "file_count": 119,
     "dandiset_count": 8,
     "dandisets": [
       "000458",
@@ -6813,7 +6813,7 @@
       "001568",
       "001637"
     ],
-    "total_file_count": 114,
+    "total_file_count": 119,
     "total_dandiset_count": 8,
     "total_dandisets": [
       "000458",
@@ -6836,7 +6836,7 @@
       "000458",
       "001051"
     ],
-    "total_file_count": 369,
+    "total_file_count": 407,
     "total_dandiset_count": 11,
     "total_dandisets": [
       "000458",
@@ -6862,7 +6862,7 @@
       "000458",
       "001051"
     ],
-    "total_file_count": 240,
+    "total_file_count": 255,
     "total_dandiset_count": 10,
     "total_dandisets": [
       "000458",
@@ -6887,7 +6887,7 @@
       "000458",
       "001868"
     ],
-    "total_file_count": 222,
+    "total_file_count": 229,
     "total_dandiset_count": 5,
     "total_dandisets": [
       "000458",
@@ -6908,7 +6908,7 @@
       "000458",
       "001051"
     ],
-    "total_file_count": 240,
+    "total_file_count": 265,
     "total_dandiset_count": 10,
     "total_dandisets": [
       "000017",
@@ -6927,7 +6927,7 @@
     "acronym": "LGd-co",
     "name": "Dorsal part of the lateral geniculate complex, core",
     "color_hex_triplet": "FF8084",
-    "file_count": 177,
+    "file_count": 178,
     "dandiset_count": 11,
     "dandisets": [
       "000248",
@@ -6942,7 +6942,7 @@
       "001417",
       "001637"
     ],
-    "total_file_count": 177,
+    "total_file_count": 178,
     "total_dandiset_count": 11,
     "total_dandisets": [
       "000248",
@@ -7020,7 +7020,7 @@
     "acronym": "ccs",
     "name": "corpus callosum, splenium",
     "color_hex_triplet": "CCCCCC",
-    "file_count": 85,
+    "file_count": 88,
     "dandiset_count": 7,
     "dandisets": [
       "000458",
@@ -7031,7 +7031,7 @@
       "001417",
       "001637"
     ],
-    "total_file_count": 85,
+    "total_file_count": 88,
     "total_dandiset_count": 7,
     "total_dandisets": [
       "000458",
@@ -7195,7 +7195,7 @@
     "acronym": "TTd",
     "name": "Taenia tecta, dorsal part",
     "color_hex_triplet": "62D09F",
-    "file_count": 94,
+    "file_count": 105,
     "dandiset_count": 9,
     "dandisets": [
       "000458",
@@ -7208,7 +7208,7 @@
       "001417",
       "001637"
     ],
-    "total_file_count": 94,
+    "total_file_count": 105,
     "total_dandiset_count": 9,
     "total_dandisets": [
       "000458",
@@ -7226,7 +7226,7 @@
     "acronym": "ACAd2/3",
     "name": "Anterior cingulate area, dorsal part, layer 2/3",
     "color_hex_triplet": "40A666",
-    "file_count": 17,
+    "file_count": 19,
     "dandiset_count": 5,
     "dandisets": [
       "000473",
@@ -7235,7 +7235,7 @@
       "001326",
       "001417"
     ],
-    "total_file_count": 17,
+    "total_file_count": 19,
     "total_dandiset_count": 5,
     "total_dandisets": [
       "000473",
@@ -7249,7 +7249,7 @@
     "acronym": "ACAd5",
     "name": "Anterior cingulate area, dorsal part, layer 5",
     "color_hex_triplet": "40A666",
-    "file_count": 109,
+    "file_count": 130,
     "dandiset_count": 8,
     "dandisets": [
       "000473",
@@ -7261,7 +7261,7 @@
       "001417",
       "001637"
     ],
-    "total_file_count": 109,
+    "total_file_count": 130,
     "total_dandiset_count": 8,
     "total_dandisets": [
       "000473",
@@ -7278,7 +7278,7 @@
     "acronym": "ILA5",
     "name": "Infralimbic area, layer 5",
     "color_hex_triplet": "59B363",
-    "file_count": 59,
+    "file_count": 67,
     "dandiset_count": 7,
     "dandisets": [
       "000473",
@@ -7289,7 +7289,7 @@
       "001417",
       "001637"
     ],
-    "total_file_count": 59,
+    "total_file_count": 67,
     "total_dandiset_count": 7,
     "total_dandisets": [
       "000473",
@@ -7305,7 +7305,7 @@
     "acronym": "MOs1",
     "name": "Secondary motor area, layer 1",
     "color_hex_triplet": "1F9D5A",
-    "file_count": 145,
+    "file_count": 152,
     "dandiset_count": 9,
     "dandisets": [
       "000473",
@@ -7318,7 +7318,7 @@
       "001417",
       "001637"
     ],
-    "total_file_count": 145,
+    "total_file_count": 152,
     "total_dandiset_count": 9,
     "total_dandisets": [
       "000473",
@@ -7336,7 +7336,7 @@
     "acronym": "MOs2/3",
     "name": "Secondary motor area, layer 2/3",
     "color_hex_triplet": "1F9D5A",
-    "file_count": 202,
+    "file_count": 233,
     "dandiset_count": 9,
     "dandisets": [
       "000473",
@@ -7349,7 +7349,7 @@
       "001417",
       "001637"
     ],
-    "total_file_count": 202,
+    "total_file_count": 233,
     "total_dandiset_count": 9,
     "total_dandisets": [
       "000473",
@@ -7367,7 +7367,7 @@
     "acronym": "ORBm5",
     "name": "Orbital area, medial part, layer 5",
     "color_hex_triplet": "248A5E",
-    "file_count": 20,
+    "file_count": 22,
     "dandiset_count": 4,
     "dandisets": [
       "000473",
@@ -7375,7 +7375,7 @@
       "001260",
       "001326"
     ],
-    "total_file_count": 20,
+    "total_file_count": 22,
     "total_dandiset_count": 4,
     "total_dandisets": [
       "000473",
@@ -7388,7 +7388,7 @@
     "acronym": "PL5",
     "name": "Prelimbic area, layer 5",
     "color_hex_triplet": "2FA850",
-    "file_count": 102,
+    "file_count": 118,
     "dandiset_count": 7,
     "dandisets": [
       "000473",
@@ -7399,7 +7399,7 @@
       "001417",
       "001637"
     ],
-    "total_file_count": 102,
+    "total_file_count": 118,
     "total_dandiset_count": 7,
     "total_dandisets": [
       "000473",
@@ -7415,7 +7415,7 @@
     "acronym": "FRP6a",
     "name": "Frontal pole, layer 6a",
     "color_hex_triplet": "268F45",
-    "file_count": 28,
+    "file_count": 33,
     "dandiset_count": 4,
     "dandisets": [
       "000473",
@@ -7423,7 +7423,7 @@
       "001260",
       "001326"
     ],
-    "total_file_count": 28,
+    "total_file_count": 33,
     "total_dandiset_count": 4,
     "total_dandisets": [
       "000473",
@@ -7436,7 +7436,7 @@
     "acronym": "MOs5",
     "name": "Secondary motor area, layer 5",
     "color_hex_triplet": "1F9D5A",
-    "file_count": 226,
+    "file_count": 267,
     "dandiset_count": 9,
     "dandisets": [
       "000473",
@@ -7449,7 +7449,7 @@
       "001417",
       "001637"
     ],
-    "total_file_count": 226,
+    "total_file_count": 267,
     "total_dandiset_count": 9,
     "total_dandisets": [
       "000473",
@@ -7467,7 +7467,7 @@
     "acronym": "MOs6a",
     "name": "Secondary motor area, layer 6a",
     "color_hex_triplet": "1F9D5A",
-    "file_count": 134,
+    "file_count": 152,
     "dandiset_count": 9,
     "dandisets": [
       "000473",
@@ -7480,7 +7480,7 @@
       "001417",
       "001637"
     ],
-    "total_file_count": 134,
+    "total_file_count": 152,
     "total_dandiset_count": 9,
     "total_dandisets": [
       "000473",
@@ -7498,25 +7498,6 @@
     "acronym": "ORBl2/3",
     "name": "Orbital area, lateral part, layer 2/3",
     "color_hex_triplet": "248A5E",
-    "file_count": 15,
-    "dandiset_count": 3,
-    "dandisets": [
-      "000473",
-      "001260",
-      "001326"
-    ],
-    "total_file_count": 15,
-    "total_dandiset_count": 3,
-    "total_dandisets": [
-      "000473",
-      "001260",
-      "001326"
-    ]
-  },
-  "630": {
-    "acronym": "ORBl5",
-    "name": "Orbital area, lateral part, layer 5",
-    "color_hex_triplet": "248A5E",
     "file_count": 21,
     "dandiset_count": 3,
     "dandisets": [
@@ -7532,11 +7513,30 @@
       "001326"
     ]
   },
+  "630": {
+    "acronym": "ORBl5",
+    "name": "Orbital area, lateral part, layer 5",
+    "color_hex_triplet": "248A5E",
+    "file_count": 30,
+    "dandiset_count": 3,
+    "dandisets": [
+      "000473",
+      "001260",
+      "001326"
+    ],
+    "total_file_count": 30,
+    "total_dandiset_count": 3,
+    "total_dandisets": [
+      "000473",
+      "001260",
+      "001326"
+    ]
+  },
   "1125": {
     "acronym": "ORBvl5",
     "name": "Orbital area, ventrolateral part, layer 5",
     "color_hex_triplet": "248A5E",
-    "file_count": 29,
+    "file_count": 36,
     "dandiset_count": 4,
     "dandisets": [
       "000473",
@@ -7544,7 +7544,7 @@
       "001260",
       "001326"
     ],
-    "total_file_count": 29,
+    "total_file_count": 36,
     "total_dandiset_count": 4,
     "total_dandisets": [
       "000473",
@@ -7557,7 +7557,7 @@
     "acronym": "ORBvl6a",
     "name": "Orbital area, ventrolateral part, layer 6a",
     "color_hex_triplet": "248A5E",
-    "file_count": 32,
+    "file_count": 41,
     "dandiset_count": 4,
     "dandisets": [
       "000473",
@@ -7565,7 +7565,7 @@
       "001260",
       "001637"
     ],
-    "total_file_count": 32,
+    "total_file_count": 41,
     "total_dandiset_count": 4,
     "total_dandisets": [
       "000473",
@@ -7578,7 +7578,7 @@
     "acronym": "ILA6a",
     "name": "Infralimbic area, layer 6a",
     "color_hex_triplet": "59B363",
-    "file_count": 70,
+    "file_count": 81,
     "dandiset_count": 5,
     "dandisets": [
       "000473",
@@ -7587,7 +7587,7 @@
       "001260",
       "001637"
     ],
-    "total_file_count": 70,
+    "total_file_count": 81,
     "total_dandiset_count": 5,
     "total_dandisets": [
       "000473",
@@ -7601,7 +7601,7 @@
     "acronym": "ORBm6a",
     "name": "Orbital area, medial part, layer 6a",
     "color_hex_triplet": "248A5E",
-    "file_count": 44,
+    "file_count": 51,
     "dandiset_count": 5,
     "dandisets": [
       "000473",
@@ -7610,7 +7610,7 @@
       "001326",
       "001637"
     ],
-    "total_file_count": 44,
+    "total_file_count": 51,
     "total_dandiset_count": 5,
     "total_dandisets": [
       "000473",
@@ -7624,14 +7624,14 @@
     "acronym": "ORBvl2/3",
     "name": "Orbital area, ventrolateral part, layer 2/3",
     "color_hex_triplet": "248A5E",
-    "file_count": 21,
+    "file_count": 27,
     "dandiset_count": 3,
     "dandisets": [
       "000473",
       "001260",
       "001326"
     ],
-    "total_file_count": 21,
+    "total_file_count": 27,
     "total_dandiset_count": 3,
     "total_dandisets": [
       "000473",
@@ -7643,7 +7643,7 @@
     "acronym": "PL6a",
     "name": "Prelimbic area, layer 6a",
     "color_hex_triplet": "2FA850",
-    "file_count": 118,
+    "file_count": 136,
     "dandiset_count": 8,
     "dandisets": [
       "000473",
@@ -7655,7 +7655,7 @@
       "001417",
       "001637"
     ],
-    "total_file_count": 118,
+    "total_file_count": 136,
     "total_dandiset_count": 8,
     "total_dandisets": [
       "000473",
@@ -7672,7 +7672,7 @@
     "acronym": "ACAv2/3",
     "name": "Anterior cingulate area, ventral part, layer 2/3",
     "color_hex_triplet": "40A666",
-    "file_count": 31,
+    "file_count": 33,
     "dandiset_count": 8,
     "dandisets": [
       "000473",
@@ -7684,7 +7684,7 @@
       "001417",
       "001637"
     ],
-    "total_file_count": 31,
+    "total_file_count": 33,
     "total_dandiset_count": 8,
     "total_dandisets": [
       "000473",
@@ -7701,7 +7701,7 @@
     "acronym": "ILA2/3",
     "name": "Infralimbic area, layer 2/3",
     "color_hex_triplet": "59B363",
-    "file_count": 38,
+    "file_count": 41,
     "dandiset_count": 6,
     "dandisets": [
       "000473",
@@ -7711,7 +7711,7 @@
       "001417",
       "001637"
     ],
-    "total_file_count": 38,
+    "total_file_count": 41,
     "total_dandiset_count": 6,
     "total_dandisets": [
       "000473",
@@ -7726,7 +7726,7 @@
     "acronym": "PL2/3",
     "name": "Prelimbic area, layer 2/3",
     "color_hex_triplet": "2FA850",
-    "file_count": 27,
+    "file_count": 30,
     "dandiset_count": 6,
     "dandisets": [
       "000473",
@@ -7736,7 +7736,7 @@
       "001417",
       "001637"
     ],
-    "total_file_count": 27,
+    "total_file_count": 30,
     "total_dandiset_count": 6,
     "total_dandisets": [
       "000473",
@@ -7751,14 +7751,14 @@
     "acronym": "ORBm2/3",
     "name": "Orbital area, medial part, layer 2/3",
     "color_hex_triplet": "248A5E",
-    "file_count": 7,
+    "file_count": 9,
     "dandiset_count": 3,
     "dandisets": [
       "000473",
       "000690",
       "001260"
     ],
-    "total_file_count": 7,
+    "total_file_count": 9,
     "total_dandiset_count": 3,
     "total_dandisets": [
       "000473",
@@ -7770,7 +7770,7 @@
     "acronym": "ACAd6a",
     "name": "Anterior cingulate area, dorsal part, layer 6a",
     "color_hex_triplet": "40A666",
-    "file_count": 101,
+    "file_count": 115,
     "dandiset_count": 8,
     "dandisets": [
       "000473",
@@ -7782,7 +7782,7 @@
       "001417",
       "001637"
     ],
-    "total_file_count": 101,
+    "total_file_count": 115,
     "total_dandiset_count": 8,
     "total_dandisets": [
       "000473",
@@ -7799,13 +7799,13 @@
     "acronym": "ORBvl1",
     "name": "Orbital area, ventrolateral part, layer 1",
     "color_hex_triplet": "248A5E",
-    "file_count": 5,
+    "file_count": 6,
     "dandiset_count": 2,
     "dandisets": [
       "000473",
       "001260"
     ],
-    "total_file_count": 5,
+    "total_file_count": 6,
     "total_dandiset_count": 2,
     "total_dandisets": [
       "000473",
@@ -7816,7 +7816,7 @@
     "acronym": "ILA6b",
     "name": "Infralimbic area, layer 6b",
     "color_hex_triplet": "59B363",
-    "file_count": 12,
+    "file_count": 14,
     "dandiset_count": 6,
     "dandisets": [
       "000473",
@@ -7826,7 +7826,7 @@
       "001417",
       "001637"
     ],
-    "total_file_count": 12,
+    "total_file_count": 14,
     "total_dandiset_count": 6,
     "total_dandisets": [
       "000473",
@@ -7841,7 +7841,7 @@
     "acronym": "PL6b",
     "name": "Prelimbic area, layer 6b",
     "color_hex_triplet": "2FA850",
-    "file_count": 36,
+    "file_count": 41,
     "dandiset_count": 7,
     "dandisets": [
       "000473",
@@ -7852,7 +7852,7 @@
       "001417",
       "001637"
     ],
-    "total_file_count": 36,
+    "total_file_count": 41,
     "total_dandiset_count": 7,
     "total_dandisets": [
       "000473",
@@ -7868,7 +7868,7 @@
     "acronym": "PL1",
     "name": "Prelimbic area, layer 1",
     "color_hex_triplet": "2FA850",
-    "file_count": 14,
+    "file_count": 15,
     "dandiset_count": 6,
     "dandisets": [
       "000473",
@@ -7878,7 +7878,7 @@
       "001417",
       "001637"
     ],
-    "total_file_count": 14,
+    "total_file_count": 15,
     "total_dandiset_count": 6,
     "total_dandisets": [
       "000473",
@@ -7910,7 +7910,7 @@
     "acronym": "EPd",
     "name": "Endopiriform nucleus, dorsal part",
     "color_hex_triplet": "A0EE9D",
-    "file_count": 9,
+    "file_count": 11,
     "dandiset_count": 4,
     "dandisets": [
       "000017",
@@ -7918,7 +7918,7 @@
       "001260",
       "001326"
     ],
-    "total_file_count": 9,
+    "total_file_count": 11,
     "total_dandiset_count": 4,
     "total_dandisets": [
       "000017",
@@ -7931,7 +7931,7 @@
     "acronym": "MOs6b",
     "name": "Secondary motor area, layer 6b",
     "color_hex_triplet": "1F9D5A",
-    "file_count": 41,
+    "file_count": 43,
     "dandiset_count": 6,
     "dandisets": [
       "000473",
@@ -7941,7 +7941,7 @@
       "001417",
       "001637"
     ],
-    "total_file_count": 41,
+    "total_file_count": 43,
     "total_dandiset_count": 6,
     "total_dandisets": [
       "000473",
@@ -7956,7 +7956,7 @@
     "acronym": "ORBl6a",
     "name": "Orbital area, lateral part, layer 6a",
     "color_hex_triplet": "248A5E",
-    "file_count": 14,
+    "file_count": 20,
     "dandiset_count": 4,
     "dandisets": [
       "000473",
@@ -7964,7 +7964,7 @@
       "001260",
       "001326"
     ],
-    "total_file_count": 14,
+    "total_file_count": 20,
     "total_dandiset_count": 4,
     "total_dandisets": [
       "000473",
@@ -7987,7 +7987,7 @@
       "000690",
       "001051"
     ],
-    "total_file_count": 1838,
+    "total_file_count": 1843,
     "total_dandiset_count": 18,
     "total_dandisets": [
       "000017",
@@ -8019,7 +8019,7 @@
     "dandisets": [
       "001051"
     ],
-    "total_file_count": 43,
+    "total_file_count": 49,
     "total_dandiset_count": 5,
     "total_dandisets": [
       "000473",
@@ -8041,7 +8041,7 @@
       "000022",
       "001051"
     ],
-    "total_file_count": 601,
+    "total_file_count": 602,
     "total_dandiset_count": 15,
     "total_dandisets": [
       "000017",
@@ -8071,7 +8071,7 @@
       "000017",
       "001051"
     ],
-    "total_file_count": 87,
+    "total_file_count": 99,
     "total_dandiset_count": 7,
     "total_dandisets": [
       "000017",
@@ -8093,7 +8093,7 @@
       "000017",
       "001051"
     ],
-    "total_file_count": 1186,
+    "total_file_count": 1216,
     "total_dandiset_count": 14,
     "total_dandisets": [
       "000017",
@@ -8310,7 +8310,7 @@
       "000022",
       "001051"
     ],
-    "total_file_count": 57,
+    "total_file_count": 60,
     "total_dandiset_count": 5,
     "total_dandisets": [
       "000021",
@@ -8433,7 +8433,7 @@
     "dandisets": [
       "001051"
     ],
-    "total_file_count": 11,
+    "total_file_count": 17,
     "total_dandiset_count": 3,
     "total_dandisets": [
       "001051",
@@ -8468,7 +8468,7 @@
       "000017",
       "001051"
     ],
-    "total_file_count": 19,
+    "total_file_count": 28,
     "total_dandiset_count": 4,
     "total_dandisets": [
       "000017",
@@ -8617,7 +8617,7 @@
     "dandisets": [
       "001051"
     ],
-    "total_file_count": 95,
+    "total_file_count": 118,
     "total_dandiset_count": 6,
     "total_dandisets": [
       "000473",
@@ -8637,7 +8637,7 @@
     "dandisets": [
       "001051"
     ],
-    "total_file_count": 57,
+    "total_file_count": 82,
     "total_dandiset_count": 5,
     "total_dandisets": [
       "000473",
@@ -8713,7 +8713,7 @@
     "dandisets": [
       "001172"
     ],
-    "total_file_count": 17784,
+    "total_file_count": 18174,
     "total_dandiset_count": 43,
     "total_dandisets": [
       "000017",
@@ -8869,7 +8869,7 @@
     "acronym": "VISal1",
     "name": "Anterolateral visual area, layer 1",
     "color_hex_triplet": "08858C",
-    "file_count": 110,
+    "file_count": 111,
     "dandiset_count": 8,
     "dandisets": [
       "000248",
@@ -8881,7 +8881,7 @@
       "001416",
       "001417"
     ],
-    "total_file_count": 110,
+    "total_file_count": 111,
     "total_dandiset_count": 8,
     "total_dandisets": [
       "000248",
@@ -8898,7 +8898,7 @@
     "acronym": "VISal2/3",
     "name": "Anterolateral visual area, layer 2/3",
     "color_hex_triplet": "08858C",
-    "file_count": 115,
+    "file_count": 119,
     "dandiset_count": 8,
     "dandisets": [
       "000248",
@@ -8910,7 +8910,7 @@
       "001416",
       "001417"
     ],
-    "total_file_count": 115,
+    "total_file_count": 119,
     "total_dandiset_count": 8,
     "total_dandisets": [
       "000248",
@@ -8927,7 +8927,7 @@
     "acronym": "VISal4",
     "name": "Anterolateral visual area, layer 4",
     "color_hex_triplet": "08858C",
-    "file_count": 113,
+    "file_count": 115,
     "dandiset_count": 8,
     "dandisets": [
       "000248",
@@ -8939,7 +8939,7 @@
       "001416",
       "001417"
     ],
-    "total_file_count": 113,
+    "total_file_count": 115,
     "total_dandiset_count": 8,
     "total_dandisets": [
       "000248",
@@ -9877,13 +9877,13 @@
     "acronym": "TEa5",
     "name": "Temporal association areas, layer 5",
     "color_hex_triplet": "15B0B3",
-    "file_count": 3,
+    "file_count": 5,
     "dandiset_count": 2,
     "dandisets": [
       "001191",
       "001260"
     ],
-    "total_file_count": 3,
+    "total_file_count": 5,
     "total_dandiset_count": 2,
     "total_dandisets": [
       "001191",
@@ -9943,7 +9943,7 @@
     "acronym": "MOp1",
     "name": "Primary motor area, Layer 1",
     "color_hex_triplet": "1F9D5A",
-    "file_count": 71,
+    "file_count": 72,
     "dandiset_count": 6,
     "dandisets": [
       "000563",
@@ -9953,7 +9953,7 @@
       "001326",
       "001637"
     ],
-    "total_file_count": 71,
+    "total_file_count": 72,
     "total_dandiset_count": 6,
     "total_dandisets": [
       "000563",
@@ -9968,7 +9968,7 @@
     "acronym": "MOp2/3",
     "name": "Primary motor area, Layer 2/3",
     "color_hex_triplet": "1F9D5A",
-    "file_count": 74,
+    "file_count": 75,
     "dandiset_count": 6,
     "dandisets": [
       "000563",
@@ -9978,7 +9978,7 @@
       "001326",
       "001637"
     ],
-    "total_file_count": 74,
+    "total_file_count": 75,
     "total_dandiset_count": 6,
     "total_dandisets": [
       "000563",
@@ -9993,7 +9993,7 @@
     "acronym": "MOp5",
     "name": "Primary motor area, Layer 5",
     "color_hex_triplet": "1F9D5A",
-    "file_count": 71,
+    "file_count": 72,
     "dandiset_count": 6,
     "dandisets": [
       "000563",
@@ -10003,7 +10003,7 @@
       "001326",
       "001637"
     ],
-    "total_file_count": 71,
+    "total_file_count": 72,
     "total_dandiset_count": 6,
     "total_dandisets": [
       "000563",
@@ -10018,7 +10018,7 @@
     "acronym": "VISa2/3",
     "name": "Anterior area, layer 2/3",
     "color_hex_triplet": "009FAC",
-    "file_count": 69,
+    "file_count": 71,
     "dandiset_count": 4,
     "dandisets": [
       "001191",
@@ -10026,7 +10026,7 @@
       "001417",
       "001637"
     ],
-    "total_file_count": 69,
+    "total_file_count": 71,
     "total_dandiset_count": 4,
     "total_dandisets": [
       "001191",
@@ -10039,7 +10039,7 @@
     "acronym": "VISa4",
     "name": "Anterior area, layer 4",
     "color_hex_triplet": "009FAC",
-    "file_count": 52,
+    "file_count": 54,
     "dandiset_count": 4,
     "dandisets": [
       "001191",
@@ -10047,7 +10047,7 @@
       "001417",
       "001637"
     ],
-    "total_file_count": 52,
+    "total_file_count": 54,
     "total_dandiset_count": 4,
     "total_dandisets": [
       "001191",
@@ -10060,7 +10060,7 @@
     "acronym": "VISa5",
     "name": "Anterior area, layer 5",
     "color_hex_triplet": "009FAC",
-    "file_count": 44,
+    "file_count": 46,
     "dandiset_count": 4,
     "dandisets": [
       "001191",
@@ -10068,7 +10068,7 @@
       "001417",
       "001637"
     ],
-    "total_file_count": 44,
+    "total_file_count": 46,
     "total_dandiset_count": 4,
     "total_dandisets": [
       "001191",
@@ -10081,7 +10081,7 @@
     "acronym": "VISa6a",
     "name": "Anterior area, layer 6a",
     "color_hex_triplet": "009FAC",
-    "file_count": 33,
+    "file_count": 34,
     "dandiset_count": 5,
     "dandisets": [
       "000690",
@@ -10090,7 +10090,7 @@
       "001417",
       "001637"
     ],
-    "total_file_count": 33,
+    "total_file_count": 34,
     "total_dandiset_count": 5,
     "total_dandisets": [
       "000690",
@@ -10104,7 +10104,7 @@
     "acronym": "VISa6b",
     "name": "Anterior area, layer 6b",
     "color_hex_triplet": "009FAC",
-    "file_count": 26,
+    "file_count": 27,
     "dandiset_count": 5,
     "dandisets": [
       "000690",
@@ -10113,7 +10113,7 @@
       "001417",
       "001637"
     ],
-    "total_file_count": 26,
+    "total_file_count": 27,
     "total_dandiset_count": 5,
     "total_dandisets": [
       "000690",
@@ -10127,7 +10127,7 @@
     "acronym": "MOp6a",
     "name": "Primary motor area, Layer 6a",
     "color_hex_triplet": "1F9D5A",
-    "file_count": 65,
+    "file_count": 66,
     "dandiset_count": 6,
     "dandisets": [
       "000563",
@@ -10137,7 +10137,7 @@
       "001326",
       "001637"
     ],
-    "total_file_count": 65,
+    "total_file_count": 66,
     "total_dandiset_count": 6,
     "total_dandisets": [
       "000563",
@@ -10210,7 +10210,7 @@
     "acronym": "ACAv5",
     "name": "Anterior cingulate area, ventral part, layer 5",
     "color_hex_triplet": "40A666",
-    "file_count": 32,
+    "file_count": 36,
     "dandiset_count": 6,
     "dandisets": [
       "000690",
@@ -10220,7 +10220,7 @@
       "001417",
       "001637"
     ],
-    "total_file_count": 32,
+    "total_file_count": 36,
     "total_dandiset_count": 6,
     "total_dandisets": [
       "000690",
@@ -10235,7 +10235,7 @@
     "acronym": "ACAv6a",
     "name": "Anterior cingulate area, ventral part, 6a",
     "color_hex_triplet": "40A666",
-    "file_count": 41,
+    "file_count": 47,
     "dandiset_count": 6,
     "dandisets": [
       "000563",
@@ -10245,7 +10245,7 @@
       "001417",
       "001637"
     ],
-    "total_file_count": 41,
+    "total_file_count": 47,
     "total_dandiset_count": 6,
     "total_dandisets": [
       "000563",
@@ -10260,7 +10260,7 @@
     "acronym": "ACAv6b",
     "name": "Anterior cingulate area, ventral part, 6b",
     "color_hex_triplet": "40A666",
-    "file_count": 26,
+    "file_count": 28,
     "dandiset_count": 5,
     "dandisets": [
       "000563",
@@ -10269,7 +10269,7 @@
       "001417",
       "001637"
     ],
-    "total_file_count": 26,
+    "total_file_count": 28,
     "total_dandiset_count": 5,
     "total_dandisets": [
       "000563",
@@ -10283,12 +10283,12 @@
     "acronym": "ORBl6b",
     "name": "Orbital area, lateral part, layer 6b",
     "color_hex_triplet": "248A5E",
-    "file_count": 3,
+    "file_count": 6,
     "dandiset_count": 1,
     "dandisets": [
       "001260"
     ],
-    "total_file_count": 3,
+    "total_file_count": 6,
     "total_dandiset_count": 1,
     "total_dandisets": [
       "001260"
@@ -10298,14 +10298,14 @@
     "acronym": "FRP5",
     "name": "Frontal pole, layer 5",
     "color_hex_triplet": "268F45",
-    "file_count": 8,
+    "file_count": 9,
     "dandiset_count": 3,
     "dandisets": [
       "000690",
       "001260",
       "001326"
     ],
-    "total_file_count": 8,
+    "total_file_count": 9,
     "total_dandiset_count": 3,
     "total_dandisets": [
       "000690",
@@ -10317,7 +10317,7 @@
     "acronym": "SSp-bfd2/3",
     "name": "Primary somatosensory area, barrel field, layer 2/3",
     "color_hex_triplet": "188064",
-    "file_count": 91,
+    "file_count": 96,
     "dandiset_count": 6,
     "dandisets": [
       "000563",
@@ -10327,7 +10327,7 @@
       "001417",
       "001637"
     ],
-    "total_file_count": 91,
+    "total_file_count": 96,
     "total_dandiset_count": 6,
     "total_dandisets": [
       "000563",
@@ -10342,7 +10342,7 @@
     "acronym": "SSp-bfd4",
     "name": "Primary somatosensory area, barrel field, layer 4",
     "color_hex_triplet": "188064",
-    "file_count": 101,
+    "file_count": 106,
     "dandiset_count": 6,
     "dandisets": [
       "000563",
@@ -10352,7 +10352,7 @@
       "001417",
       "001637"
     ],
-    "total_file_count": 101,
+    "total_file_count": 106,
     "total_dandiset_count": 6,
     "total_dandisets": [
       "000563",
@@ -10367,7 +10367,7 @@
     "acronym": "SSp-bfd5",
     "name": "Primary somatosensory area, barrel field, layer 5",
     "color_hex_triplet": "188064",
-    "file_count": 117,
+    "file_count": 121,
     "dandiset_count": 6,
     "dandisets": [
       "000563",
@@ -10377,7 +10377,7 @@
       "001417",
       "001637"
     ],
-    "total_file_count": 117,
+    "total_file_count": 121,
     "total_dandiset_count": 6,
     "total_dandisets": [
       "000563",
@@ -10392,7 +10392,7 @@
     "acronym": "SSp-bfd6a",
     "name": "Primary somatosensory area, barrel field, layer 6a",
     "color_hex_triplet": "188064",
-    "file_count": 122,
+    "file_count": 126,
     "dandiset_count": 6,
     "dandisets": [
       "000563",
@@ -10402,7 +10402,7 @@
       "001417",
       "001637"
     ],
-    "total_file_count": 122,
+    "total_file_count": 126,
     "total_dandiset_count": 6,
     "total_dandisets": [
       "000563",
@@ -10417,7 +10417,7 @@
     "acronym": "SSp-bfd6b",
     "name": "Primary somatosensory area, barrel field, layer 6b",
     "color_hex_triplet": "188064",
-    "file_count": 117,
+    "file_count": 119,
     "dandiset_count": 6,
     "dandisets": [
       "000563",
@@ -10427,7 +10427,7 @@
       "001417",
       "001637"
     ],
-    "total_file_count": 117,
+    "total_file_count": 119,
     "total_dandiset_count": 6,
     "total_dandisets": [
       "000563",
@@ -10442,13 +10442,13 @@
     "acronym": "SSp-tr5",
     "name": "Primary somatosensory area, trunk, layer 5",
     "color_hex_triplet": "188064",
-    "file_count": 18,
+    "file_count": 20,
     "dandiset_count": 2,
     "dandisets": [
       "001260",
       "001637"
     ],
-    "total_file_count": 18,
+    "total_file_count": 20,
     "total_dandiset_count": 2,
     "total_dandisets": [
       "001260",
@@ -10459,14 +10459,14 @@
     "acronym": "SSp-tr6a",
     "name": "Primary somatosensory area, trunk, layer 6a",
     "color_hex_triplet": "188064",
-    "file_count": 33,
+    "file_count": 35,
     "dandiset_count": 3,
     "dandisets": [
       "001260",
       "001637",
       "001701"
     ],
-    "total_file_count": 33,
+    "total_file_count": 35,
     "total_dandiset_count": 3,
     "total_dandisets": [
       "001260",
@@ -10478,14 +10478,14 @@
     "acronym": "SSp-tr6b",
     "name": "Primary somatosensory area, trunk, layer 6b",
     "color_hex_triplet": "188064",
-    "file_count": 47,
+    "file_count": 48,
     "dandiset_count": 3,
     "dandisets": [
       "001260",
       "001637",
       "001701"
     ],
-    "total_file_count": 47,
+    "total_file_count": 48,
     "total_dandiset_count": 3,
     "total_dandisets": [
       "001260",
@@ -10497,14 +10497,14 @@
     "acronym": "SSp-ll6a",
     "name": "Primary somatosensory area, lower limb, layer 6a",
     "color_hex_triplet": "188064",
-    "file_count": 6,
+    "file_count": 7,
     "dandiset_count": 3,
     "dandisets": [
       "001260",
       "001326",
       "001637"
     ],
-    "total_file_count": 6,
+    "total_file_count": 7,
     "total_dandiset_count": 3,
     "total_dandisets": [
       "001260",
@@ -10516,14 +10516,14 @@
     "acronym": "SSp-ll6b",
     "name": "Primary somatosensory area, lower limb, layer 6b",
     "color_hex_triplet": "188064",
-    "file_count": 6,
+    "file_count": 7,
     "dandiset_count": 3,
     "dandisets": [
       "001260",
       "001326",
       "001637"
     ],
-    "total_file_count": 6,
+    "total_file_count": 7,
     "total_dandiset_count": 3,
     "total_dandisets": [
       "001260",
@@ -10535,13 +10535,13 @@
     "acronym": "SSp-tr2/3",
     "name": "Primary somatosensory area, trunk, layer 2/3",
     "color_hex_triplet": "188064",
-    "file_count": 10,
+    "file_count": 11,
     "dandiset_count": 2,
     "dandisets": [
       "001260",
       "001637"
     ],
-    "total_file_count": 10,
+    "total_file_count": 11,
     "total_dandiset_count": 2,
     "total_dandisets": [
       "001260",
@@ -10552,13 +10552,13 @@
     "acronym": "SSp-tr4",
     "name": "Primary somatosensory area, trunk, layer 4",
     "color_hex_triplet": "188064",
-    "file_count": 12,
+    "file_count": 13,
     "dandiset_count": 2,
     "dandisets": [
       "001260",
       "001637"
     ],
-    "total_file_count": 12,
+    "total_file_count": 13,
     "total_dandiset_count": 2,
     "total_dandisets": [
       "001260",
@@ -10569,13 +10569,13 @@
     "acronym": "AId5",
     "name": "Agranular insular area, dorsal part, layer 5",
     "color_hex_triplet": "219866",
-    "file_count": 4,
+    "file_count": 6,
     "dandiset_count": 2,
     "dandisets": [
       "001260",
       "001326"
     ],
-    "total_file_count": 4,
+    "total_file_count": 6,
     "total_dandiset_count": 2,
     "total_dandisets": [
       "001260",
@@ -10585,40 +10585,6 @@
   "783": {
     "acronym": "AId6a",
     "name": "Agranular insular area, dorsal part, layer 6a",
-    "color_hex_triplet": "219866",
-    "file_count": 4,
-    "dandiset_count": 2,
-    "dandisets": [
-      "001260",
-      "001326"
-    ],
-    "total_file_count": 4,
-    "total_dandiset_count": 2,
-    "total_dandisets": [
-      "001260",
-      "001326"
-    ]
-  },
-  "694": {
-    "acronym": "AIv2/3",
-    "name": "Agranular insular area, ventral part, layer 2/3",
-    "color_hex_triplet": "219866",
-    "file_count": 4,
-    "dandiset_count": 2,
-    "dandisets": [
-      "001260",
-      "001326"
-    ],
-    "total_file_count": 4,
-    "total_dandiset_count": 2,
-    "total_dandisets": [
-      "001260",
-      "001326"
-    ]
-  },
-  "800": {
-    "acronym": "AIv5",
-    "name": "Agranular insular area, ventral part, layer 5",
     "color_hex_triplet": "219866",
     "file_count": 5,
     "dandiset_count": 2,
@@ -10633,16 +10599,50 @@
       "001326"
     ]
   },
+  "694": {
+    "acronym": "AIv2/3",
+    "name": "Agranular insular area, ventral part, layer 2/3",
+    "color_hex_triplet": "219866",
+    "file_count": 6,
+    "dandiset_count": 2,
+    "dandisets": [
+      "001260",
+      "001326"
+    ],
+    "total_file_count": 6,
+    "total_dandiset_count": 2,
+    "total_dandisets": [
+      "001260",
+      "001326"
+    ]
+  },
+  "800": {
+    "acronym": "AIv5",
+    "name": "Agranular insular area, ventral part, layer 5",
+    "color_hex_triplet": "219866",
+    "file_count": 7,
+    "dandiset_count": 2,
+    "dandisets": [
+      "001260",
+      "001326"
+    ],
+    "total_file_count": 7,
+    "total_dandiset_count": 2,
+    "total_dandisets": [
+      "001260",
+      "001326"
+    ]
+  },
   "862": {
     "acronym": "SSs6a",
     "name": "Supplemental somatosensory area, layer 6a",
     "color_hex_triplet": "188064",
-    "file_count": 2,
+    "file_count": 4,
     "dandiset_count": 1,
     "dandisets": [
       "001260"
     ],
-    "total_file_count": 2,
+    "total_file_count": 4,
     "total_dandiset_count": 1,
     "total_dandisets": [
       "001260"
@@ -10652,13 +10652,13 @@
     "acronym": "SSs6b",
     "name": "Supplemental somatosensory area, layer 6b",
     "color_hex_triplet": "188064",
-    "file_count": 3,
+    "file_count": 5,
     "dandiset_count": 2,
     "dandisets": [
       "001260",
       "001326"
     ],
-    "total_file_count": 3,
+    "total_file_count": 5,
     "total_dandiset_count": 2,
     "total_dandisets": [
       "001260",
@@ -10786,12 +10786,12 @@
     "acronym": "AIv1",
     "name": "Agranular insular area, ventral part, layer 1",
     "color_hex_triplet": "219866",
-    "file_count": 1,
+    "file_count": 2,
     "dandiset_count": 1,
     "dandisets": [
       "001260"
     ],
-    "total_file_count": 1,
+    "total_file_count": 2,
     "total_dandiset_count": 1,
     "total_dandisets": [
       "001260"
@@ -10801,12 +10801,12 @@
     "acronym": "lot",
     "name": "lateral olfactory tract, body",
     "color_hex_triplet": "CCCCCC",
-    "file_count": 1,
+    "file_count": 2,
     "dandiset_count": 1,
     "dandisets": [
       "001260"
     ],
-    "total_file_count": 1,
+    "total_file_count": 2,
     "total_dandiset_count": 1,
     "total_dandisets": [
       "001260"
@@ -10815,6 +10815,205 @@
   "252": {
     "acronym": "AUDd5",
     "name": "Dorsal auditory area, layer 5",
+    "color_hex_triplet": "019399",
+    "file_count": 8,
+    "dandiset_count": 1,
+    "dandisets": [
+      "001260"
+    ],
+    "total_file_count": 8,
+    "total_dandiset_count": 1,
+    "total_dandisets": [
+      "001260"
+    ]
+  },
+  "156": {
+    "acronym": "AUDd6a",
+    "name": "Dorsal auditory area, layer 6a",
+    "color_hex_triplet": "019399",
+    "file_count": 6,
+    "dandiset_count": 1,
+    "dandisets": [
+      "001260"
+    ],
+    "total_file_count": 6,
+    "total_dandiset_count": 1,
+    "total_dandisets": [
+      "001260"
+    ]
+  },
+  "243": {
+    "acronym": "AUDd6b",
+    "name": "Dorsal auditory area, layer 6b",
+    "color_hex_triplet": "019399",
+    "file_count": 6,
+    "dandiset_count": 1,
+    "dandisets": [
+      "001260"
+    ],
+    "total_file_count": 6,
+    "total_dandiset_count": 1,
+    "total_dandisets": [
+      "001260"
+    ]
+  },
+  "806": {
+    "acronym": "SSs2/3",
+    "name": "Supplemental somatosensory area, layer 2/3",
+    "color_hex_triplet": "188064",
+    "file_count": 3,
+    "dandiset_count": 1,
+    "dandisets": [
+      "001260"
+    ],
+    "total_file_count": 3,
+    "total_dandiset_count": 1,
+    "total_dandisets": [
+      "001260"
+    ]
+  },
+  "1035": {
+    "acronym": "SSs4",
+    "name": "Supplemental somatosensory area, layer 4",
+    "color_hex_triplet": "188064",
+    "file_count": 4,
+    "dandiset_count": 1,
+    "dandisets": [
+      "001260"
+    ],
+    "total_file_count": 4,
+    "total_dandiset_count": 1,
+    "total_dandisets": [
+      "001260"
+    ]
+  },
+  "1090": {
+    "acronym": "SSs5",
+    "name": "Supplemental somatosensory area, layer 5",
+    "color_hex_triplet": "188064",
+    "file_count": 4,
+    "dandiset_count": 1,
+    "dandisets": [
+      "001260"
+    ],
+    "total_file_count": 4,
+    "total_dandiset_count": 1,
+    "total_dandisets": [
+      "001260"
+    ]
+  },
+  "1127": {
+    "acronym": "TEa2/3",
+    "name": "Temporal association areas, layer 2/3",
+    "color_hex_triplet": "15B0B3",
+    "file_count": 4,
+    "dandiset_count": 1,
+    "dandisets": [
+      "001260"
+    ],
+    "total_file_count": 4,
+    "total_dandiset_count": 1,
+    "total_dandisets": [
+      "001260"
+    ]
+  },
+  "234": {
+    "acronym": "TEa4",
+    "name": "Temporal association areas, layer 4",
+    "color_hex_triplet": "15B0B3",
+    "file_count": 4,
+    "dandiset_count": 1,
+    "dandisets": [
+      "001260"
+    ],
+    "total_file_count": 4,
+    "total_dandiset_count": 1,
+    "total_dandisets": [
+      "001260"
+    ]
+  },
+  "312782582": {
+    "acronym": "VISli2/3",
+    "name": "Laterointermediate area, layer 2/3",
+    "color_hex_triplet": "08858C",
+    "file_count": 8,
+    "dandiset_count": 2,
+    "dandisets": [
+      "000690",
+      "001260"
+    ],
+    "total_file_count": 8,
+    "total_dandiset_count": 2,
+    "total_dandisets": [
+      "000690",
+      "001260"
+    ]
+  },
+  "935": {
+    "acronym": "ACAd1",
+    "name": "Anterior cingulate area, dorsal part, layer 1",
+    "color_hex_triplet": "40A666",
+    "file_count": 3,
+    "dandiset_count": 2,
+    "dandisets": [
+      "001260",
+      "001326"
+    ],
+    "total_file_count": 3,
+    "total_dandiset_count": 2,
+    "total_dandisets": [
+      "001260",
+      "001326"
+    ]
+  },
+  "605": {
+    "acronym": "TTv",
+    "name": "Taenia tecta, ventral part",
+    "color_hex_triplet": "62D09F",
+    "file_count": 4,
+    "dandiset_count": 1,
+    "dandisets": [
+      "001260"
+    ],
+    "total_file_count": 4,
+    "total_dandiset_count": 1,
+    "total_dandisets": [
+      "001260"
+    ]
+  },
+  "600": {
+    "acronym": "AUDd2/3",
+    "name": "Dorsal auditory area, layer 2/3",
+    "color_hex_triplet": "019399",
+    "file_count": 3,
+    "dandiset_count": 1,
+    "dandisets": [
+      "001260"
+    ],
+    "total_file_count": 3,
+    "total_dandiset_count": 1,
+    "total_dandisets": [
+      "001260"
+    ]
+  },
+  "678": {
+    "acronym": "AUDd4",
+    "name": "Dorsal auditory area, layer 4",
+    "color_hex_triplet": "019399",
+    "file_count": 5,
+    "dandiset_count": 1,
+    "dandisets": [
+      "001260"
+    ],
+    "total_file_count": 5,
+    "total_dandiset_count": 1,
+    "total_dandisets": [
+      "001260"
+    ]
+  },
+  "1005": {
+    "acronym": "AUDp6b",
+    "name": "Primary auditory area, layer 6b",
     "color_hex_triplet": "019399",
     "file_count": 4,
     "dandiset_count": 1,
@@ -10827,216 +11026,17 @@
       "001260"
     ]
   },
-  "156": {
-    "acronym": "AUDd6a",
-    "name": "Dorsal auditory area, layer 6a",
-    "color_hex_triplet": "019399",
-    "file_count": 3,
-    "dandiset_count": 1,
-    "dandisets": [
-      "001260"
-    ],
-    "total_file_count": 3,
-    "total_dandiset_count": 1,
-    "total_dandisets": [
-      "001260"
-    ]
-  },
-  "243": {
-    "acronym": "AUDd6b",
-    "name": "Dorsal auditory area, layer 6b",
-    "color_hex_triplet": "019399",
-    "file_count": 3,
-    "dandiset_count": 1,
-    "dandisets": [
-      "001260"
-    ],
-    "total_file_count": 3,
-    "total_dandiset_count": 1,
-    "total_dandisets": [
-      "001260"
-    ]
-  },
-  "806": {
-    "acronym": "SSs2/3",
-    "name": "Supplemental somatosensory area, layer 2/3",
-    "color_hex_triplet": "188064",
-    "file_count": 2,
-    "dandiset_count": 1,
-    "dandisets": [
-      "001260"
-    ],
-    "total_file_count": 2,
-    "total_dandiset_count": 1,
-    "total_dandisets": [
-      "001260"
-    ]
-  },
-  "1035": {
-    "acronym": "SSs4",
-    "name": "Supplemental somatosensory area, layer 4",
-    "color_hex_triplet": "188064",
-    "file_count": 2,
-    "dandiset_count": 1,
-    "dandisets": [
-      "001260"
-    ],
-    "total_file_count": 2,
-    "total_dandiset_count": 1,
-    "total_dandisets": [
-      "001260"
-    ]
-  },
-  "1090": {
-    "acronym": "SSs5",
-    "name": "Supplemental somatosensory area, layer 5",
-    "color_hex_triplet": "188064",
-    "file_count": 2,
-    "dandiset_count": 1,
-    "dandisets": [
-      "001260"
-    ],
-    "total_file_count": 2,
-    "total_dandiset_count": 1,
-    "total_dandisets": [
-      "001260"
-    ]
-  },
-  "1127": {
-    "acronym": "TEa2/3",
-    "name": "Temporal association areas, layer 2/3",
-    "color_hex_triplet": "15B0B3",
-    "file_count": 2,
-    "dandiset_count": 1,
-    "dandisets": [
-      "001260"
-    ],
-    "total_file_count": 2,
-    "total_dandiset_count": 1,
-    "total_dandisets": [
-      "001260"
-    ]
-  },
-  "234": {
-    "acronym": "TEa4",
-    "name": "Temporal association areas, layer 4",
-    "color_hex_triplet": "15B0B3",
-    "file_count": 2,
-    "dandiset_count": 1,
-    "dandisets": [
-      "001260"
-    ],
-    "total_file_count": 2,
-    "total_dandiset_count": 1,
-    "total_dandisets": [
-      "001260"
-    ]
-  },
-  "312782582": {
-    "acronym": "VISli2/3",
-    "name": "Laterointermediate area, layer 2/3",
-    "color_hex_triplet": "08858C",
-    "file_count": 7,
-    "dandiset_count": 2,
-    "dandisets": [
-      "000690",
-      "001260"
-    ],
-    "total_file_count": 7,
-    "total_dandiset_count": 2,
-    "total_dandisets": [
-      "000690",
-      "001260"
-    ]
-  },
-  "935": {
-    "acronym": "ACAd1",
-    "name": "Anterior cingulate area, dorsal part, layer 1",
-    "color_hex_triplet": "40A666",
-    "file_count": 2,
-    "dandiset_count": 2,
-    "dandisets": [
-      "001260",
-      "001326"
-    ],
-    "total_file_count": 2,
-    "total_dandiset_count": 2,
-    "total_dandisets": [
-      "001260",
-      "001326"
-    ]
-  },
-  "605": {
-    "acronym": "TTv",
-    "name": "Taenia tecta, ventral part",
-    "color_hex_triplet": "62D09F",
-    "file_count": 2,
-    "dandiset_count": 1,
-    "dandisets": [
-      "001260"
-    ],
-    "total_file_count": 2,
-    "total_dandiset_count": 1,
-    "total_dandisets": [
-      "001260"
-    ]
-  },
-  "600": {
-    "acronym": "AUDd2/3",
-    "name": "Dorsal auditory area, layer 2/3",
-    "color_hex_triplet": "019399",
-    "file_count": 2,
-    "dandiset_count": 1,
-    "dandisets": [
-      "001260"
-    ],
-    "total_file_count": 2,
-    "total_dandiset_count": 1,
-    "total_dandisets": [
-      "001260"
-    ]
-  },
-  "678": {
-    "acronym": "AUDd4",
-    "name": "Dorsal auditory area, layer 4",
-    "color_hex_triplet": "019399",
-    "file_count": 3,
-    "dandiset_count": 1,
-    "dandisets": [
-      "001260"
-    ],
-    "total_file_count": 3,
-    "total_dandiset_count": 1,
-    "total_dandisets": [
-      "001260"
-    ]
-  },
-  "1005": {
-    "acronym": "AUDp6b",
-    "name": "Primary auditory area, layer 6b",
-    "color_hex_triplet": "019399",
-    "file_count": 2,
-    "dandiset_count": 1,
-    "dandisets": [
-      "001260"
-    ],
-    "total_file_count": 2,
-    "total_dandiset_count": 1,
-    "total_dandisets": [
-      "001260"
-    ]
-  },
   "312782586": {
     "acronym": "VISli4",
     "name": "Laterointermediate area, layer 4",
     "color_hex_triplet": "08858C",
-    "file_count": 7,
+    "file_count": 8,
     "dandiset_count": 2,
     "dandisets": [
       "000690",
       "001260"
     ],
-    "total_file_count": 7,
+    "total_file_count": 8,
     "total_dandiset_count": 2,
     "total_dandisets": [
       "000690",
@@ -11047,13 +11047,13 @@
     "acronym": "VISli5",
     "name": "Laterointermediate area, layer 5",
     "color_hex_triplet": "08858C",
-    "file_count": 7,
+    "file_count": 8,
     "dandiset_count": 2,
     "dandisets": [
       "000690",
       "001260"
     ],
-    "total_file_count": 7,
+    "total_file_count": 8,
     "total_dandiset_count": 2,
     "total_dandisets": [
       "000690",
@@ -11064,12 +11064,12 @@
     "acronym": "AUDpo2/3",
     "name": "Posterior auditory area, layer 2/3",
     "color_hex_triplet": "019399",
-    "file_count": 3,
+    "file_count": 6,
     "dandiset_count": 1,
     "dandisets": [
       "001260"
     ],
-    "total_file_count": 3,
+    "total_file_count": 6,
     "total_dandiset_count": 1,
     "total_dandisets": [
       "001260"
@@ -11079,12 +11079,12 @@
     "acronym": "AUDpo5",
     "name": "Posterior auditory area, layer 5",
     "color_hex_triplet": "019399",
-    "file_count": 3,
+    "file_count": 6,
     "dandiset_count": 1,
     "dandisets": [
       "001260"
     ],
-    "total_file_count": 3,
+    "total_file_count": 6,
     "total_dandiset_count": 1,
     "total_dandisets": [
       "001260"
@@ -11094,12 +11094,12 @@
     "acronym": "AUDpo6a",
     "name": "Posterior auditory area, layer 6a",
     "color_hex_triplet": "019399",
-    "file_count": 2,
+    "file_count": 4,
     "dandiset_count": 1,
     "dandisets": [
       "001260"
     ],
-    "total_file_count": 2,
+    "total_file_count": 4,
     "total_dandiset_count": 1,
     "total_dandisets": [
       "001260"
@@ -11109,12 +11109,12 @@
     "acronym": "AUDpo6b",
     "name": "Posterior auditory area, layer 6b",
     "color_hex_triplet": "019399",
-    "file_count": 2,
+    "file_count": 4,
     "dandiset_count": 1,
     "dandisets": [
       "001260"
     ],
-    "total_file_count": 2,
+    "total_file_count": 4,
     "total_dandiset_count": 1,
     "total_dandisets": [
       "001260"
@@ -11124,7 +11124,7 @@
     "acronym": "SSp-bfd1",
     "name": "Primary somatosensory area, barrel field, layer 1",
     "color_hex_triplet": "188064",
-    "file_count": 73,
+    "file_count": 74,
     "dandiset_count": 6,
     "dandisets": [
       "000563",
@@ -11134,7 +11134,7 @@
       "001417",
       "001960"
     ],
-    "total_file_count": 73,
+    "total_file_count": 74,
     "total_dandiset_count": 6,
     "total_dandisets": [
       "000563",
@@ -11149,12 +11149,12 @@
     "acronym": "AUDp5",
     "name": "Primary auditory area, layer 5",
     "color_hex_triplet": "019399",
-    "file_count": 1,
+    "file_count": 2,
     "dandiset_count": 1,
     "dandisets": [
       "001260"
     ],
-    "total_file_count": 1,
+    "total_file_count": 2,
     "total_dandiset_count": 1,
     "total_dandisets": [
       "001260"
@@ -11164,12 +11164,12 @@
     "acronym": "AUDp6a",
     "name": "Primary auditory area, layer 6a",
     "color_hex_triplet": "019399",
-    "file_count": 1,
+    "file_count": 2,
     "dandiset_count": 1,
     "dandisets": [
       "001260"
     ],
-    "total_file_count": 1,
+    "total_file_count": 2,
     "total_dandiset_count": 1,
     "total_dandisets": [
       "001260"
@@ -11179,12 +11179,12 @@
     "acronym": "AUDpo4",
     "name": "Posterior auditory area, layer 4",
     "color_hex_triplet": "019399",
-    "file_count": 2,
+    "file_count": 4,
     "dandiset_count": 1,
     "dandisets": [
       "001260"
     ],
-    "total_file_count": 2,
+    "total_file_count": 4,
     "total_dandiset_count": 1,
     "total_dandisets": [
       "001260"
@@ -11194,13 +11194,13 @@
     "acronym": "ORBl1",
     "name": "Orbital area, lateral part, layer 1",
     "color_hex_triplet": "248A5E",
-    "file_count": 2,
+    "file_count": 3,
     "dandiset_count": 2,
     "dandisets": [
       "001260",
       "001326"
     ],
-    "total_file_count": 2,
+    "total_file_count": 3,
     "total_dandiset_count": 2,
     "total_dandisets": [
       "001260",
@@ -11211,7 +11211,7 @@
     "acronym": "ACAv1",
     "name": "Anterior cingulate area, ventral part, layer 1",
     "color_hex_triplet": "40A666",
-    "file_count": 21,
+    "file_count": 22,
     "dandiset_count": 5,
     "dandisets": [
       "000690",
@@ -11220,7 +11220,7 @@
       "001417",
       "001637"
     ],
-    "total_file_count": 21,
+    "total_file_count": 22,
     "total_dandiset_count": 5,
     "total_dandisets": [
       "000690",
@@ -11294,12 +11294,12 @@
     "acronym": "ORBm1",
     "name": "Orbital area, medial part, layer 1",
     "color_hex_triplet": "248A5E",
-    "file_count": 1,
+    "file_count": 2,
     "dandiset_count": 1,
     "dandisets": [
       "001260"
     ],
-    "total_file_count": 1,
+    "total_file_count": 2,
     "total_dandiset_count": 1,
     "total_dandisets": [
       "001260"
@@ -11309,7 +11309,7 @@
     "acronym": "ILA1",
     "name": "Infralimbic area, layer 1",
     "color_hex_triplet": "59B363",
-    "file_count": 21,
+    "file_count": 22,
     "dandiset_count": 5,
     "dandisets": [
       "000690",
@@ -11318,7 +11318,7 @@
       "001417",
       "001637"
     ],
-    "total_file_count": 21,
+    "total_file_count": 22,
     "total_dandiset_count": 5,
     "total_dandisets": [
       "000690",
@@ -11762,7 +11762,7 @@
     "dandisets": [
       "001839"
     ],
-    "total_file_count": 56,
+    "total_file_count": 64,
     "total_dandiset_count": 4,
     "total_dandisets": [
       "000473",
@@ -11780,7 +11780,7 @@
     "dandisets": [
       "002050"
     ],
-    "total_file_count": 1641,
+    "total_file_count": 1649,
     "total_dandiset_count": 21,
     "total_dandisets": [
       "000017",
@@ -11815,7 +11815,7 @@
     "dandisets": [
       "000017"
     ],
-    "total_file_count": 631,
+    "total_file_count": 684,
     "total_dandiset_count": 12,
     "total_dandisets": [
       "000017",
@@ -11841,7 +11841,7 @@
     "dandisets": [
       "000017"
     ],
-    "total_file_count": 400,
+    "total_file_count": 416,
     "total_dandiset_count": 12,
     "total_dandisets": [
       "000017",
@@ -11916,7 +11916,7 @@
     "dandisets": [
       "000017"
     ],
-    "total_file_count": 249,
+    "total_file_count": 309,
     "total_dandiset_count": 7,
     "total_dandisets": [
       "000017",
@@ -11937,7 +11937,7 @@
     "dandisets": [
       "000017"
     ],
-    "total_file_count": 33,
+    "total_file_count": 62,
     "total_dandiset_count": 2,
     "total_dandisets": [
       "000017",
@@ -11953,7 +11953,7 @@
     "dandisets": [
       "000017"
     ],
-    "total_file_count": 104,
+    "total_file_count": 117,
     "total_dandiset_count": 10,
     "total_dandisets": [
       "000017",
@@ -12073,7 +12073,7 @@
     "dandisets": [
       "000017"
     ],
-    "total_file_count": 11,
+    "total_file_count": 13,
     "total_dandiset_count": 4,
     "total_dandisets": [
       "000017",
@@ -12126,7 +12126,7 @@
     "dandisets": [
       "000017"
     ],
-    "total_file_count": 4566,
+    "total_file_count": 4588,
     "total_dandiset_count": 39,
     "total_dandisets": [
       "000017",
@@ -12180,7 +12180,7 @@
       "000021",
       "000022"
     ],
-    "total_file_count": 10703,
+    "total_file_count": 10713,
     "total_dandiset_count": 33,
     "total_dandisets": [
       "000017",
@@ -12308,7 +12308,7 @@
     "dandisets": [
       "000165"
     ],
-    "total_file_count": 1216,
+    "total_file_count": 1248,
     "total_dandiset_count": 13,
     "total_dandisets": [
       "000165",
@@ -13081,7 +13081,7 @@
     "file_count": 0,
     "dandiset_count": 0,
     "dandisets": [],
-    "total_file_count": 27411,
+    "total_file_count": 27902,
     "total_dandiset_count": 66,
     "total_dandisets": [
       "000003",
@@ -13159,7 +13159,7 @@
     "file_count": 0,
     "dandiset_count": 0,
     "dandisets": [],
-    "total_file_count": 27770,
+    "total_file_count": 28264,
     "total_dandiset_count": 67,
     "total_dandisets": [
       "000003",
@@ -13238,7 +13238,7 @@
     "file_count": 0,
     "dandiset_count": 0,
     "dandisets": [],
-    "total_file_count": 30070,
+    "total_file_count": 30629,
     "total_dandiset_count": 71,
     "total_dandisets": [
       "000003",
@@ -13321,7 +13321,7 @@
     "file_count": 0,
     "dandiset_count": 0,
     "dandisets": [],
-    "total_file_count": 42147,
+    "total_file_count": 42717,
     "total_dandiset_count": 76,
     "total_dandisets": [
       "000003",
@@ -13409,7 +13409,7 @@
     "file_count": 0,
     "dandiset_count": 0,
     "dandisets": [],
-    "total_file_count": 47997,
+    "total_file_count": 48653,
     "total_dandiset_count": 78,
     "total_dandisets": [
       "000003",
@@ -13499,7 +13499,7 @@
     "file_count": 0,
     "dandiset_count": 0,
     "dandisets": [],
-    "total_file_count": 500,
+    "total_file_count": 501,
     "total_dandiset_count": 15,
     "total_dandisets": [
       "000017",
@@ -13526,7 +13526,7 @@
     "file_count": 0,
     "dandiset_count": 0,
     "dandisets": [],
-    "total_file_count": 3115,
+    "total_file_count": 3122,
     "total_dandiset_count": 21,
     "total_dandisets": [
       "000017",
@@ -13559,7 +13559,7 @@
     "file_count": 0,
     "dandiset_count": 0,
     "dandisets": [],
-    "total_file_count": 6578,
+    "total_file_count": 6589,
     "total_dandiset_count": 25,
     "total_dandisets": [
       "000017",
@@ -13596,7 +13596,7 @@
     "file_count": 0,
     "dandiset_count": 0,
     "dandisets": [],
-    "total_file_count": 11388,
+    "total_file_count": 11399,
     "total_dandiset_count": 28,
     "total_dandisets": [
       "000017",
@@ -13636,7 +13636,7 @@
     "file_count": 0,
     "dandiset_count": 0,
     "dandisets": [],
-    "total_file_count": 2004,
+    "total_file_count": 2005,
     "total_dandiset_count": 21,
     "total_dandisets": [
       "000017",
@@ -13782,7 +13782,7 @@
     "file_count": 0,
     "dandiset_count": 0,
     "dandisets": [],
-    "total_file_count": 1867,
+    "total_file_count": 1870,
     "total_dandiset_count": 19,
     "total_dandisets": [
       "000017",
@@ -13813,7 +13813,7 @@
     "file_count": 0,
     "dandiset_count": 0,
     "dandisets": [],
-    "total_file_count": 424,
+    "total_file_count": 426,
     "total_dandiset_count": 14,
     "total_dandisets": [
       "000017",
@@ -13839,7 +13839,7 @@
     "file_count": 0,
     "dandiset_count": 0,
     "dandisets": [],
-    "total_file_count": 674,
+    "total_file_count": 676,
     "total_dandiset_count": 17,
     "total_dandisets": [
       "000017",
@@ -13902,7 +13902,7 @@
     "file_count": 0,
     "dandiset_count": 0,
     "dandisets": [],
-    "total_file_count": 1542,
+    "total_file_count": 1563,
     "total_dandiset_count": 15,
     "total_dandisets": [
       "000165",
@@ -13929,7 +13929,7 @@
     "file_count": 0,
     "dandiset_count": 0,
     "dandisets": [],
-    "total_file_count": 525,
+    "total_file_count": 544,
     "total_dandiset_count": 14,
     "total_dandisets": [
       "000017",
@@ -13955,7 +13955,7 @@
     "file_count": 0,
     "dandiset_count": 0,
     "dandisets": [],
-    "total_file_count": 2300,
+    "total_file_count": 2365,
     "total_dandiset_count": 19,
     "total_dandisets": [
       "000017",
@@ -14000,7 +14000,7 @@
     "file_count": 0,
     "dandiset_count": 0,
     "dandisets": [],
-    "total_file_count": 95,
+    "total_file_count": 96,
     "total_dandiset_count": 10,
     "total_dandisets": [
       "000017",
@@ -14022,7 +14022,7 @@
     "file_count": 0,
     "dandiset_count": 0,
     "dandisets": [],
-    "total_file_count": 961,
+    "total_file_count": 970,
     "total_dandiset_count": 14,
     "total_dandisets": [
       "000021",
@@ -14048,7 +14048,7 @@
     "file_count": 0,
     "dandiset_count": 0,
     "dandisets": [],
-    "total_file_count": 932,
+    "total_file_count": 943,
     "total_dandiset_count": 12,
     "total_dandisets": [
       "000165",
@@ -14072,7 +14072,7 @@
     "file_count": 0,
     "dandiset_count": 0,
     "dandisets": [],
-    "total_file_count": 1340,
+    "total_file_count": 1361,
     "total_dandiset_count": 13,
     "total_dandisets": [
       "000165",
@@ -14111,7 +14111,7 @@
     "file_count": 0,
     "dandiset_count": 0,
     "dandisets": [],
-    "total_file_count": 1352,
+    "total_file_count": 1355,
     "total_dandiset_count": 18,
     "total_dandisets": [
       "000017",
@@ -14157,7 +14157,7 @@
     "file_count": 0,
     "dandiset_count": 0,
     "dandisets": [],
-    "total_file_count": 21,
+    "total_file_count": 27,
     "total_dandiset_count": 4,
     "total_dandisets": [
       "000302",
@@ -14173,7 +14173,7 @@
     "file_count": 0,
     "dandiset_count": 0,
     "dandisets": [],
-    "total_file_count": 586,
+    "total_file_count": 592,
     "total_dandiset_count": 13,
     "total_dandisets": [
       "000302",
@@ -14282,7 +14282,7 @@
     "file_count": 0,
     "dandiset_count": 0,
     "dandisets": [],
-    "total_file_count": 1823,
+    "total_file_count": 1868,
     "total_dandiset_count": 14,
     "total_dandisets": [
       "000165",
@@ -14308,7 +14308,7 @@
     "file_count": 0,
     "dandiset_count": 0,
     "dandisets": [],
-    "total_file_count": 48,
+    "total_file_count": 49,
     "total_dandiset_count": 9,
     "total_dandisets": [
       "000017",
@@ -14407,7 +14407,7 @@
     "file_count": 0,
     "dandiset_count": 0,
     "dandisets": [],
-    "total_file_count": 477,
+    "total_file_count": 490,
     "total_dandiset_count": 10,
     "total_dandisets": [
       "000409",
@@ -14773,7 +14773,7 @@
     "file_count": 0,
     "dandiset_count": 0,
     "dandisets": [],
-    "total_file_count": 398,
+    "total_file_count": 405,
     "total_dandiset_count": 12,
     "total_dandisets": [
       "000017",
@@ -14797,7 +14797,7 @@
     "file_count": 0,
     "dandiset_count": 0,
     "dandisets": [],
-    "total_file_count": 166,
+    "total_file_count": 182,
     "total_dandiset_count": 6,
     "total_dandisets": [
       "000017",
@@ -14919,7 +14919,7 @@
     "file_count": 0,
     "dandiset_count": 0,
     "dandisets": [],
-    "total_file_count": 398,
+    "total_file_count": 400,
     "total_dandiset_count": 14,
     "total_dandisets": [
       "000021",
@@ -14997,7 +14997,7 @@
     "file_count": 0,
     "dandiset_count": 0,
     "dandisets": [],
-    "total_file_count": 1459,
+    "total_file_count": 1562,
     "total_dandiset_count": 12,
     "total_dandisets": [
       "000017",
@@ -15021,7 +15021,7 @@
     "file_count": 0,
     "dandiset_count": 0,
     "dandisets": [],
-    "total_file_count": 1205,
+    "total_file_count": 1244,
     "total_dandiset_count": 14,
     "total_dandisets": [
       "000017",
@@ -15047,7 +15047,7 @@
     "file_count": 0,
     "dandiset_count": 0,
     "dandisets": [],
-    "total_file_count": 1121,
+    "total_file_count": 1122,
     "total_dandiset_count": 17,
     "total_dandisets": [
       "000017",
@@ -15076,7 +15076,7 @@
     "file_count": 0,
     "dandiset_count": 0,
     "dandisets": [],
-    "total_file_count": 13,
+    "total_file_count": 18,
     "total_dandiset_count": 3,
     "total_dandisets": [
       "000473",
@@ -15122,7 +15122,7 @@
     "file_count": 0,
     "dandiset_count": 0,
     "dandisets": [],
-    "total_file_count": 8,
+    "total_file_count": 11,
     "total_dandiset_count": 2,
     "total_dandisets": [
       "001260",
@@ -15178,7 +15178,7 @@
     "file_count": 0,
     "dandiset_count": 0,
     "dandisets": [],
-    "total_file_count": 1,
+    "total_file_count": 2,
     "total_dandiset_count": 1,
     "total_dandisets": [
       "001260"
@@ -15191,7 +15191,7 @@
     "file_count": 0,
     "dandiset_count": 0,
     "dandisets": [],
-    "total_file_count": 15,
+    "total_file_count": 28,
     "total_dandiset_count": 1,
     "total_dandisets": [
       "001260"
@@ -15204,7 +15204,7 @@
     "file_count": 0,
     "dandiset_count": 0,
     "dandisets": [],
-    "total_file_count": 4,
+    "total_file_count": 8,
     "total_dandiset_count": 1,
     "total_dandisets": [
       "001260"
@@ -15217,7 +15217,7 @@
     "file_count": 0,
     "dandiset_count": 0,
     "dandisets": [],
-    "total_file_count": 12,
+    "total_file_count": 24,
     "total_dandiset_count": 1,
     "total_dandisets": [
       "001260"
