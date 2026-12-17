@@ -1,39 +1,39 @@
 {
-  "timestamp": "2026-12-16T03:21:07.423903+00:00",
+  "timestamp": "2026-12-17T03:14:24.729562+00:00",
   "mode": "incremental",
   "dandisets_checked": 10,
-  "dandisets_updated": 3,
-  "assets_processed": 373,
+  "dandisets_updated": 1,
+  "assets_processed": 2,
   "per_atlas": {
     "d99": {
-      "timestamp": "2026-12-16T03:19:44.360671+00:00",
+      "timestamp": "2026-12-17T03:11:54.214638+00:00",
       "mode": "incremental",
       "asset_count": 439
     },
     "nmt": {
-      "timestamp": "2026-12-16T03:20:20.760125+00:00",
+      "timestamp": "2026-12-17T03:12:59.216489+00:00",
       "mode": "incremental",
       "asset_count": 439
     },
     "mebrains": {
-      "timestamp": "2026-12-16T03:20:56.253156+00:00",
+      "timestamp": "2026-12-17T03:14:04.547126+00:00",
       "mode": "incremental",
       "asset_count": 439
     },
     "allen_ccf": {
-      "timestamp": "2026-12-16T03:19:06Z",
-      "watermark": "2026-12-16T03:10:20Z",
+      "timestamp": "2026-12-17T03:10:46Z",
+      "watermark": "2026-12-17T03:10:25Z",
       "mode": "incremental",
       "dandisets_checked": 10,
-      "dandisets_updated": 3,
-      "assets_processed": 373,
-      "scanned_since": "2026-12-15T03:14:31Z"
+      "dandisets_updated": 1,
+      "assets_processed": 2,
+      "scanned_since": "2026-12-16T03:10:20Z"
     },
     "whs_sd": {
-      "timestamp": "2026-12-16T03:21:07.423903+00:00",
+      "timestamp": "2026-12-17T03:14:24.729562+00:00",
       "mode": "incremental",
       "asset_count": 807
     }
   },
-  "date": "2026-12-16"
+  "date": "2026-12-17"
 }
