@@ -3753,8 +3753,8 @@
       "001417",
       "001637"
     ],
-    "total_file_count": 799,
-    "total_dandiset_count": 14,
+    "total_file_count": 828,
+    "total_dandiset_count": 15,
     "total_dandisets": [
       "000017",
       "000021",
@@ -3769,7 +3769,8 @@
       "001260",
       "001326",
       "001417",
-      "001637"
+      "001637",
+      "002179"
     ]
   },
   "754": {
@@ -5924,11 +5925,12 @@
       "000409",
       "001170"
     ],
-    "total_file_count": 18,
-    "total_dandiset_count": 2,
+    "total_file_count": 47,
+    "total_dandiset_count": 3,
     "total_dandisets": [
       "000409",
-      "001170"
+      "001170",
+      "002179"
     ]
   },
   "977": {
@@ -11806,6 +11808,21 @@
       "002050"
     ]
   },
+  "236": {
+    "acronym": "MOBmi",
+    "name": "Main olfactory bulb, mitral layer",
+    "color_hex_triplet": "82C7AE",
+    "file_count": 29,
+    "dandiset_count": 1,
+    "dandisets": [
+      "002179"
+    ],
+    "total_file_count": 29,
+    "total_dandiset_count": 1,
+    "total_dandisets": [
+      "002179"
+    ]
+  },
   "31": {
     "acronym": "ACA",
     "name": "Anterior cingulate area",
@@ -13081,8 +13098,8 @@
     "file_count": 0,
     "dandiset_count": 0,
     "dandisets": [],
-    "total_file_count": 27902,
-    "total_dandiset_count": 66,
+    "total_file_count": 27931,
+    "total_dandiset_count": 67,
     "total_dandisets": [
       "000003",
       "000017",
@@ -13149,7 +13166,8 @@
       "002096",
       "002100",
       "002101",
-      "002105"
+      "002105",
+      "002179"
     ]
   },
   "688": {
@@ -13159,8 +13177,8 @@
     "file_count": 0,
     "dandiset_count": 0,
     "dandisets": [],
-    "total_file_count": 28264,
-    "total_dandiset_count": 67,
+    "total_file_count": 28293,
+    "total_dandiset_count": 68,
     "total_dandisets": [
       "000003",
       "000017",
@@ -13228,7 +13246,8 @@
       "002096",
       "002100",
       "002101",
-      "002105"
+      "002105",
+      "002179"
     ]
   },
   "567": {
@@ -13238,8 +13257,8 @@
     "file_count": 0,
     "dandiset_count": 0,
     "dandisets": [],
-    "total_file_count": 30629,
-    "total_dandiset_count": 71,
+    "total_file_count": 30658,
+    "total_dandiset_count": 72,
     "total_dandisets": [
       "000003",
       "000017",
@@ -13311,7 +13330,8 @@
       "002100",
       "002101",
       "002105",
-      "002170"
+      "002170",
+      "002179"
     ]
   },
   "8": {
@@ -13321,8 +13341,8 @@
     "file_count": 0,
     "dandiset_count": 0,
     "dandisets": [],
-    "total_file_count": 42717,
-    "total_dandiset_count": 76,
+    "total_file_count": 42746,
+    "total_dandiset_count": 77,
     "total_dandisets": [
       "000003",
       "000017",
@@ -13399,7 +13419,8 @@
       "002100",
       "002101",
       "002105",
-      "002170"
+      "002170",
+      "002179"
     ]
   },
   "997": {
@@ -13409,8 +13430,8 @@
     "file_count": 0,
     "dandiset_count": 0,
     "dandisets": [],
-    "total_file_count": 48653,
-    "total_dandiset_count": 78,
+    "total_file_count": 48682,
+    "total_dandiset_count": 79,
     "total_dandisets": [
       "000003",
       "000017",
@@ -13489,7 +13510,8 @@
       "002100",
       "002101",
       "002105",
-      "002170"
+      "002170",
+      "002179"
     ]
   },
   "239": {
