@@ -2446,25 +2446,14 @@ async function showElectrodePointsForAssets(dandisetId, assetRefs, { colorBySess
   }
   if (!coords || coords.length === 0) return;
 
-  // Detect coordinate unit for Allen CCF (micrometers vs 10um voxels).
-  // D99 coordinates are already in mm matching the meshes, no scaling needed.
-  let scale = 1;
-  if (activeAtlas.coordSystem === 'allen') {
-    let maxVal = 0;
-    for (const c of coords) {
-      for (let j = 0; j < 3; j++) {
-        if (Math.abs(c[j]) > maxVal) maxVal = Math.abs(c[j]);
-      }
-    }
-    if (maxVal > 100 && maxVal < 1500) scale = 10;
-  }
-
+  // The pipeline writes coordinates in the unit of the atlas meshes (µm for
+  // the Allen CCF, mm for the others), so no scaling is needed here.
   const geometry = new THREE.BufferGeometry();
   const positions = new Float32Array(coords.length * 3);
   for (let i = 0; i < coords.length; i++) {
-    positions[i * 3] = coords[i][0] * scale;
-    positions[i * 3 + 1] = coords[i][1] * scale;
-    positions[i * 3 + 2] = coords[i][2] * scale;
+    positions[i * 3] = coords[i][0];
+    positions[i * 3 + 1] = coords[i][1];
+    positions[i * 3 + 2] = coords[i][2];
   }
   geometry.setAttribute('position', new THREE.BufferAttribute(positions, 3));
   if (colorBySession && colors.length === coords.length * 3) {

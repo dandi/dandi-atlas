@@ -400,6 +400,42 @@ def extract_electrode_coords(url):
     return coords
 
 
+# Largest coordinate that is read as a voxel index and not as micrometers. The
+# CCF is 1320 voxels long at 10 µm, its finest resolution.
+CCF_VOXEL_COORD_MAX = 1500
+DEFAULT_CCF_VOXEL_SIZE_UM = 10
+# Dandisets whose coordinates are indices into a coarser CCF volume. The files
+# do not say so, and small 10 µm indices look the same, so these are listed by
+# hand. 000458: at 25 µm its electrodes fall in the regions the files name for
+# them; at 10 µm they fall outside those regions and partly outside the brain.
+CCF_VOXEL_SIZE_UM = {"000458": 25}
+
+
+def ccf_coords_in_um(dandiset_id, coords):
+    """Convert one file's electrode coordinates to CCF micrometers.
+
+    Returns None when the coordinates cannot be placed. Some files (all of
+    000021 and 000022) store a copy of y in the z column, so the left-right
+    position is lost and the points would be drawn outside the brain. Others
+    leave a whole column at zero because they hold positions along a probe.
+    """
+    # All zeros or all -1 marks an electrode without a position.
+    placed = [c for c in coords if any(c) and any(v != -1 for v in c)]
+    if not placed:
+        return coords
+    if len(placed) > 1 and all(c[1] == c[2] for c in placed):
+        return None
+    if any(all(c[axis] == 0 for c in placed) for axis in range(3)):
+        return None
+    if max(abs(v) for c in placed for v in c) > CCF_VOXEL_COORD_MAX:
+        return coords
+    size = CCF_VOXEL_SIZE_UM.get(dandiset_id, DEFAULT_CCF_VOXEL_SIZE_UM)
+    return [
+        [round(v * size, 1) for v in c] if any(c) and any(v != -1 for v in c) else c
+        for c in coords
+    ]
+
+
 # ---------------------------------------------------------------------------
 # Allen CCF helpers
 # ---------------------------------------------------------------------------

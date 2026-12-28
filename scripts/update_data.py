@@ -28,6 +28,7 @@ from dandi_helpers import (
     build_dandi_regions,
     build_lookup_dicts,
     build_parent_map,
+    ccf_coords_in_um,
     check_species_mouse,
     compute_mesh_set,
     download_meshes,
@@ -319,13 +320,18 @@ def build_dandiset_assets(label_cache):
 
 
 def build_dandiset_electrodes(electrode_cache):
-    """Convert electrode cache entries to dandiset_electrodes.json format."""
+    """Convert electrode cache entries to dandiset_electrodes.json format.
+
+    The cache holds coordinates as the files store them. The output is in CCF
+    micrometers, without files whose coordinates cannot be placed.
+    """
     results = defaultdict(dict)
 
     for (ds_id, _), entry in electrode_cache.items():
         if entry.get("coords"):
-            asset_id = entry["asset_id"]
-            results[ds_id][asset_id] = entry["coords"]
+            coords = ccf_coords_in_um(ds_id, entry["coords"])
+            if coords:
+                results[ds_id][entry["asset_id"]] = coords
 
     output = {}
     for dandiset_id in sorted(results):
