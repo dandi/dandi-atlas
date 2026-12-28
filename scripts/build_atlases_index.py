@@ -79,7 +79,9 @@ def summarize_atlas(atlas_dir: Path) -> dict:
 
     # The root entry has the largest total_file_count. We can't assume a
     # specific structure_id (Allen uses 997, macaque atlases use 9999), so
-    # pick the entry with the highest total_file_count.
+    # pick the entry with the highest total_file_count. Totals count distinct
+    # files, so a child can tie with the root, but only by covering exactly
+    # the same files, in which case every number read here is the same too.
     root_entry = max(regions.values(), key=lambda r: r.get("total_file_count", 0))
 
     regions_with_data = sum(1 for r in regions.values() if r.get("file_count", 0) > 0)

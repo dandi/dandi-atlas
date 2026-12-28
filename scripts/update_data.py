@@ -318,6 +318,16 @@ def build_dandiset_assets(label_cache):
     return result
 
 
+def drop_repeated_assets(assets):
+    """Return assets with only the first record for each asset ID.
+
+    build_dandiset_assets never repeats an asset, but dandisets carried over
+    from the committed dandiset_assets.json can hold repeats written by an
+    earlier version of the pipeline. The viewer lists those as extra sessions.
+    """
+    return list({asset["asset_id"]: asset for asset in reversed(assets)}.values())[::-1]
+
+
 def build_dandiset_electrodes(electrode_cache):
     """Convert electrode cache entries to dandiset_electrodes.json format."""
     results = defaultdict(dict)
@@ -654,6 +664,10 @@ def main():
             new_electrodes = build_dandiset_electrodes(electrode_cache)
             dandiset_assets.update(new_assets)
             dandiset_electrodes.update(new_electrodes)
+
+    dandiset_assets = {
+        did: drop_repeated_assets(assets) for did, assets in dandiset_assets.items()
+    }
 
     # Write dandiset_assets.json
     with open(DATA_DIR / "dandiset_assets.json", "w") as f:

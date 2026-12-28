@@ -8,7 +8,7 @@
     "dandisets": [
       "000003"
     ],
-    "total_file_count": 6587,
+    "total_file_count": 3250,
     "total_dandiset_count": 40,
     "total_dandisets": [
       "000003",
@@ -57,7 +57,7 @@
     "acronym": "VISp",
     "name": "Primary visual area",
     "color_hex_triplet": "08858C",
-    "file_count": 2322,
+    "file_count": 2270,
     "dandiset_count": 22,
     "dandisets": [
       "000017",
@@ -83,7 +83,7 @@
       "001876",
       "002105"
     ],
-    "total_file_count": 3720,
+    "total_file_count": 2516,
     "total_dandiset_count": 32,
     "total_dandisets": [
       "000017",
@@ -124,7 +124,7 @@
     "acronym": "VISl",
     "name": "Lateral visual area",
     "color_hex_triplet": "08858C",
-    "file_count": 1331,
+    "file_count": 1294,
     "dandiset_count": 13,
     "dandisets": [
       "000017",
@@ -141,7 +141,7 @@
       "001196",
       "001701"
     ],
-    "total_file_count": 2278,
+    "total_file_count": 1473,
     "total_dandiset_count": 19,
     "total_dandisets": [
       "000017",
@@ -169,7 +169,7 @@
     "acronym": "VISal",
     "name": "Anterolateral visual area",
     "color_hex_triplet": "08858C",
-    "file_count": 554,
+    "file_count": 527,
     "dandiset_count": 10,
     "dandisets": [
       "000021",
@@ -183,7 +183,7 @@
       "001051",
       "001196"
     ],
-    "total_file_count": 1229,
+    "total_file_count": 648,
     "total_dandiset_count": 18,
     "total_dandisets": [
       "000021",
@@ -210,7 +210,7 @@
     "acronym": "VISpm",
     "name": "posteromedial visual area",
     "color_hex_triplet": "08858C",
-    "file_count": 1140,
+    "file_count": 1108,
     "dandiset_count": 12,
     "dandisets": [
       "000017",
@@ -226,7 +226,7 @@
       "001051",
       "001196"
     ],
-    "total_file_count": 1615,
+    "total_file_count": 1191,
     "total_dandiset_count": 16,
     "total_dandisets": [
       "000017",
@@ -251,7 +251,7 @@
     "acronym": "VISam",
     "name": "Anteromedial visual area",
     "color_hex_triplet": "08858C",
-    "file_count": 810,
+    "file_count": 769,
     "dandiset_count": 11,
     "dandisets": [
       "000017",
@@ -266,7 +266,7 @@
       "001051",
       "001196"
     ],
-    "total_file_count": 1371,
+    "total_file_count": 869,
     "total_dandiset_count": 17,
     "total_dandisets": [
       "000017",
@@ -292,7 +292,7 @@
     "acronym": "VISrl",
     "name": "Rostrolateral visual area",
     "color_hex_triplet": "009FAC",
-    "file_count": 469,
+    "file_count": 425,
     "dandiset_count": 10,
     "dandisets": [
       "000017",
@@ -306,7 +306,7 @@
       "001051",
       "001196"
     ],
-    "total_file_count": 1181,
+    "total_file_count": 563,
     "total_dandiset_count": 18,
     "total_dandisets": [
       "000017",
@@ -358,7 +358,7 @@
     "acronym": "CA1",
     "name": "Field CA1",
     "color_hex_triplet": "7ED04B",
-    "file_count": 3028,
+    "file_count": 2921,
     "dandiset_count": 37,
     "dandisets": [
       "000017",
@@ -399,7 +399,7 @@
       "002096",
       "002101"
     ],
-    "total_file_count": 3028,
+    "total_file_count": 2921,
     "total_dandiset_count": 37,
     "total_dandisets": [
       "000017",
@@ -445,7 +445,7 @@
     "acronym": "PL",
     "name": "Prelimbic area",
     "color_hex_triplet": "2FA850",
-    "file_count": 64,
+    "file_count": 54,
     "dandiset_count": 4,
     "dandisets": [
       "000017",
@@ -453,7 +453,7 @@
       "000458",
       "001051"
     ],
-    "total_file_count": 403,
+    "total_file_count": 257,
     "total_dandiset_count": 12,
     "total_dandisets": [
       "000017",
@@ -474,7 +474,7 @@
     "acronym": "RT",
     "name": "Reticular nucleus of the thalamus",
     "color_hex_triplet": "FF909F",
-    "file_count": 190,
+    "file_count": 188,
     "dandiset_count": 13,
     "dandisets": [
       "000017",
@@ -491,7 +491,7 @@
       "001417",
       "001637"
     ],
-    "total_file_count": 190,
+    "total_file_count": 188,
     "total_dandiset_count": 13,
     "total_dandisets": [
       "000017",
@@ -513,7 +513,7 @@
     "acronym": "POST",
     "name": "Postsubiculum",
     "color_hex_triplet": "48C83C",
-    "file_count": 661,
+    "file_count": 655,
     "dandiset_count": 15,
     "dandisets": [
       "000017",
@@ -532,7 +532,7 @@
       "001568",
       "001676"
     ],
-    "total_file_count": 661,
+    "total_file_count": 655,
     "total_dandiset_count": 15,
     "total_dandisets": [
       "000017",
@@ -577,7 +577,7 @@
     "acronym": "LH",
     "name": "Lateral habenula",
     "color_hex_triplet": "FF909F",
-    "file_count": 103,
+    "file_count": 101,
     "dandiset_count": 7,
     "dandisets": [
       "000017",
@@ -588,7 +588,7 @@
       "001326",
       "001637"
     ],
-    "total_file_count": 103,
+    "total_file_count": 101,
     "total_dandiset_count": 7,
     "total_dandisets": [
       "000017",
@@ -696,7 +696,7 @@
     "acronym": "TH",
     "name": "Thalamus",
     "color_hex_triplet": "FF7080",
-    "file_count": 674,
+    "file_count": 640,
     "dandiset_count": 17,
     "dandisets": [
       "000017",
@@ -717,7 +717,7 @@
       "001417",
       "001637"
     ],
-    "total_file_count": 5666,
+    "total_file_count": 1495,
     "total_dandiset_count": 22,
     "total_dandisets": [
       "000017",
@@ -794,7 +794,7 @@
       "001326",
       "001637"
     ],
-    "total_file_count": 923,
+    "total_file_count": 664,
     "total_dandiset_count": 18,
     "total_dandisets": [
       "000017",
@@ -821,7 +821,7 @@
     "acronym": "LSr",
     "name": "Lateral septal nucleus, rostral (rostroventral) part",
     "color_hex_triplet": "90CBED",
-    "file_count": 257,
+    "file_count": 253,
     "dandiset_count": 12,
     "dandisets": [
       "000017",
@@ -837,7 +837,7 @@
       "001417",
       "001637"
     ],
-    "total_file_count": 257,
+    "total_file_count": 253,
     "total_dandiset_count": 12,
     "total_dandisets": [
       "000017",
@@ -858,7 +858,7 @@
     "acronym": "PT",
     "name": "Parataenial nucleus",
     "color_hex_triplet": "FF909F",
-    "file_count": 23,
+    "file_count": 22,
     "dandiset_count": 4,
     "dandisets": [
       "000017",
@@ -866,7 +866,7 @@
       "000409",
       "001051"
     ],
-    "total_file_count": 23,
+    "total_file_count": 22,
     "total_dandiset_count": 4,
     "total_dandisets": [
       "000017",
@@ -1023,7 +1023,7 @@
       "001568",
       "001637"
     ],
-    "total_file_count": 4966,
+    "total_file_count": 1852,
     "total_dandiset_count": 18,
     "total_dandisets": [
       "000165",
@@ -1065,7 +1065,7 @@
     "acronym": "MD",
     "name": "Mediodorsal nucleus of thalamus",
     "color_hex_triplet": "FF909F",
-    "file_count": 121,
+    "file_count": 118,
     "dandiset_count": 8,
     "dandisets": [
       "000017",
@@ -1077,7 +1077,7 @@
       "001326",
       "001637"
     ],
-    "total_file_count": 121,
+    "total_file_count": 118,
     "total_dandiset_count": 8,
     "total_dandisets": [
       "000017",
@@ -1138,7 +1138,7 @@
     "acronym": "CL",
     "name": "Central lateral nucleus of the thalamus",
     "color_hex_triplet": "FF909F",
-    "file_count": 66,
+    "file_count": 65,
     "dandiset_count": 7,
     "dandisets": [
       "000017",
@@ -1149,7 +1149,7 @@
       "001191",
       "001637"
     ],
-    "total_file_count": 66,
+    "total_file_count": 65,
     "total_dandiset_count": 7,
     "total_dandisets": [
       "000017",
@@ -1206,7 +1206,7 @@
     "acronym": "Eth",
     "name": "Ethmoid nucleus of the thalamus",
     "color_hex_triplet": "FF909F",
-    "file_count": 126,
+    "file_count": 109,
     "dandiset_count": 12,
     "dandisets": [
       "000021",
@@ -1222,7 +1222,7 @@
       "001326",
       "001637"
     ],
-    "total_file_count": 126,
+    "total_file_count": 109,
     "total_dandiset_count": 12,
     "total_dandisets": [
       "000021",
@@ -1243,7 +1243,7 @@
     "acronym": "LP",
     "name": "Lateral posterior nucleus of the thalamus",
     "color_hex_triplet": "FF909F",
-    "file_count": 623,
+    "file_count": 563,
     "dandiset_count": 18,
     "dandisets": [
       "000017",
@@ -1265,7 +1265,7 @@
       "001637",
       "001701"
     ],
-    "total_file_count": 623,
+    "total_file_count": 563,
     "total_dandiset_count": 18,
     "total_dandisets": [
       "000017",
@@ -1292,7 +1292,7 @@
     "acronym": "LSc",
     "name": "Lateral septal nucleus, caudal (caudodorsal) part",
     "color_hex_triplet": "90CBED",
-    "file_count": 101,
+    "file_count": 100,
     "dandiset_count": 7,
     "dandisets": [
       "000017",
@@ -1303,7 +1303,7 @@
       "001417",
       "001637"
     ],
-    "total_file_count": 101,
+    "total_file_count": 100,
     "total_dandiset_count": 7,
     "total_dandisets": [
       "000017",
@@ -1471,7 +1471,7 @@
     "acronym": "APN",
     "name": "Anterior pretectal nucleus",
     "color_hex_triplet": "FF90FF",
-    "file_count": 423,
+    "file_count": 392,
     "dandiset_count": 12,
     "dandisets": [
       "000017",
@@ -1487,7 +1487,7 @@
       "001191",
       "001568"
     ],
-    "total_file_count": 423,
+    "total_file_count": 392,
     "total_dandiset_count": 12,
     "total_dandisets": [
       "000017",
@@ -1508,7 +1508,7 @@
     "acronym": "MB",
     "name": "Midbrain",
     "color_hex_triplet": "FF64FF",
-    "file_count": 811,
+    "file_count": 785,
     "dandiset_count": 17,
     "dandisets": [
       "000017",
@@ -1529,7 +1529,7 @@
       "001568",
       "001637"
     ],
-    "total_file_count": 3679,
+    "total_file_count": 1364,
     "total_dandiset_count": 18,
     "total_dandisets": [
       "000017",
@@ -1579,7 +1579,7 @@
     "acronym": "OP",
     "name": "Olivary pretectal nucleus",
     "color_hex_triplet": "FF90FF",
-    "file_count": 39,
+    "file_count": 35,
     "dandiset_count": 7,
     "dandisets": [
       "000021",
@@ -1590,7 +1590,7 @@
       "001051",
       "001326"
     ],
-    "total_file_count": 39,
+    "total_file_count": 35,
     "total_dandiset_count": 7,
     "total_dandisets": [
       "000021",
@@ -1745,7 +1745,7 @@
       "001832",
       "002170"
     ],
-    "total_file_count": 2076,
+    "total_file_count": 1240,
     "total_dandiset_count": 19,
     "total_dandisets": [
       "000017",
@@ -1773,7 +1773,7 @@
     "acronym": "VL",
     "name": "lateral ventricle",
     "color_hex_triplet": "AAAAAA",
-    "file_count": 381,
+    "file_count": 379,
     "dandiset_count": 14,
     "dandisets": [
       "000021",
@@ -1791,7 +1791,7 @@
       "001417",
       "001637"
     ],
-    "total_file_count": 701,
+    "total_file_count": 466,
     "total_dandiset_count": 14,
     "total_dandisets": [
       "000021",
@@ -1934,7 +1934,7 @@
     "acronym": "MS",
     "name": "Medial septal nucleus",
     "color_hex_triplet": "96A7D3",
-    "file_count": 37,
+    "file_count": 36,
     "dandiset_count": 9,
     "dandisets": [
       "000017",
@@ -1947,7 +1947,7 @@
       "001417",
       "001637"
     ],
-    "total_file_count": 37,
+    "total_file_count": 36,
     "total_dandiset_count": 9,
     "total_dandisets": [
       "000017",
@@ -2016,7 +2016,7 @@
     "acronym": "HPF",
     "name": "Hippocampal formation",
     "color_hex_triplet": "7ED04B",
-    "file_count": 336,
+    "file_count": 327,
     "dandiset_count": 17,
     "dandisets": [
       "000021",
@@ -2037,7 +2037,7 @@
       "001637",
       "001701"
     ],
-    "total_file_count": 8928,
+    "total_file_count": 3997,
     "total_dandiset_count": 41,
     "total_dandisets": [
       "000003",
@@ -2123,7 +2123,7 @@
     "acronym": "MRN",
     "name": "Midbrain reticular nucleus",
     "color_hex_triplet": "FF90FF",
-    "file_count": 406,
+    "file_count": 391,
     "dandiset_count": 12,
     "dandisets": [
       "000017",
@@ -2139,7 +2139,7 @@
       "001326",
       "001568"
     ],
-    "total_file_count": 406,
+    "total_file_count": 391,
     "total_dandiset_count": 12,
     "total_dandisets": [
       "000017",
@@ -2238,7 +2238,7 @@
     "acronym": "POL",
     "name": "Posterior limiting nucleus of the thalamus",
     "color_hex_triplet": "FF909F",
-    "file_count": 190,
+    "file_count": 173,
     "dandiset_count": 11,
     "dandisets": [
       "000017",
@@ -2253,7 +2253,7 @@
       "001417",
       "001568"
     ],
-    "total_file_count": 190,
+    "total_file_count": 173,
     "total_dandiset_count": 11,
     "total_dandisets": [
       "000017",
@@ -2273,7 +2273,7 @@
     "acronym": "SUB",
     "name": "Subiculum",
     "color_hex_triplet": "4FC244",
-    "file_count": 399,
+    "file_count": 374,
     "dandiset_count": 15,
     "dandisets": [
       "000017",
@@ -2292,7 +2292,7 @@
       "001568",
       "001637"
     ],
-    "total_file_count": 399,
+    "total_file_count": 374,
     "total_dandiset_count": 15,
     "total_dandisets": [
       "000017",
@@ -2527,7 +2527,7 @@
       "001051",
       "001420"
     ],
-    "total_file_count": 511,
+    "total_file_count": 234,
     "total_dandiset_count": 5,
     "total_dandisets": [
       "000409",
@@ -2623,7 +2623,7 @@
     "acronym": "CA3",
     "name": "Field CA3",
     "color_hex_triplet": "7ED04B",
-    "file_count": 1028,
+    "file_count": 968,
     "dandiset_count": 18,
     "dandisets": [
       "000017",
@@ -2645,7 +2645,7 @@
       "001637",
       "001701"
     ],
-    "total_file_count": 1077,
+    "total_file_count": 995,
     "total_dandiset_count": 19,
     "total_dandisets": [
       "000017",
@@ -2688,7 +2688,7 @@
     "acronym": "ProS",
     "name": "Prosubiculum",
     "color_hex_triplet": "58BA48",
-    "file_count": 291,
+    "file_count": 277,
     "dandiset_count": 15,
     "dandisets": [
       "000021",
@@ -2707,7 +2707,7 @@
       "001568",
       "001637"
     ],
-    "total_file_count": 291,
+    "total_file_count": 277,
     "total_dandiset_count": 15,
     "total_dandisets": [
       "000021",
@@ -2764,7 +2764,7 @@
     "acronym": "LD",
     "name": "Lateral dorsal nucleus of thalamus",
     "color_hex_triplet": "FF909F",
-    "file_count": 225,
+    "file_count": 218,
     "dandiset_count": 13,
     "dandisets": [
       "000017",
@@ -2781,7 +2781,7 @@
       "001637",
       "001701"
     ],
-    "total_file_count": 225,
+    "total_file_count": 218,
     "total_dandiset_count": 13,
     "total_dandisets": [
       "000017",
@@ -2803,7 +2803,7 @@
     "acronym": "PO",
     "name": "Posterior complex of the thalamus",
     "color_hex_triplet": "FF909F",
-    "file_count": 239,
+    "file_count": 215,
     "dandiset_count": 12,
     "dandisets": [
       "000017",
@@ -2819,7 +2819,7 @@
       "001417",
       "001637"
     ],
-    "total_file_count": 239,
+    "total_file_count": 215,
     "total_dandiset_count": 12,
     "total_dandisets": [
       "000017",
@@ -2840,7 +2840,7 @@
     "acronym": "VAL",
     "name": "Ventral anterior-lateral complex of the thalamus",
     "color_hex_triplet": "FF8084",
-    "file_count": 72,
+    "file_count": 71,
     "dandiset_count": 8,
     "dandisets": [
       "000017",
@@ -2852,7 +2852,7 @@
       "001326",
       "001637"
     ],
-    "total_file_count": 72,
+    "total_file_count": 71,
     "total_dandiset_count": 8,
     "total_dandisets": [
       "000017",
@@ -2869,7 +2869,7 @@
     "acronym": "VPL",
     "name": "Ventral posterolateral nucleus of the thalamus",
     "color_hex_triplet": "FF8084",
-    "file_count": 165,
+    "file_count": 159,
     "dandiset_count": 11,
     "dandisets": [
       "000017",
@@ -2884,7 +2884,7 @@
       "001417",
       "001637"
     ],
-    "total_file_count": 165,
+    "total_file_count": 159,
     "total_dandiset_count": 11,
     "total_dandisets": [
       "000017",
@@ -2904,7 +2904,7 @@
     "acronym": "VPM",
     "name": "Ventral posteromedial nucleus of the thalamus",
     "color_hex_triplet": "FF8084",
-    "file_count": 256,
+    "file_count": 240,
     "dandiset_count": 13,
     "dandisets": [
       "000017",
@@ -2921,7 +2921,7 @@
       "001417",
       "001637"
     ],
-    "total_file_count": 256,
+    "total_file_count": 240,
     "total_dandiset_count": 13,
     "total_dandisets": [
       "000017",
@@ -2943,7 +2943,7 @@
     "acronym": "ZI",
     "name": "Zona incerta",
     "color_hex_triplet": "F2483B",
-    "file_count": 176,
+    "file_count": 172,
     "dandiset_count": 13,
     "dandisets": [
       "000017",
@@ -2960,7 +2960,7 @@
       "001417",
       "001637"
     ],
-    "total_file_count": 206,
+    "total_file_count": 183,
     "total_dandiset_count": 13,
     "total_dandisets": [
       "000017",
@@ -3030,7 +3030,7 @@
     "acronym": "NOT",
     "name": "Nucleus of the optic tract",
     "color_hex_triplet": "FF90FF",
-    "file_count": 224,
+    "file_count": 212,
     "dandiset_count": 10,
     "dandisets": [
       "000021",
@@ -3044,7 +3044,7 @@
       "001191",
       "001326"
     ],
-    "total_file_count": 224,
+    "total_file_count": 212,
     "total_dandiset_count": 10,
     "total_dandisets": [
       "000021",
@@ -3063,7 +3063,7 @@
     "acronym": "PPT",
     "name": "Posterior pretectal nucleus",
     "color_hex_triplet": "FF90FF",
-    "file_count": 116,
+    "file_count": 108,
     "dandiset_count": 9,
     "dandisets": [
       "000021",
@@ -3076,7 +3076,7 @@
       "001191",
       "001326"
     ],
-    "total_file_count": 116,
+    "total_file_count": 108,
     "total_dandiset_count": 9,
     "total_dandisets": [
       "000021",
@@ -3094,7 +3094,7 @@
     "acronym": "PAG",
     "name": "Periaqueductal gray",
     "color_hex_triplet": "FF90FF",
-    "file_count": 112,
+    "file_count": 109,
     "dandiset_count": 7,
     "dandisets": [
       "000017",
@@ -3105,7 +3105,7 @@
       "001326",
       "001420"
     ],
-    "total_file_count": 189,
+    "total_file_count": 144,
     "total_dandiset_count": 8,
     "total_dandisets": [
       "000017",
@@ -3241,7 +3241,7 @@
       "000409",
       "001420"
     ],
-    "total_file_count": 689,
+    "total_file_count": 240,
     "total_dandiset_count": 4,
     "total_dandisets": [
       "000409",
@@ -3321,7 +3321,7 @@
     "dandisets": [
       "000409"
     ],
-    "total_file_count": 620,
+    "total_file_count": 168,
     "total_dandiset_count": 1,
     "total_dandisets": [
       "000409"
@@ -3384,14 +3384,14 @@
     "acronym": "RN",
     "name": "Red nucleus",
     "color_hex_triplet": "FF90FF",
-    "file_count": 52,
+    "file_count": 51,
     "dandiset_count": 3,
     "dandisets": [
       "000017",
       "000409",
       "000690"
     ],
-    "total_file_count": 52,
+    "total_file_count": 51,
     "total_dandiset_count": 3,
     "total_dandisets": [
       "000017",
@@ -3564,7 +3564,7 @@
     "dandisets": [
       "000409"
     ],
-    "total_file_count": 130,
+    "total_file_count": 127,
     "total_dandiset_count": 4,
     "total_dandisets": [
       "000409",
@@ -3676,7 +3676,7 @@
     "acronym": "CP",
     "name": "Caudoputamen",
     "color_hex_triplet": "98D6F9",
-    "file_count": 405,
+    "file_count": 400,
     "dandiset_count": 12,
     "dandisets": [
       "000017",
@@ -3692,7 +3692,7 @@
       "001417",
       "001637"
     ],
-    "total_file_count": 405,
+    "total_file_count": 400,
     "total_dandiset_count": 12,
     "total_dandisets": [
       "000017",
@@ -3713,7 +3713,7 @@
     "acronym": "ACB",
     "name": "Nucleus accumbens",
     "color_hex_triplet": "80CDF8",
-    "file_count": 125,
+    "file_count": 122,
     "dandiset_count": 6,
     "dandisets": [
       "000017",
@@ -3723,7 +3723,7 @@
       "001260",
       "001326"
     ],
-    "total_file_count": 125,
+    "total_file_count": 122,
     "total_dandiset_count": 6,
     "total_dandisets": [
       "000017",
@@ -3738,7 +3738,7 @@
     "acronym": "OLF",
     "name": "Olfactory areas",
     "color_hex_triplet": "9AD2BD",
-    "file_count": 268,
+    "file_count": 265,
     "dandiset_count": 11,
     "dandisets": [
       "000017",
@@ -3753,7 +3753,7 @@
       "001417",
       "001637"
     ],
-    "total_file_count": 799,
+    "total_file_count": 398,
     "total_dandiset_count": 14,
     "total_dandisets": [
       "000017",
@@ -3776,7 +3776,7 @@
     "acronym": "OT",
     "name": "Olfactory tubercle",
     "color_hex_triplet": "80CDF8",
-    "file_count": 46,
+    "file_count": 45,
     "dandiset_count": 4,
     "dandisets": [
       "000017",
@@ -3784,7 +3784,7 @@
       "001260",
       "001326"
     ],
-    "total_file_count": 46,
+    "total_file_count": 45,
     "total_dandiset_count": 4,
     "total_dandisets": [
       "000017",
@@ -3797,7 +3797,7 @@
     "acronym": "SI",
     "name": "Substantia innominata",
     "color_hex_triplet": "A2B1D8",
-    "file_count": 63,
+    "file_count": 62,
     "dandiset_count": 4,
     "dandisets": [
       "000017",
@@ -3805,7 +3805,7 @@
       "000473",
       "001326"
     ],
-    "total_file_count": 63,
+    "total_file_count": 62,
     "total_dandiset_count": 4,
     "total_dandisets": [
       "000017",
@@ -3893,7 +3893,7 @@
     "acronym": "CA2",
     "name": "Field CA2",
     "color_hex_triplet": "7ED04B",
-    "file_count": 480,
+    "file_count": 464,
     "dandiset_count": 17,
     "dandisets": [
       "000017",
@@ -3914,7 +3914,7 @@
       "001701",
       "002100"
     ],
-    "total_file_count": 480,
+    "total_file_count": 464,
     "total_dandiset_count": 17,
     "total_dandisets": [
       "000017",
@@ -3976,7 +3976,7 @@
       "000409",
       "001420"
     ],
-    "total_file_count": 115,
+    "total_file_count": 91,
     "total_dandiset_count": 2,
     "total_dandisets": [
       "000409",
@@ -4002,7 +4002,7 @@
     "acronym": "PIR",
     "name": "Piriform area",
     "color_hex_triplet": "6ACBBA",
-    "file_count": 86,
+    "file_count": 85,
     "dandiset_count": 5,
     "dandisets": [
       "000017",
@@ -4011,7 +4011,7 @@
       "001260",
       "001326"
     ],
-    "total_file_count": 86,
+    "total_file_count": 85,
     "total_dandiset_count": 5,
     "total_dandisets": [
       "000017",
@@ -4031,7 +4031,7 @@
       "000409",
       "000473"
     ],
-    "total_file_count": 362,
+    "total_file_count": 336,
     "total_dandiset_count": 7,
     "total_dandisets": [
       "000017",
@@ -4314,7 +4314,7 @@
       "000409",
       "001420"
     ],
-    "total_file_count": 69,
+    "total_file_count": 57,
     "total_dandiset_count": 2,
     "total_dandisets": [
       "000409",
@@ -4412,13 +4412,13 @@
     "acronym": "MEA",
     "name": "Medial amygdalar nucleus",
     "color_hex_triplet": "80C0E2",
-    "file_count": 28,
+    "file_count": 27,
     "dandiset_count": 2,
     "dandisets": [
       "000017",
       "000409"
     ],
-    "total_file_count": 28,
+    "total_file_count": 27,
     "total_dandiset_count": 2,
     "total_dandisets": [
       "000017",
@@ -4436,7 +4436,7 @@
       "001051",
       "001260"
     ],
-    "total_file_count": 290,
+    "total_file_count": 211,
     "total_dandiset_count": 11,
     "total_dandisets": [
       "000017",
@@ -4589,7 +4589,7 @@
     "dandisets": [
       "000409"
     ],
-    "total_file_count": 82,
+    "total_file_count": 78,
     "total_dandiset_count": 1,
     "total_dandisets": [
       "000409"
@@ -4695,7 +4695,7 @@
     "acronym": "PoT",
     "name": "Posterior triangular thalamic nucleus",
     "color_hex_triplet": "FF8084",
-    "file_count": 137,
+    "file_count": 131,
     "dandiset_count": 11,
     "dandisets": [
       "000021",
@@ -4710,7 +4710,7 @@
       "001417",
       "001637"
     ],
-    "total_file_count": 137,
+    "total_file_count": 131,
     "total_dandiset_count": 11,
     "total_dandisets": [
       "000021",
@@ -4730,7 +4730,7 @@
     "acronym": "PP",
     "name": "Peripeduncular nucleus",
     "color_hex_triplet": "FF8084",
-    "file_count": 35,
+    "file_count": 33,
     "dandiset_count": 9,
     "dandisets": [
       "000021",
@@ -4743,7 +4743,7 @@
       "001417",
       "001637"
     ],
-    "total_file_count": 35,
+    "total_file_count": 33,
     "total_dandiset_count": 9,
     "total_dandisets": [
       "000021",
@@ -4761,7 +4761,7 @@
     "acronym": "PIL",
     "name": "Posterior intralaminar thalamic nucleus",
     "color_hex_triplet": "FF909F",
-    "file_count": 67,
+    "file_count": 65,
     "dandiset_count": 11,
     "dandisets": [
       "000021",
@@ -4776,7 +4776,7 @@
       "001417",
       "001637"
     ],
-    "total_file_count": 67,
+    "total_file_count": 65,
     "total_dandiset_count": 11,
     "total_dandisets": [
       "000021",
@@ -4796,7 +4796,7 @@
     "acronym": "SGN",
     "name": "Suprageniculate nucleus",
     "color_hex_triplet": "FF909F",
-    "file_count": 177,
+    "file_count": 165,
     "dandiset_count": 13,
     "dandisets": [
       "000021",
@@ -4813,7 +4813,7 @@
       "001568",
       "001637"
     ],
-    "total_file_count": 177,
+    "total_file_count": 165,
     "total_dandiset_count": 13,
     "total_dandisets": [
       "000021",
@@ -4916,7 +4916,7 @@
     "acronym": "DP",
     "name": "Dorsal peduncular area",
     "color_hex_triplet": "A4DAA4",
-    "file_count": 192,
+    "file_count": 191,
     "dandiset_count": 11,
     "dandisets": [
       "000017",
@@ -4931,7 +4931,7 @@
       "001417",
       "001637"
     ],
-    "total_file_count": 192,
+    "total_file_count": 191,
     "total_dandiset_count": 11,
     "total_dandisets": [
       "000017",
@@ -4983,7 +4983,7 @@
     "acronym": "IGL",
     "name": "Intergeniculate leaflet of the lateral geniculate complex",
     "color_hex_triplet": "FF909F",
-    "file_count": 136,
+    "file_count": 129,
     "dandiset_count": 12,
     "dandisets": [
       "000021",
@@ -4999,7 +4999,7 @@
       "001417",
       "001637"
     ],
-    "total_file_count": 136,
+    "total_file_count": 129,
     "total_dandiset_count": 12,
     "total_dandisets": [
       "000021",
@@ -5020,7 +5020,7 @@
     "acronym": "LGv",
     "name": "Ventral part of the lateral geniculate complex",
     "color_hex_triplet": "FF909F",
-    "file_count": 210,
+    "file_count": 202,
     "dandiset_count": 14,
     "dandisets": [
       "000021",
@@ -5038,7 +5038,7 @@
       "001417",
       "001637"
     ],
-    "total_file_count": 210,
+    "total_file_count": 202,
     "total_dandiset_count": 14,
     "total_dandisets": [
       "000021",
@@ -5166,7 +5166,7 @@
     "acronym": "NB",
     "name": "Nucleus of the brachium of the inferior colliculus",
     "color_hex_triplet": "FF7AFF",
-    "file_count": 46,
+    "file_count": 45,
     "dandiset_count": 8,
     "dandisets": [
       "000017",
@@ -5178,7 +5178,7 @@
       "001191",
       "001568"
     ],
-    "total_file_count": 46,
+    "total_file_count": 45,
     "total_dandiset_count": 8,
     "total_dandisets": [
       "000017",
@@ -5538,7 +5538,7 @@
     "dandisets": [
       "000409"
     ],
-    "total_file_count": 18,
+    "total_file_count": 16,
     "total_dandiset_count": 1,
     "total_dandisets": [
       "000409"
@@ -6526,7 +6526,7 @@
     "acronym": "IntG",
     "name": "Intermediate geniculate nucleus",
     "color_hex_triplet": "FF909F",
-    "file_count": 44,
+    "file_count": 42,
     "dandiset_count": 10,
     "dandisets": [
       "000021",
@@ -6540,7 +6540,7 @@
       "001417",
       "001637"
     ],
-    "total_file_count": 44,
+    "total_file_count": 42,
     "total_dandiset_count": 10,
     "total_dandisets": [
       "000021",
@@ -6621,14 +6621,14 @@
     "acronym": "MOp",
     "name": "Primary motor area",
     "color_hex_triplet": "1F9D5A",
-    "file_count": 154,
+    "file_count": 151,
     "dandiset_count": 3,
     "dandisets": [
       "000017",
       "000458",
       "001051"
     ],
-    "total_file_count": 488,
+    "total_file_count": 227,
     "total_dandiset_count": 9,
     "total_dandisets": [
       "000017",
@@ -6646,14 +6646,14 @@
     "acronym": "MOs",
     "name": "Secondary motor area",
     "color_hex_triplet": "1F9D5A",
-    "file_count": 227,
+    "file_count": 209,
     "dandiset_count": 3,
     "dandisets": [
       "000017",
       "000458",
       "001051"
     ],
-    "total_file_count": 1074,
+    "total_file_count": 487,
     "total_dandiset_count": 12,
     "total_dandisets": [
       "000017",
@@ -6680,7 +6680,7 @@
       "000458",
       "001051"
     ],
-    "total_file_count": 360,
+    "total_file_count": 239,
     "total_dandiset_count": 12,
     "total_dandisets": [
       "000021",
@@ -6707,7 +6707,7 @@
       "000458",
       "001791"
     ],
-    "total_file_count": 702,
+    "total_file_count": 182,
     "total_dandiset_count": 9,
     "total_dandisets": [
       "000458",
@@ -6730,7 +6730,7 @@
     "dandisets": [
       "000458"
     ],
-    "total_file_count": 49,
+    "total_file_count": 31,
     "total_dandiset_count": 4,
     "total_dandisets": [
       "000458",
@@ -6743,7 +6743,7 @@
     "acronym": "VISa",
     "name": "Anterior area",
     "color_hex_triplet": "009FAC",
-    "file_count": 127,
+    "file_count": 122,
     "dandiset_count": 4,
     "dandisets": [
       "000017",
@@ -6751,7 +6751,7 @@
       "000579",
       "001051"
     ],
-    "total_file_count": 430,
+    "total_file_count": 202,
     "total_dandiset_count": 9,
     "total_dandisets": [
       "000017",
@@ -6781,7 +6781,7 @@
       "001417",
       "001637"
     ],
-    "total_file_count": 184,
+    "total_file_count": 182,
     "total_dandiset_count": 11,
     "total_dandisets": [
       "000409",
@@ -6836,7 +6836,7 @@
       "000458",
       "001051"
     ],
-    "total_file_count": 408,
+    "total_file_count": 341,
     "total_dandiset_count": 11,
     "total_dandisets": [
       "000458",
@@ -6862,7 +6862,7 @@
       "000458",
       "001051"
     ],
-    "total_file_count": 255,
+    "total_file_count": 180,
     "total_dandiset_count": 10,
     "total_dandisets": [
       "000458",
@@ -6887,7 +6887,7 @@
       "000458",
       "001868"
     ],
-    "total_file_count": 229,
+    "total_file_count": 159,
     "total_dandiset_count": 5,
     "total_dandisets": [
       "000458",
@@ -6901,14 +6901,14 @@
     "acronym": "ILA",
     "name": "Infralimbic area",
     "color_hex_triplet": "59B363",
-    "file_count": 40,
+    "file_count": 37,
     "dandiset_count": 3,
     "dandisets": [
       "000017",
       "000458",
       "001051"
     ],
-    "total_file_count": 265,
+    "total_file_count": 174,
     "total_dandiset_count": 10,
     "total_dandisets": [
       "000017",
@@ -7047,7 +7047,7 @@
     "acronym": "MGd",
     "name": "Medial geniculate complex, dorsal part",
     "color_hex_triplet": "FF8084",
-    "file_count": 190,
+    "file_count": 185,
     "dandiset_count": 15,
     "dandisets": [
       "000021",
@@ -7066,7 +7066,7 @@
       "001568",
       "001637"
     ],
-    "total_file_count": 190,
+    "total_file_count": 185,
     "total_dandiset_count": 15,
     "total_dandisets": [
       "000021",
@@ -7090,7 +7090,7 @@
     "acronym": "MGm",
     "name": "Medial geniculate complex, medial part",
     "color_hex_triplet": "FF8084",
-    "file_count": 146,
+    "file_count": 142,
     "dandiset_count": 13,
     "dandisets": [
       "000021",
@@ -7107,7 +7107,7 @@
       "001421",
       "001637"
     ],
-    "total_file_count": 146,
+    "total_file_count": 142,
     "total_dandiset_count": 13,
     "total_dandisets": [
       "000021",
@@ -7129,7 +7129,7 @@
     "acronym": "MGv",
     "name": "Medial geniculate complex, ventral part",
     "color_hex_triplet": "FF8084",
-    "file_count": 181,
+    "file_count": 176,
     "dandiset_count": 15,
     "dandisets": [
       "000021",
@@ -7148,7 +7148,7 @@
       "001568",
       "001637"
     ],
-    "total_file_count": 181,
+    "total_file_count": 176,
     "total_dandiset_count": 15,
     "total_dandisets": [
       "000021",
@@ -7172,7 +7172,7 @@
     "acronym": "SNr",
     "name": "Substantia nigra, reticular part",
     "color_hex_triplet": "FF90FF",
-    "file_count": 424,
+    "file_count": 420,
     "dandiset_count": 5,
     "dandisets": [
       "000017",
@@ -7181,7 +7181,7 @@
       "001326",
       "001777"
     ],
-    "total_file_count": 424,
+    "total_file_count": 420,
     "total_dandiset_count": 5,
     "total_dandisets": [
       "000017",
@@ -7910,7 +7910,7 @@
     "acronym": "EPd",
     "name": "Endopiriform nucleus, dorsal part",
     "color_hex_triplet": "A0EE9D",
-    "file_count": 11,
+    "file_count": 10,
     "dandiset_count": 4,
     "dandisets": [
       "000017",
@@ -7918,7 +7918,7 @@
       "001260",
       "001326"
     ],
-    "total_file_count": 11,
+    "total_file_count": 10,
     "total_dandiset_count": 4,
     "total_dandisets": [
       "000017",
@@ -7977,7 +7977,7 @@
     "acronym": "DG",
     "name": "Dentate gyrus",
     "color_hex_triplet": "7ED04B",
-    "file_count": 646,
+    "file_count": 551,
     "dandiset_count": 6,
     "dandisets": [
       "000017",
@@ -7987,7 +7987,7 @@
       "000690",
       "001051"
     ],
-    "total_file_count": 1843,
+    "total_file_count": 1048,
     "total_dandiset_count": 18,
     "total_dandisets": [
       "000017",
@@ -8019,7 +8019,7 @@
     "dandisets": [
       "001051"
     ],
-    "total_file_count": 49,
+    "total_file_count": 44,
     "total_dandiset_count": 5,
     "total_dandisets": [
       "000473",
@@ -8033,7 +8033,7 @@
     "acronym": "LGd",
     "name": "Dorsal part of the lateral geniculate complex",
     "color_hex_triplet": "FF8084",
-    "file_count": 212,
+    "file_count": 165,
     "dandiset_count": 4,
     "dandisets": [
       "000017",
@@ -8041,7 +8041,7 @@
       "000022",
       "001051"
     ],
-    "total_file_count": 602,
+    "total_file_count": 352,
     "total_dandiset_count": 15,
     "total_dandisets": [
       "000017",
@@ -8065,13 +8065,13 @@
     "acronym": "ORBm",
     "name": "Orbital area, medial part",
     "color_hex_triplet": "248A5E",
-    "file_count": 12,
+    "file_count": 11,
     "dandiset_count": 2,
     "dandisets": [
       "000017",
       "001051"
     ],
-    "total_file_count": 99,
+    "total_file_count": 77,
     "total_dandiset_count": 7,
     "total_dandisets": [
       "000017",
@@ -8087,13 +8087,13 @@
     "acronym": "SSp",
     "name": "Primary somatosensory area",
     "color_hex_triplet": "188064",
-    "file_count": 202,
+    "file_count": 197,
     "dandiset_count": 2,
     "dandisets": [
       "000017",
       "001051"
     ],
-    "total_file_count": 1216,
+    "total_file_count": 520,
     "total_dandiset_count": 14,
     "total_dandisets": [
       "000017",
@@ -8121,7 +8121,7 @@
     "dandisets": [
       "001051"
     ],
-    "total_file_count": 418,
+    "total_file_count": 221,
     "total_dandiset_count": 10,
     "total_dandisets": [
       "000248",
@@ -8145,7 +8145,7 @@
     "dandisets": [
       "001051"
     ],
-    "total_file_count": 300,
+    "total_file_count": 158,
     "total_dandiset_count": 8,
     "total_dandisets": [
       "000248",
@@ -8162,7 +8162,7 @@
     "acronym": "SCig",
     "name": "Superior colliculus, motor related, intermediate gray layer",
     "color_hex_triplet": "FF90FF",
-    "file_count": 191,
+    "file_count": 181,
     "dandiset_count": 11,
     "dandisets": [
       "000017",
@@ -8177,7 +8177,7 @@
       "001326",
       "001568"
     ],
-    "total_file_count": 191,
+    "total_file_count": 181,
     "total_dandiset_count": 11,
     "total_dandisets": [
       "000017",
@@ -8249,7 +8249,7 @@
     "acronym": "SCsg",
     "name": "Superior colliculus, superficial gray layer",
     "color_hex_triplet": "FF7AFF",
-    "file_count": 101,
+    "file_count": 95,
     "dandiset_count": 7,
     "dandisets": [
       "000017",
@@ -8260,7 +8260,7 @@
       "001191",
       "001326"
     ],
-    "total_file_count": 101,
+    "total_file_count": 95,
     "total_dandiset_count": 7,
     "total_dandisets": [
       "000017",
@@ -8303,14 +8303,14 @@
     "acronym": "VISli",
     "name": "Laterointermediate area",
     "color_hex_triplet": "08858C",
-    "file_count": 24,
+    "file_count": 22,
     "dandiset_count": 3,
     "dandisets": [
       "000021",
       "000022",
       "001051"
     ],
-    "total_file_count": 60,
+    "total_file_count": 32,
     "total_dandiset_count": 5,
     "total_dandisets": [
       "000021",
@@ -8398,7 +8398,7 @@
     "dandisets": [
       "001051"
     ],
-    "total_file_count": 409,
+    "total_file_count": 167,
     "total_dandiset_count": 4,
     "total_dandisets": [
       "000248",
@@ -8416,7 +8416,7 @@
     "dandisets": [
       "001051"
     ],
-    "total_file_count": 67,
+    "total_file_count": 26,
     "total_dandiset_count": 3,
     "total_dandisets": [
       "000690",
@@ -8433,7 +8433,7 @@
     "dandisets": [
       "001051"
     ],
-    "total_file_count": 17,
+    "total_file_count": 7,
     "total_dandiset_count": 3,
     "total_dandisets": [
       "001051",
@@ -8462,13 +8462,13 @@
     "acronym": "SSs",
     "name": "Supplemental somatosensory area",
     "color_hex_triplet": "188064",
-    "file_count": 8,
+    "file_count": 7,
     "dandiset_count": 2,
     "dandisets": [
       "000017",
       "001051"
     ],
-    "total_file_count": 28,
+    "total_file_count": 17,
     "total_dandiset_count": 4,
     "total_dandisets": [
       "000017",
@@ -8617,7 +8617,7 @@
     "dandisets": [
       "001051"
     ],
-    "total_file_count": 118,
+    "total_file_count": 62,
     "total_dandiset_count": 6,
     "total_dandisets": [
       "000473",
@@ -8637,7 +8637,7 @@
     "dandisets": [
       "001051"
     ],
-    "total_file_count": 82,
+    "total_file_count": 35,
     "total_dandiset_count": 5,
     "total_dandisets": [
       "000473",
@@ -8668,14 +8668,14 @@
     "acronym": "GPe",
     "name": "Globus pallidus, external segment",
     "color_hex_triplet": "8599CC",
-    "file_count": 9,
+    "file_count": 6,
     "dandiset_count": 3,
     "dandisets": [
       "000017",
       "001051",
       "001260"
     ],
-    "total_file_count": 9,
+    "total_file_count": 6,
     "total_dandiset_count": 3,
     "total_dandisets": [
       "000017",
@@ -8713,7 +8713,7 @@
     "dandisets": [
       "001172"
     ],
-    "total_file_count": 18174,
+    "total_file_count": 7421,
     "total_dandiset_count": 43,
     "total_dandisets": [
       "000017",
@@ -10199,7 +10199,7 @@
     "dandisets": [
       "001203"
     ],
-    "total_file_count": 9,
+    "total_file_count": 8,
     "total_dandiset_count": 2,
     "total_dandisets": [
       "001203",
@@ -11332,13 +11332,13 @@
     "acronym": "BLA",
     "name": "Basolateral amygdalar nucleus",
     "color_hex_triplet": "9DE79C",
-    "file_count": 230,
+    "file_count": 228,
     "dandiset_count": 2,
     "dandisets": [
       "000017",
       "001454"
     ],
-    "total_file_count": 232,
+    "total_file_count": 229,
     "total_dandiset_count": 3,
     "total_dandisets": [
       "000017",
@@ -11542,7 +11542,7 @@
     "dandisets": [
       "001701"
     ],
-    "total_file_count": 304,
+    "total_file_count": 203,
     "total_dandiset_count": 2,
     "total_dandisets": [
       "000690",
@@ -11762,7 +11762,7 @@
     "dandisets": [
       "001839"
     ],
-    "total_file_count": 64,
+    "total_file_count": 45,
     "total_dandiset_count": 4,
     "total_dandisets": [
       "000473",
@@ -11780,7 +11780,7 @@
     "dandisets": [
       "002050"
     ],
-    "total_file_count": 1650,
+    "total_file_count": 768,
     "total_dandiset_count": 21,
     "total_dandisets": [
       "000017",
@@ -11810,12 +11810,12 @@
     "acronym": "ACA",
     "name": "Anterior cingulate area",
     "color_hex_triplet": "40A666",
-    "file_count": 22,
+    "file_count": 11,
     "dandiset_count": 1,
     "dandisets": [
       "000017"
     ],
-    "total_file_count": 685,
+    "total_file_count": 352,
     "total_dandiset_count": 12,
     "total_dandisets": [
       "000017",
@@ -11836,12 +11836,12 @@
     "acronym": "LS",
     "name": "Lateral septal nucleus",
     "color_hex_triplet": "90CBED",
-    "file_count": 6,
+    "file_count": 3,
     "dandiset_count": 1,
     "dandisets": [
       "000017"
     ],
-    "total_file_count": 417,
+    "total_file_count": 275,
     "total_dandiset_count": 12,
     "total_dandisets": [
       "000017",
@@ -11862,12 +11862,12 @@
     "acronym": "MG",
     "name": "Medial geniculate complex",
     "color_hex_triplet": "FF8084",
-    "file_count": 4,
+    "file_count": 2,
     "dandiset_count": 1,
     "dandisets": [
       "000017"
     ],
-    "total_file_count": 521,
+    "total_file_count": 249,
     "total_dandiset_count": 16,
     "total_dandisets": [
       "000017",
@@ -11892,12 +11892,12 @@
     "acronym": "SPF",
     "name": "Subparafascicular nucleus",
     "color_hex_triplet": "FF8084",
-    "file_count": 4,
+    "file_count": 2,
     "dandiset_count": 1,
     "dandisets": [
       "000017"
     ],
-    "total_file_count": 14,
+    "total_file_count": 12,
     "total_dandiset_count": 5,
     "total_dandisets": [
       "000017",
@@ -11911,12 +11911,12 @@
     "acronym": "ORB",
     "name": "Orbital area",
     "color_hex_triplet": "248A5E",
-    "file_count": 10,
+    "file_count": 5,
     "dandiset_count": 1,
     "dandisets": [
       "000017"
     ],
-    "total_file_count": 309,
+    "total_file_count": 109,
     "total_dandiset_count": 7,
     "total_dandisets": [
       "000017",
@@ -11932,12 +11932,12 @@
     "acronym": "AUD",
     "name": "Auditory areas",
     "color_hex_triplet": "019399",
-    "file_count": 2,
+    "file_count": 1,
     "dandiset_count": 1,
     "dandisets": [
       "000017"
     ],
-    "total_file_count": 62,
+    "total_file_count": 16,
     "total_dandiset_count": 2,
     "total_dandisets": [
       "000017",
@@ -11948,12 +11948,12 @@
     "acronym": "TT",
     "name": "Taenia tecta",
     "color_hex_triplet": "62D09F",
-    "file_count": 8,
+    "file_count": 4,
     "dandiset_count": 1,
     "dandisets": [
       "000017"
     ],
-    "total_file_count": 117,
+    "total_file_count": 111,
     "total_dandiset_count": 10,
     "total_dandisets": [
       "000017",
@@ -11972,12 +11972,12 @@
     "acronym": "SCm",
     "name": "Superior colliculus, motor related",
     "color_hex_triplet": "FF90FF",
-    "file_count": 14,
+    "file_count": 7,
     "dandiset_count": 1,
     "dandisets": [
       "000017"
     ],
-    "total_file_count": 339,
+    "total_file_count": 188,
     "total_dandiset_count": 11,
     "total_dandisets": [
       "000017",
@@ -11997,12 +11997,12 @@
     "acronym": "SCs",
     "name": "Superior colliculus, sensory related",
     "color_hex_triplet": "FF7AFF",
-    "file_count": 8,
+    "file_count": 4,
     "dandiset_count": 1,
     "dandisets": [
       "000017"
     ],
-    "total_file_count": 302,
+    "total_file_count": 109,
     "total_dandiset_count": 8,
     "total_dandisets": [
       "000017",
@@ -12019,13 +12019,13 @@
     "acronym": "RSP",
     "name": "Retrosplenial area",
     "color_hex_triplet": "1AA698",
-    "file_count": 27,
+    "file_count": 18,
     "dandiset_count": 2,
     "dandisets": [
       "000017",
       "000488"
     ],
-    "total_file_count": 1105,
+    "total_file_count": 366,
     "total_dandiset_count": 15,
     "total_dandisets": [
       "000017",
@@ -12049,12 +12049,12 @@
     "acronym": "IC",
     "name": "Inferior colliculus",
     "color_hex_triplet": "FF7AFF",
-    "file_count": 2,
+    "file_count": 1,
     "dandiset_count": 1,
     "dandisets": [
       "000017"
     ],
-    "total_file_count": 27,
+    "total_file_count": 18,
     "total_dandiset_count": 5,
     "total_dandisets": [
       "000017",
@@ -12068,12 +12068,12 @@
     "acronym": "EP",
     "name": "Endopiriform nucleus",
     "color_hex_triplet": "A0EE9D",
-    "file_count": 2,
+    "file_count": 1,
     "dandiset_count": 1,
     "dandisets": [
       "000017"
     ],
-    "total_file_count": 13,
+    "total_file_count": 11,
     "total_dandiset_count": 4,
     "total_dandisets": [
       "000017",
@@ -12086,12 +12086,12 @@
     "acronym": "BMA",
     "name": "Basomedial amygdalar nucleus",
     "color_hex_triplet": "84EA81",
-    "file_count": 2,
+    "file_count": 1,
     "dandiset_count": 1,
     "dandisets": [
       "000017"
     ],
-    "total_file_count": 6,
+    "total_file_count": 5,
     "total_dandiset_count": 3,
     "total_dandisets": [
       "000017",
@@ -12103,12 +12103,12 @@
     "acronym": "COA",
     "name": "Cortical amygdalar area",
     "color_hex_triplet": "61E7B7",
-    "file_count": 2,
+    "file_count": 1,
     "dandiset_count": 1,
     "dandisets": [
       "000017"
     ],
-    "total_file_count": 9,
+    "total_file_count": 8,
     "total_dandiset_count": 4,
     "total_dandisets": [
       "000017",
@@ -12121,12 +12121,12 @@
     "acronym": "CA",
     "name": "Ammon's horn",
     "color_hex_triplet": "7ED04B",
-    "file_count": 2,
+    "file_count": 1,
     "dandiset_count": 1,
     "dandisets": [
       "000017"
     ],
-    "total_file_count": 4587,
+    "total_file_count": 3049,
     "total_dandiset_count": 39,
     "total_dandisets": [
       "000017",
@@ -12174,13 +12174,13 @@
     "acronym": "VIS",
     "name": "Visual areas",
     "color_hex_triplet": "08858C",
-    "file_count": 44,
+    "file_count": 32,
     "dandiset_count": 2,
     "dandisets": [
       "000021",
       "000022"
     ],
-    "total_file_count": 10712,
+    "total_file_count": 6132,
     "total_dandiset_count": 33,
     "total_dandisets": [
       "000017",
@@ -12222,13 +12222,13 @@
     "acronym": "VISmma",
     "name": "Mediomedial anterior visual area",
     "color_hex_triplet": "1AA698",
-    "file_count": 18,
+    "file_count": 14,
     "dandiset_count": 2,
     "dandisets": [
       "000021",
       "000022"
     ],
-    "total_file_count": 18,
+    "total_file_count": 14,
     "total_dandiset_count": 2,
     "total_dandisets": [
       "000021",
@@ -12308,7 +12308,7 @@
     "dandisets": [
       "000165"
     ],
-    "total_file_count": 1248,
+    "total_file_count": 948,
     "total_dandiset_count": 13,
     "total_dandisets": [
       "000165",
@@ -12646,7 +12646,7 @@
     "dandisets": [
       "000579"
     ],
-    "total_file_count": 62,
+    "total_file_count": 61,
     "total_dandiset_count": 3,
     "total_dandisets": [
       "000579",
@@ -13081,7 +13081,7 @@
     "file_count": 0,
     "dandiset_count": 0,
     "dandisets": [],
-    "total_file_count": 27901,
+    "total_file_count": 10104,
     "total_dandiset_count": 66,
     "total_dandisets": [
       "000003",
@@ -13159,7 +13159,7 @@
     "file_count": 0,
     "dandiset_count": 0,
     "dandisets": [],
-    "total_file_count": 28263,
+    "total_file_count": 10346,
     "total_dandiset_count": 67,
     "total_dandisets": [
       "000003",
@@ -13238,7 +13238,7 @@
     "file_count": 0,
     "dandiset_count": 0,
     "dandisets": [],
-    "total_file_count": 30629,
+    "total_file_count": 10933,
     "total_dandiset_count": 71,
     "total_dandisets": [
       "000003",
@@ -13321,7 +13321,7 @@
     "file_count": 0,
     "dandiset_count": 0,
     "dandisets": [],
-    "total_file_count": 42717,
+    "total_file_count": 12085,
     "total_dandiset_count": 76,
     "total_dandisets": [
       "000003",
@@ -13409,7 +13409,7 @@
     "file_count": 0,
     "dandiset_count": 0,
     "dandisets": [],
-    "total_file_count": 48653,
+    "total_file_count": 12745,
     "total_dandiset_count": 78,
     "total_dandisets": [
       "000003",
@@ -13499,7 +13499,7 @@
     "file_count": 0,
     "dandiset_count": 0,
     "dandisets": [],
-    "total_file_count": 501,
+    "total_file_count": 391,
     "total_dandiset_count": 15,
     "total_dandisets": [
       "000017",
@@ -13526,7 +13526,7 @@
     "file_count": 0,
     "dandiset_count": 0,
     "dandisets": [],
-    "total_file_count": 3121,
+    "total_file_count": 1313,
     "total_dandiset_count": 21,
     "total_dandisets": [
       "000017",
@@ -13559,7 +13559,7 @@
     "file_count": 0,
     "dandiset_count": 0,
     "dandisets": [],
-    "total_file_count": 6589,
+    "total_file_count": 1921,
     "total_dandiset_count": 25,
     "total_dandisets": [
       "000017",
@@ -13596,7 +13596,7 @@
     "file_count": 0,
     "dandiset_count": 0,
     "dandisets": [],
-    "total_file_count": 11399,
+    "total_file_count": 2977,
     "total_dandiset_count": 28,
     "total_dandisets": [
       "000017",
@@ -13636,7 +13636,7 @@
     "file_count": 0,
     "dandiset_count": 0,
     "dandisets": [],
-    "total_file_count": 2005,
+    "total_file_count": 1266,
     "total_dandiset_count": 21,
     "total_dandisets": [
       "000017",
@@ -13669,7 +13669,7 @@
     "file_count": 0,
     "dandiset_count": 0,
     "dandisets": [],
-    "total_file_count": 153,
+    "total_file_count": 129,
     "total_dandiset_count": 8,
     "total_dandisets": [
       "000017",
@@ -13689,7 +13689,7 @@
     "file_count": 0,
     "dandiset_count": 0,
     "dandisets": [],
-    "total_file_count": 188,
+    "total_file_count": 132,
     "total_dandiset_count": 7,
     "total_dandisets": [
       "000017",
@@ -13708,7 +13708,7 @@
     "file_count": 0,
     "dandiset_count": 0,
     "dandisets": [],
-    "total_file_count": 239,
+    "total_file_count": 204,
     "total_dandiset_count": 14,
     "total_dandisets": [
       "000017",
@@ -13734,7 +13734,7 @@
     "file_count": 0,
     "dandiset_count": 0,
     "dandisets": [],
-    "total_file_count": 2402,
+    "total_file_count": 1224,
     "total_dandiset_count": 18,
     "total_dandisets": [
       "000017",
@@ -13764,7 +13764,7 @@
     "file_count": 0,
     "dandiset_count": 0,
     "dandisets": [],
-    "total_file_count": 94,
+    "total_file_count": 77,
     "total_dandiset_count": 6,
     "total_dandisets": [
       "000017",
@@ -13782,7 +13782,7 @@
     "file_count": 0,
     "dandiset_count": 0,
     "dandisets": [],
-    "total_file_count": 1871,
+    "total_file_count": 807,
     "total_dandiset_count": 19,
     "total_dandisets": [
       "000017",
@@ -13813,7 +13813,7 @@
     "file_count": 0,
     "dandiset_count": 0,
     "dandisets": [],
-    "total_file_count": 426,
+    "total_file_count": 321,
     "total_dandiset_count": 14,
     "total_dandisets": [
       "000017",
@@ -13839,7 +13839,7 @@
     "file_count": 0,
     "dandiset_count": 0,
     "dandisets": [],
-    "total_file_count": 676,
+    "total_file_count": 493,
     "total_dandiset_count": 17,
     "total_dandisets": [
       "000017",
@@ -13868,7 +13868,7 @@
     "file_count": 0,
     "dandiset_count": 0,
     "dandisets": [],
-    "total_file_count": 83,
+    "total_file_count": 73,
     "total_dandiset_count": 4,
     "total_dandisets": [
       "000302",
@@ -13884,7 +13884,7 @@
     "file_count": 0,
     "dandiset_count": 0,
     "dandisets": [],
-    "total_file_count": 202,
+    "total_file_count": 188,
     "total_dandiset_count": 6,
     "total_dandisets": [
       "000302",
@@ -13902,7 +13902,7 @@
     "file_count": 0,
     "dandiset_count": 0,
     "dandisets": [],
-    "total_file_count": 1563,
+    "total_file_count": 961,
     "total_dandiset_count": 15,
     "total_dandisets": [
       "000165",
@@ -13929,7 +13929,7 @@
     "file_count": 0,
     "dandiset_count": 0,
     "dandisets": [],
-    "total_file_count": 545,
+    "total_file_count": 319,
     "total_dandiset_count": 14,
     "total_dandisets": [
       "000017",
@@ -13955,7 +13955,7 @@
     "file_count": 0,
     "dandiset_count": 0,
     "dandisets": [],
-    "total_file_count": 2366,
+    "total_file_count": 1250,
     "total_dandiset_count": 19,
     "total_dandisets": [
       "000017",
@@ -13986,7 +13986,7 @@
     "file_count": 0,
     "dandiset_count": 0,
     "dandisets": [],
-    "total_file_count": 6,
+    "total_file_count": 5,
     "total_dandiset_count": 2,
     "total_dandisets": [
       "000302",
@@ -14000,7 +14000,7 @@
     "file_count": 0,
     "dandiset_count": 0,
     "dandisets": [],
-    "total_file_count": 96,
+    "total_file_count": 92,
     "total_dandiset_count": 10,
     "total_dandisets": [
       "000017",
@@ -14022,7 +14022,7 @@
     "file_count": 0,
     "dandiset_count": 0,
     "dandisets": [],
-    "total_file_count": 970,
+    "total_file_count": 585,
     "total_dandiset_count": 14,
     "total_dandisets": [
       "000021",
@@ -14048,7 +14048,7 @@
     "file_count": 0,
     "dandiset_count": 0,
     "dandisets": [],
-    "total_file_count": 943,
+    "total_file_count": 727,
     "total_dandiset_count": 12,
     "total_dandisets": [
       "000165",
@@ -14072,7 +14072,7 @@
     "file_count": 0,
     "dandiset_count": 0,
     "dandisets": [],
-    "total_file_count": 1361,
+    "total_file_count": 826,
     "total_dandiset_count": 13,
     "total_dandisets": [
       "000165",
@@ -14111,7 +14111,7 @@
     "file_count": 0,
     "dandiset_count": 0,
     "dandisets": [],
-    "total_file_count": 1355,
+    "total_file_count": 663,
     "total_dandiset_count": 18,
     "total_dandisets": [
       "000017",
@@ -14141,7 +14141,7 @@
     "file_count": 0,
     "dandiset_count": 0,
     "dandisets": [],
-    "total_file_count": 62,
+    "total_file_count": 41,
     "total_dandiset_count": 4,
     "total_dandisets": [
       "000302",
@@ -14173,7 +14173,7 @@
     "file_count": 0,
     "dandiset_count": 0,
     "dandisets": [],
-    "total_file_count": 592,
+    "total_file_count": 480,
     "total_dandiset_count": 13,
     "total_dandisets": [
       "000302",
@@ -14198,7 +14198,7 @@
     "file_count": 0,
     "dandiset_count": 0,
     "dandisets": [],
-    "total_file_count": 877,
+    "total_file_count": 482,
     "total_dandiset_count": 13,
     "total_dandisets": [
       "000017",
@@ -14223,7 +14223,7 @@
     "file_count": 0,
     "dandiset_count": 0,
     "dandisets": [],
-    "total_file_count": 447,
+    "total_file_count": 432,
     "total_dandiset_count": 6,
     "total_dandisets": [
       "000302",
@@ -14257,7 +14257,7 @@
     "file_count": 0,
     "dandiset_count": 0,
     "dandisets": [],
-    "total_file_count": 404,
+    "total_file_count": 191,
     "total_dandiset_count": 13,
     "total_dandisets": [
       "000017",
@@ -14282,7 +14282,7 @@
     "file_count": 0,
     "dandiset_count": 0,
     "dandisets": [],
-    "total_file_count": 1868,
+    "total_file_count": 1245,
     "total_dandiset_count": 14,
     "total_dandisets": [
       "000165",
@@ -14308,7 +14308,7 @@
     "file_count": 0,
     "dandiset_count": 0,
     "dandisets": [],
-    "total_file_count": 49,
+    "total_file_count": 46,
     "total_dandiset_count": 9,
     "total_dandisets": [
       "000017",
@@ -14329,7 +14329,7 @@
     "file_count": 0,
     "dandiset_count": 0,
     "dandisets": [],
-    "total_file_count": 278,
+    "total_file_count": 203,
     "total_dandiset_count": 13,
     "total_dandisets": [
       "000017",
@@ -14368,7 +14368,7 @@
     "file_count": 0,
     "dandiset_count": 0,
     "dandisets": [],
-    "total_file_count": 285,
+    "total_file_count": 281,
     "total_dandiset_count": 8,
     "total_dandisets": [
       "000409",
@@ -14388,7 +14388,7 @@
     "file_count": 0,
     "dandiset_count": 0,
     "dandisets": [],
-    "total_file_count": 149,
+    "total_file_count": 147,
     "total_dandiset_count": 7,
     "total_dandisets": [
       "000409",
@@ -14407,7 +14407,7 @@
     "file_count": 0,
     "dandiset_count": 0,
     "dandisets": [],
-    "total_file_count": 490,
+    "total_file_count": 409,
     "total_dandiset_count": 10,
     "total_dandisets": [
       "000409",
@@ -14429,7 +14429,7 @@
     "file_count": 0,
     "dandiset_count": 0,
     "dandisets": [],
-    "total_file_count": 62,
+    "total_file_count": 57,
     "total_dandiset_count": 2,
     "total_dandisets": [
       "000409",
@@ -14443,7 +14443,7 @@
     "file_count": 0,
     "dandiset_count": 0,
     "dandisets": [],
-    "total_file_count": 1131,
+    "total_file_count": 348,
     "total_dandiset_count": 5,
     "total_dandisets": [
       "000409",
@@ -14460,7 +14460,7 @@
     "file_count": 0,
     "dandiset_count": 0,
     "dandisets": [],
-    "total_file_count": 138,
+    "total_file_count": 82,
     "total_dandiset_count": 2,
     "total_dandisets": [
       "000409",
@@ -14474,7 +14474,7 @@
     "file_count": 0,
     "dandiset_count": 0,
     "dandisets": [],
-    "total_file_count": 104,
+    "total_file_count": 86,
     "total_dandiset_count": 4,
     "total_dandisets": [
       "000409",
@@ -14490,7 +14490,7 @@
     "file_count": 0,
     "dandiset_count": 0,
     "dandisets": [],
-    "total_file_count": 110,
+    "total_file_count": 92,
     "total_dandiset_count": 4,
     "total_dandisets": [
       "000409",
@@ -14564,7 +14564,7 @@
     "file_count": 0,
     "dandiset_count": 0,
     "dandisets": [],
-    "total_file_count": 100,
+    "total_file_count": 80,
     "total_dandiset_count": 1,
     "total_dandisets": [
       "000409"
@@ -14577,7 +14577,7 @@
     "file_count": 0,
     "dandiset_count": 0,
     "dandisets": [],
-    "total_file_count": 44,
+    "total_file_count": 34,
     "total_dandiset_count": 1,
     "total_dandisets": [
       "000409"
@@ -14590,7 +14590,7 @@
     "file_count": 0,
     "dandiset_count": 0,
     "dandisets": [],
-    "total_file_count": 110,
+    "total_file_count": 90,
     "total_dandiset_count": 1,
     "total_dandisets": [
       "000409"
@@ -14603,7 +14603,7 @@
     "file_count": 0,
     "dandiset_count": 0,
     "dandisets": [],
-    "total_file_count": 201,
+    "total_file_count": 99,
     "total_dandiset_count": 3,
     "total_dandisets": [
       "000409",
@@ -14618,7 +14618,7 @@
     "file_count": 0,
     "dandiset_count": 0,
     "dandisets": [],
-    "total_file_count": 493,
+    "total_file_count": 225,
     "total_dandiset_count": 4,
     "total_dandisets": [
       "000409",
@@ -14634,7 +14634,7 @@
     "file_count": 0,
     "dandiset_count": 0,
     "dandisets": [],
-    "total_file_count": 332,
+    "total_file_count": 228,
     "total_dandiset_count": 2,
     "total_dandisets": [
       "000409",
@@ -14648,7 +14648,7 @@
     "file_count": 0,
     "dandiset_count": 0,
     "dandisets": [],
-    "total_file_count": 376,
+    "total_file_count": 118,
     "total_dandiset_count": 1,
     "total_dandisets": [
       "000409"
@@ -14661,7 +14661,7 @@
     "file_count": 0,
     "dandiset_count": 0,
     "dandisets": [],
-    "total_file_count": 95,
+    "total_file_count": 71,
     "total_dandiset_count": 2,
     "total_dandisets": [
       "000409",
@@ -14675,7 +14675,7 @@
     "file_count": 0,
     "dandiset_count": 0,
     "dandisets": [],
-    "total_file_count": 292,
+    "total_file_count": 164,
     "total_dandiset_count": 3,
     "total_dandisets": [
       "000409",
@@ -14703,7 +14703,7 @@
     "file_count": 0,
     "dandiset_count": 0,
     "dandisets": [],
-    "total_file_count": 134,
+    "total_file_count": 76,
     "total_dandiset_count": 1,
     "total_dandisets": [
       "000409"
@@ -14716,7 +14716,7 @@
     "file_count": 0,
     "dandiset_count": 0,
     "dandisets": [],
-    "total_file_count": 96,
+    "total_file_count": 86,
     "total_dandiset_count": 1,
     "total_dandisets": [
       "000409"
@@ -14729,7 +14729,7 @@
     "file_count": 0,
     "dandiset_count": 0,
     "dandisets": [],
-    "total_file_count": 141,
+    "total_file_count": 113,
     "total_dandiset_count": 2,
     "total_dandisets": [
       "000409",
@@ -14759,7 +14759,7 @@
     "file_count": 0,
     "dandiset_count": 0,
     "dandisets": [],
-    "total_file_count": 22,
+    "total_file_count": 17,
     "total_dandiset_count": 2,
     "total_dandisets": [
       "000409",
@@ -14773,7 +14773,7 @@
     "file_count": 0,
     "dandiset_count": 0,
     "dandisets": [],
-    "total_file_count": 405,
+    "total_file_count": 400,
     "total_dandiset_count": 12,
     "total_dandisets": [
       "000017",
@@ -14797,7 +14797,7 @@
     "file_count": 0,
     "dandiset_count": 0,
     "dandisets": [],
-    "total_file_count": 182,
+    "total_file_count": 156,
     "total_dandiset_count": 6,
     "total_dandisets": [
       "000017",
@@ -14815,7 +14815,7 @@
     "file_count": 0,
     "dandiset_count": 0,
     "dandisets": [],
-    "total_file_count": 77,
+    "total_file_count": 62,
     "total_dandiset_count": 4,
     "total_dandisets": [
       "000017",
@@ -14831,7 +14831,7 @@
     "file_count": 0,
     "dandiset_count": 0,
     "dandisets": [],
-    "total_file_count": 30,
+    "total_file_count": 20,
     "total_dandiset_count": 1,
     "total_dandisets": [
       "000409"
@@ -14858,7 +14858,7 @@
     "file_count": 0,
     "dandiset_count": 0,
     "dandisets": [],
-    "total_file_count": 115,
+    "total_file_count": 113,
     "total_dandiset_count": 4,
     "total_dandisets": [
       "000409",
@@ -14874,7 +14874,7 @@
     "file_count": 0,
     "dandiset_count": 0,
     "dandisets": [],
-    "total_file_count": 168,
+    "total_file_count": 140,
     "total_dandiset_count": 4,
     "total_dandisets": [
       "000409",
@@ -14890,7 +14890,7 @@
     "file_count": 0,
     "dandiset_count": 0,
     "dandisets": [],
-    "total_file_count": 48,
+    "total_file_count": 45,
     "total_dandiset_count": 4,
     "total_dandisets": [
       "000017",
@@ -14919,7 +14919,7 @@
     "file_count": 0,
     "dandiset_count": 0,
     "dandisets": [],
-    "total_file_count": 401,
+    "total_file_count": 255,
     "total_dandiset_count": 14,
     "total_dandisets": [
       "000021",
@@ -14971,7 +14971,7 @@
     "file_count": 0,
     "dandiset_count": 0,
     "dandisets": [],
-    "total_file_count": 60,
+    "total_file_count": 44,
     "total_dandiset_count": 1,
     "total_dandisets": [
       "000409"
@@ -14984,7 +14984,7 @@
     "file_count": 0,
     "dandiset_count": 0,
     "dandisets": [],
-    "total_file_count": 8,
+    "total_file_count": 6,
     "total_dandiset_count": 1,
     "total_dandisets": [
       "000409"
@@ -14997,7 +14997,7 @@
     "file_count": 0,
     "dandiset_count": 0,
     "dandisets": [],
-    "total_file_count": 1562,
+    "total_file_count": 561,
     "total_dandiset_count": 12,
     "total_dandisets": [
       "000017",
@@ -15021,7 +15021,7 @@
     "file_count": 0,
     "dandiset_count": 0,
     "dandisets": [],
-    "total_file_count": 1244,
+    "total_file_count": 525,
     "total_dandiset_count": 14,
     "total_dandisets": [
       "000017",
@@ -15047,7 +15047,7 @@
     "file_count": 0,
     "dandiset_count": 0,
     "dandisets": [],
-    "total_file_count": 1123,
+    "total_file_count": 498,
     "total_dandiset_count": 17,
     "total_dandisets": [
       "000017",
@@ -15076,7 +15076,7 @@
     "file_count": 0,
     "dandiset_count": 0,
     "dandisets": [],
-    "total_file_count": 18,
+    "total_file_count": 9,
     "total_dandiset_count": 3,
     "total_dandisets": [
       "000473",
@@ -15091,7 +15091,7 @@
     "file_count": 0,
     "dandiset_count": 0,
     "dandisets": [],
-    "total_file_count": 440,
+    "total_file_count": 167,
     "total_dandiset_count": 4,
     "total_dandisets": [
       "000248",
@@ -15107,7 +15107,7 @@
     "file_count": 0,
     "dandiset_count": 0,
     "dandisets": [],
-    "total_file_count": 9,
+    "total_file_count": 6,
     "total_dandiset_count": 3,
     "total_dandisets": [
       "000017",
@@ -15122,7 +15122,7 @@
     "file_count": 0,
     "dandiset_count": 0,
     "dandisets": [],
-    "total_file_count": 11,
+    "total_file_count": 8,
     "total_dandiset_count": 2,
     "total_dandisets": [
       "001260",
@@ -15149,7 +15149,7 @@
     "file_count": 0,
     "dandiset_count": 0,
     "dandisets": [],
-    "total_file_count": 10,
+    "total_file_count": 2,
     "total_dandiset_count": 2,
     "total_dandisets": [
       "001260",
@@ -15163,7 +15163,7 @@
     "file_count": 0,
     "dandiset_count": 0,
     "dandisets": [],
-    "total_file_count": 16,
+    "total_file_count": 4,
     "total_dandiset_count": 3,
     "total_dandisets": [
       "000563",
@@ -15191,7 +15191,7 @@
     "file_count": 0,
     "dandiset_count": 0,
     "dandisets": [],
-    "total_file_count": 28,
+    "total_file_count": 9,
     "total_dandiset_count": 1,
     "total_dandisets": [
       "001260"
@@ -15204,7 +15204,7 @@
     "file_count": 0,
     "dandiset_count": 0,
     "dandisets": [],
-    "total_file_count": 8,
+    "total_file_count": 4,
     "total_dandiset_count": 1,
     "total_dandisets": [
       "001260"
@@ -15217,7 +15217,7 @@
     "file_count": 0,
     "dandiset_count": 0,
     "dandisets": [],
-    "total_file_count": 24,
+    "total_file_count": 6,
     "total_dandiset_count": 1,
     "total_dandisets": [
       "001260"
@@ -15230,7 +15230,7 @@
     "file_count": 0,
     "dandiset_count": 0,
     "dandisets": [],
-    "total_file_count": 4,
+    "total_file_count": 1,
     "total_dandiset_count": 1,
     "total_dandisets": [
       "001260"
@@ -15243,7 +15243,7 @@
     "file_count": 0,
     "dandiset_count": 0,
     "dandisets": [],
-    "total_file_count": 4,
+    "total_file_count": 2,
     "total_dandiset_count": 1,
     "total_dandisets": [
       "001637"
@@ -15270,7 +15270,7 @@
     "file_count": 0,
     "dandiset_count": 0,
     "dandisets": [],
-    "total_file_count": 12,
+    "total_file_count": 2,
     "total_dandiset_count": 1,
     "total_dandisets": [
       "000563"
@@ -15283,7 +15283,7 @@
     "file_count": 0,
     "dandiset_count": 0,
     "dandisets": [],
-    "total_file_count": 31,
+    "total_file_count": 25,
     "total_dandiset_count": 1,
     "total_dandisets": [
       "000690"
@@ -15296,7 +15296,7 @@
     "file_count": 0,
     "dandiset_count": 0,
     "dandisets": [],
-    "total_file_count": 3,
+    "total_file_count": 1,
     "total_dandiset_count": 1,
     "total_dandisets": [
       "001326"
