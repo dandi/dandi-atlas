@@ -378,6 +378,26 @@ body {
   color: rgba(255,255,255,0.8);
 }
 
+/* Count of region meshes still loading for the current view */
+.mesh-progress {
+  position: absolute;
+  top: 36px;
+  left: 50%;
+  transform: translateX(-50%);
+  padding: 4px 12px;
+  border-radius: 20px;
+  background: rgba(15, 52, 96, 0.8);
+  color: var(--text-secondary);
+  font-size: 11px;
+  white-space: nowrap;
+  pointer-events: none;
+  z-index: 50;
+}
+
+.mesh-progress.hidden {
+  display: none;
+}
+
 /* Orientation buttons */
 .orient-buttons {
   position: absolute;
@@ -1790,6 +1810,15 @@ body:not(.landing-active) > #atlas-landing {
     white-space: nowrap;
     text-align: center;
     font-size: 11px;
+  }
+
+  /* Bottom right, across from the opacity sliders. */
+  .mesh-progress {
+    top: auto;
+    bottom: 40px;
+    left: auto;
+    right: 8px;
+    transform: none;
   }
 
   /* The gesture hint has no free corner to live in here, so it shows beside
