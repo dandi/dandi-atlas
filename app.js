@@ -61,6 +61,12 @@ const ATLAS_CONFIGS = {
     electrodePickThreshold: 180,
     rootOpacity: 0.06,
     coordSystem: 'allen',
+    // The regions drawn in the init view: the 12 major divisions of the gray
+    // matter, which tile the brain without overlapping. Drawing every region
+    // stacked parents on top of their children, and the shared surfaces
+    // flickered between the two colors.
+    // Isocortex, OLF, HPF, CTXsp, STR, PAL, TH, HY, MB, P, MY, CB
+    overviewRegionIds: [315, 698, 1089, 703, 477, 803, 549, 1097, 313, 771, 354, 512],
     attribution: 'Atlas: Allen Institute CCF',
     attributionUrl: 'https://atlas.brain-map.org/',
     regionLinkTemplate: 'https://atlas.brain-map.org/atlas#atlas=2&structure={id}',
@@ -192,8 +198,6 @@ function atlasChangedSince(gen) { return gen !== atlasLoadGeneration; }
 let currentView = 'init';
 
 // Sets for quick lookups
-let dataStructureIds = new Set();
-let ancestorStructureIds = new Set();
 let noMeshIds = new Set();
 let dandisetToStructures = {};  // dandiset_id -> [structure_ids]
 let dandisetTitles = {};        // dandiset_id -> title string
@@ -260,7 +264,7 @@ async function fetchJson(url) {
   return resp.json();
 }
 
-async function loadAtlas(atlasKey) {
+async function loadAtlas(atlasKey, { initView = true } = {}) {
   const gen = ++atlasLoadGeneration;
   activeAtlasKey = atlasKey;
   activeAtlas = ATLAS_CONFIGS[atlasKey];
@@ -307,6 +311,11 @@ async function loadAtlas(atlasKey) {
   meshObjects = {};
   failedMeshIds.clear();
   pendingMeshLoads.clear();
+  // Structure IDs overlap between atlases, so the old view's list must not be
+  // applied to the new atlas's meshes.
+  sceneRegionIds = [];
+  sceneRequest++;
+  showMeshProgress(0, 0);
 
   const v = `?v=${await dataVersion()}`;
   if (atlasChangedSince(gen)) return;
@@ -345,8 +354,6 @@ async function loadAtlas(atlasKey) {
   dandisetAssets = assetsResp;
 
   dandisetsWithElectrodes = new Set(electrodeManifestResp);
-  dataStructureIds = new Set(meshManifest.data_structures);
-  ancestorStructureIds = new Set(meshManifest.ancestor_structures);
   noMeshIds = new Set(meshManifest.no_mesh || []);
 
   // Build flat lookup from the tree
@@ -385,17 +392,21 @@ async function loadAtlas(atlasKey) {
 
   buildHierarchyTree();
 
-  updateLoadingText('Loading brain meshes...');
-  await loadInitialMeshes(gen);
+  updateLoadingText('Loading brain outline...');
+  await loadRootMesh(gen);
   if (atlasChangedSince(gen)) return;
 
-  // Select root BEFORE hiding the loading overlay so the user never sees
-  // the undimmed "speckled brain" state between the last mesh load and
-  // syncSceneToSelection. Late-arriving ancestor meshes (triggered by
-  // spotlightRegion's own toLoad queue) dim themselves via loadMesh's
-  // post-add isolation check.
   const rootNode = structureGraph[0];
-  if (rootNode) enterRegionView(rootNode.id, { expandTree: true, pushState: false });
+  if (rootNode && initView) {
+    enterRegionView(rootNode.id, { expandTree: true, pushState: false });
+  } else if (rootNode) {
+    // The caller is about to open the view a link names, so the init view's
+    // meshes are not worth fetching. Root still counts as selected, which is
+    // what gives that view its "Back to all Dandisets" button.
+    selectedId = rootNode.id;
+    selectedRegionIds = [rootNode.id];
+    expandToNode(rootNode.id);
+  }
 
   loadedAtlasKey = atlasKey;
   hideLoading();
@@ -418,7 +429,7 @@ async function init() {
       activeAtlasKey = atlasParam;
       activeAtlas = ATLAS_CONFIGS[atlasParam];
     }
-    await enterAtlas(activeAtlasKey, { pushState: false });
+    await enterAtlas(activeAtlasKey, { pushState: false, initView: !hasHash });
     if (hasHash) applyURLState();
   } else {
     // Bare load: render the landing and defer scene/atlas setup until a card
@@ -507,7 +518,9 @@ async function showLastUpdated(elementId, label) {
 // to an atlas from the landing page skip the reload when nothing changed.
 let loadedAtlasKey = null;
 
-async function enterAtlas(atlasKey, { pushState = true } = {}) {
+// initView: false skips drawing the init view after a load, for callers that
+// open a more specific view straight away.
+async function enterAtlas(atlasKey, { pushState = true, initView = true } = {}) {
   document.body.classList.remove('landing-active');
   ensureSceneInitialized();
 
@@ -529,7 +542,7 @@ async function enterAtlas(atlasKey, { pushState = true } = {}) {
     enterInitView();
     return;
   }
-  await loadAtlas(atlasKey);
+  await loadAtlas(atlasKey, { initView });
 }
 
 // Bring the landing page back over the viewer. The scene stays initialized
@@ -804,15 +817,7 @@ function loadMesh(structureId) {
             depthWrite: false,
           });
         } else if (hasData) {
-          // Opacity scaled by log of total (including descendants) dandiset count
-          const count = region.total_dandiset_count || region.dandiset_count || 1;
-          const opacity = Math.min(0.3 + 0.2 * Math.log2(count + 1), 0.9);
-          material = new THREE.MeshPhongMaterial({
-            color,
-            transparent: true,
-            opacity,
-            side: THREE.DoubleSide,
-          });
+          material = new THREE.MeshPhongMaterial({ color, side: THREE.DoubleSide });
         } else if (activeAtlas.coordSystem === 'allen') {
           // CCF: wireframe context (original behavior)
           material = new THREE.MeshPhongMaterial({
@@ -843,16 +848,9 @@ function loadMesh(structureId) {
         worldRoot.add(mesh);
         meshObjects[structureId] = mesh;
 
-        // When meshes load asynchronously mid-selection, give them the same
-        // display mode syncSceneToSelection would assign so late arrivals don't
-        // flash in visible. Uses the same decideDisplayMode/applyDisplayMode primitives
-        // as the orchestrator, so policy lives in one place.
-        if (selectedRegionIds.length > 0) {
-          applyDisplayMode(mesh, decideDisplayMode(structureId, new Set(selectedRegionIds)));
-        } else if (selectedDandiset !== null) {
-          const dandiStructures = new Set(dandisetToStructures[selectedDandiset] || []);
-          applyDisplayMode(mesh, decideDisplayMode(structureId, dandiStructures));
-        }
+        // Give the mesh the role the current view has for it, which may not be
+        // the view that asked for it.
+        applyDisplayMode(mesh, sceneModeFor(structureId));
 
         resolve(mesh);
       },
@@ -876,41 +874,23 @@ async function ensureMeshLoaded(structureId) {
   return loadMesh(structureId);
 }
 
-async function loadInitialMeshes(gen) {
-  // Load root brain outline first
+// Load a region's own mesh or, when it has none, the nearest ancestor's.
+async function loadRegionMesh(structureId) {
+  const gen = atlasLoadGeneration;
+  let current = structureId;
+  while (current != null) {
+    const mesh = await ensureMeshLoaded(current);
+    if (mesh || atlasChangedSince(gen)) return mesh;
+    current = idToStructure[current]?.parent_structure_id;
+  }
+  return null;
+}
+
+// Load the brain outline and frame the camera on it. Every other mesh is
+// loaded by the view that shows it (see spotlightRegions).
+async function loadRootMesh(gen) {
   await loadMesh(meshManifest.root_id);
   if (atlasChangedSince(gen)) return;
-
-  // Determine which meshes to load
-  let allToLoad;
-  if (activeAtlas.coordSystem === 'allen') {
-    // CCF: only load data structures (original behavior). Some of them have
-    // no mesh: the Allen CCF publishes none for structures such as the
-    // generic "Visual areas, layer 6a", and the pipeline lists those in
-    // no_mesh. Asking for them anyway cost a failed request each on every
-    // load.
-    allToLoad = meshManifest.data_structures.filter(id =>
-      id !== meshManifest.root_id && !noMeshIds.has(id)
-    );
-  } else {
-    // Macaque: load every GLB produced by the build so the anatomical tree
-    // is fully populated even when the user navigates to a non-data region.
-    // The list is precomputed into meshManifest.all_meshes by the build
-    // script. We used to scrape the server's HTML directory index at runtime,
-    // but that relies on auto-indexing which Netlify (and most CDNs) don't
-    // serve, so the deployed site was falling back to data_structures only.
-    const allMeshIds = meshManifest.all_meshes || meshManifest.data_structures;
-    allToLoad = allMeshIds.filter(id =>
-      id !== meshManifest.root_id && !noMeshIds.has(id)
-    );
-  }
-  const batchSize = 20;
-  for (let i = 0; i < allToLoad.length; i += batchSize) {
-    const batch = allToLoad.slice(i, i + batchSize);
-    await Promise.all(batch.map(id => loadMesh(id)));
-    if (atlasChangedSince(gen)) return;
-    updateLoadingText(`Loading meshes... ${Math.min(i + batchSize, allToLoad.length)}/${allToLoad.length}`);
-  }
 
   // Center camera on the brain
   if (meshObjects[meshManifest.root_id]) {
@@ -1300,93 +1280,86 @@ function applyDisplayMode(mesh, mode) {
 // region toggles) only ever target data meshes, never the macaque root.
 function applyActive(mesh)     { applyDisplayMode(mesh, 'active'); }
 function applyDimmed(mesh)     { applyDisplayMode(mesh, 'hidden'); }
-function restoreOriginal(mesh) { applyDisplayMode(mesh, 'glass');  }
 
-function findNearestAncestorWithMesh(structureId) {
-  // Walk up the hierarchy to find the closest ancestor that has a loaded mesh
-  let current = idToStructure[structureId]?.parent_structure_id;
+// The mesh that stands for a region: its own or, when it has none, the nearest
+// ancestor's. Null while that is not known yet because a mesh on the way up
+// has not loaded; loadRegionMesh settles it.
+function meshIdForRegion(structureId) {
+  let current = structureId;
   while (current != null) {
     if (meshObjects[current]) return current;
+    if (!failedMeshIds.has(current) && !noMeshIds.has(current)) return null;
     current = idToStructure[current]?.parent_structure_id;
   }
   return null;
 }
 
-// Spotlight one region: its own mesh if it has one, otherwise the nearest
-// ancestor with a loaded mesh. Allen preloads only the data structures, so a
-// region without DANDI data usually has to be fetched here first. Deciding on
-// the ancestor before that fetch resolved (and, from a hash link, never
-// fetching at all) was what let the region and its ancestor race each other
-// for visibility. Descendants are warmed for later navigation but never made
-// visible here: loadMesh dims late arrivals against the current selection.
-async function spotlightRegion(structureId) {
-  const gen = atlasLoadGeneration;
-  const applyToLoaded = () => {
-    const targetId = meshObjects[structureId] ? structureId : findNearestAncestorWithMesh(structureId);
-    syncSceneToSelection(targetId != null ? new Set([targetId]) : new Set());
-  };
+// ── Scene state ─────────────────────────────────────────────────────────────
+//
+// sceneRegionIds is the set of regions the current view spotlights: one for a
+// region view, a dandiset's (or subject's, or session's) regions, the major
+// divisions for the Allen init view, the root for the other atlases' init
+// view. Meshes arrive at any time, so visibility is always derived from this
+// list: syncScene applies it to every loaded mesh, and loadMesh applies it to
+// each mesh as it arrives. Both go through sceneModeFor.
+let sceneRegionIds = [];
+// Bumped by every spotlightRegions call, so one that waited for meshes can
+// tell that the user has moved on to another view.
+let sceneRequest = 0;
 
-  // Immediate pass on what is already loaded so the view responds at once.
-  applyToLoaded();
-
-  if (!meshObjects[structureId]) {
-    await ensureMeshLoaded(structureId);
-    // The selection may have moved on while the mesh was in flight.
-    if (atlasChangedSince(gen) || selectedId !== structureId) return;
-    applyToLoaded();
-    highlightMesh(structureId);
-  }
-
-  for (const id of getDescendantIds(structureId)) {
-    if (!meshObjects[id] && (dataStructureIds.has(id) || ancestorStructureIds.has(id))) {
-      ensureMeshLoaded(id);
-    }
-  }
+// Display mode of one loaded mesh in the current view. regionIds are the
+// spotlighted regions the mesh stands for. A mesh whose regions the user has
+// all unticked in the visibility list is hidden.
+function sceneModeFor(meshId, regionIds = sceneRegionIds.filter(rid => meshIdForRegion(rid) === meshId)) {
+  const mode = decideDisplayMode(meshId, new Set(regionIds.length > 0 ? [meshId] : []));
+  if (mode === 'active' && regionIds.every(rid => hiddenRegionIds.has(rid))) return 'hidden';
+  return mode;
 }
 
-// Scene-level orchestrator. Brings every loaded mesh's display mode into
-// sync with the given selection: walks meshObjects, asks decideDisplayMode
-// for each mesh's intended mode, optionally demotes 'active' to 'hidden'
-// when the user-override callback says so, and dispatches to applyDisplayMode
-// to mutate the material. This single function is called by every view that
-// changes scene state — region, dandiset, subject, session, atlas init — so
-// the visibility policy lives in exactly one place.
-//
-// activeIds: Set of structure IDs that should be displayed as 'active'.
-// For region view this is a singleton; for dandiset/subject/session views
-// it's the set of regions covered by the dandiset/subject/session. For the
-// atlas init view it contains just the root.
-//
-// shouldHideMesh: optional callback (meshId) => boolean. If provided and
-// returns true for a given mesh, the mesh's mode is demoted to 'hidden'
-// even if it's in activeIds. Used by dandiset/subject/session views to
-// honor per-region visibility toggles in the right-panel overlay.
-//
-// Display mode dispatch (per mesh, computed by decideDisplayMode):
-// - Allen root: always 'glass', regardless of selection.
-// - Macaque root in activeIds (atlas init view only): 'active' (solid opaque).
-// - Macaque root not in activeIds: 'silhouette' (fresnel rim).
-// - Active data mesh (and not user-hidden): 'active'.
-// - Active data mesh that is user-hidden: 'hidden'.
-// - Non-active mesh: 'hidden' (on both atlases).
-function syncSceneToSelection(activeIds, shouldHideMesh = null) {
+function syncScene() {
+  const meshToRegions = new Map();
+  for (const rid of sceneRegionIds) {
+    const meshId = meshIdForRegion(rid);
+    if (meshId === null) continue;
+    if (!meshToRegions.has(meshId)) meshToRegions.set(meshId, []);
+    meshToRegions.get(meshId).push(rid);
+  }
   for (const [idStr, mesh] of Object.entries(meshObjects)) {
     const id = parseInt(idStr);
-    let mode = decideDisplayMode(id, activeIds);
-    // Honor per-region user hide toggles (right-panel checkboxes): demote
-    // an 'active' display mode to 'hidden' when the caller says this mesh is
-    // user-hidden.
-    if (mode === 'active' && shouldHideMesh && shouldHideMesh(id)) {
-      mode = 'hidden';
-    }
-    applyDisplayMode(mesh, mode);
+    applyDisplayMode(mesh, sceneModeFor(id, meshToRegions.get(id) || []));
   }
 }
 
-function showAllRegions() {
-  for (const mesh of Object.values(meshObjects)) {
-    restoreOriginal(mesh);
-  }
+// Show only the given regions, loading the meshes that are missing. What is
+// already loaded shows at once and the rest appears as it arrives. Resolves to
+// false if another view or atlas took over the scene in the meantime.
+async function spotlightRegions(structureIds) {
+  const gen = atlasLoadGeneration;
+  const request = ++sceneRequest;
+  const isCurrent = () => request === sceneRequest && !atlasChangedSince(gen);
+
+  sceneRegionIds = structureIds.slice();
+  syncScene();
+
+  const pending = structureIds.filter(rid => meshIdForRegion(rid) === null);
+  let done = 0;
+  showMeshProgress(done, pending.length);
+  await Promise.all(pending.map(async (rid) => {
+    await loadRegionMesh(rid);
+    if (isCurrent()) showMeshProgress(++done, pending.length);
+  }));
+  if (!isCurrent()) return false;
+
+  // A region that turned out to have no mesh of its own falls back to an
+  // ancestor that may have been loaded, and hidden, all along.
+  if (pending.length > 0) syncScene();
+  return true;
+}
+
+function showMeshProgress(done, total) {
+  const el = document.getElementById('mesh-progress');
+  el.classList.toggle('hidden', done >= total);
+  el.textContent = `Loading regions: ${done} of ${total}`;
 }
 
 function computeDandisetSubjectCounts(dandisetId) {
@@ -1485,44 +1458,17 @@ async function enterDandisetView(dandisetId, { pushState = true, initialSubjectD
 
     const structureIds = dandisetToStructures[dandisetId] || [];
     dandisetViewRegionIds = structureIds.slice();
-    const activeSet = new Set(structureIds);
 
-    // Ensure meshes are loaded for all structures in this dandiset
-    const gen = atlasLoadGeneration;
-    const toLoad = [];
-    for (const sid of structureIds) {
-      if (!meshObjects[sid] && !failedMeshIds.has(sid) && !noMeshIds.has(sid)) {
-        toLoad.push(ensureMeshLoaded(sid));
-      }
-    }
-    if (toLoad.length > 0) await Promise.all(toLoad);
-    if (atlasChangedSince(gen)) return;
-
-    // Build mapping: meshId -> [regionIds it represents]
-    const meshToRegions = new Map();
-    for (const sid of structureIds) {
-      const meshId = meshObjects[sid] ? sid : findNearestAncestorWithMesh(sid);
-      if (meshId) {
-        activeSet.add(meshId);
-        if (!meshToRegions.has(meshId)) meshToRegions.set(meshId, []);
-        meshToRegions.get(meshId).push(sid);
-      }
-    }
-
-    // Sync scene: active regions get 'active' display mode, root gets
-    // atlas-appropriate mode, everything else is hidden. Honors per-region
-    // visibility toggles via the shouldHideMesh callback.
-    syncSceneToSelection(activeSet, (meshId) => {
-      const regions = meshToRegions.get(meshId) || [meshId];
-      return regions.every(rid => hiddenRegionIds.has(rid));
-    });
+    // Not awaited: the panel is useful before the last mesh has arrived.
+    spotlightRegions(structureIds);
 
     // Awaited so that callers (applyURLState in particular) can rely on the
     // panel's cards being in the DOM when this resolves. The render waits on
     // the electrode fetch, so without the await a subject deep link would
     // look for its card before the card exists.
+    const gen = atlasLoadGeneration;
     await updateDandisetPanel(dandisetId, structureIds, { initialSubjectDir });
-    if (atlasChangedSince(gen)) return;
+    if (atlasChangedSince(gen) || selectedDandiset !== dandisetId) return;
     filterTreeByDandiset(dandisetId);
     updateTreeBadges();
     syncTreeCheckboxes();
@@ -1617,9 +1563,8 @@ function transitionView(newView, work) {
 //
 // The scene and the right panel go through enterRegionView(root), the same
 // path loadAtlas takes, so the init view looks the same however it was
-// reached: Allen shows its "frosted brain" (enterRegionView calls
-// showAllRegions for the Allen root), the other atlases show only the root,
-// and the panel lists every dandiset in the atlas.
+// reached: Allen shows its major divisions, the other atlases show only the
+// root, and the panel lists every dandiset in the atlas.
 function enterInitView({ pushState = false } = {}) {
   transitionView('init', () => {
     selectedDandiset = null;
@@ -1711,7 +1656,7 @@ async function updateDandisetPanel(dandisetId, structureIds, { initialSubjectDir
   // Pre-fetch electrode data for this dandiset (lazy, cached)
   const gen = atlasLoadGeneration;
   await fetchElectrodes(dandisetId);
-  if (atlasChangedSince(gen)) return;
+  if (atlasChangedSince(gen) || selectedDandiset !== dandisetId) return;
 
   const title = dandisetTitles[dandisetId] || '';
 
@@ -2064,12 +2009,6 @@ async function updateDandisetPanel(dandisetId, structureIds, { initialSubjectDir
     });
 
     // Region visibility toggles
-    // Find the actual mesh for a region (direct or fallback ancestor)
-    function meshIdForRegion(rid) {
-      if (meshObjects[rid]) return rid;
-      return findNearestAncestorWithMesh(rid);
-    }
-
     // After updating hiddenRegionIds, update the mesh for a given region
     function applyVisibilityToMesh(rid) {
       const meshId = meshIdForRegion(rid);
@@ -2186,40 +2125,6 @@ function spotlightDandisetRegions(structureIds) {
   dandisetViewRegionIds = structureIds.slice();
   syncTreeCheckboxes();
   return spotlightRegions(structureIds);
-}
-
-async function spotlightRegions(structureIds) {
-  const activeSet = new Set(structureIds);
-
-  // Ensure meshes are loaded
-  const gen = atlasLoadGeneration;
-  const toLoad = [];
-  for (const sid of structureIds) {
-    if (!meshObjects[sid] && !failedMeshIds.has(sid) && !noMeshIds.has(sid)) {
-      toLoad.push(ensureMeshLoaded(sid));
-    }
-  }
-  if (toLoad.length > 0) await Promise.all(toLoad);
-  if (atlasChangedSince(gen)) return;
-
-  // Build mapping: meshId -> [regionIds it represents]
-  const meshToRegions = new Map();
-  for (const sid of structureIds) {
-    const meshId = meshObjects[sid] ? sid : findNearestAncestorWithMesh(sid);
-    if (meshId) {
-      activeSet.add(meshId);
-      if (!meshToRegions.has(meshId)) meshToRegions.set(meshId, []);
-      meshToRegions.get(meshId).push(sid);
-    }
-  }
-
-  // Apply scene visibility: active regions get applyActive, root gets atlas-
-  // appropriate display mode (Allen=glass, macaque=silhouette), everything else
-  // is hidden. Honors per-region hide toggles via the shouldHideMesh callback.
-  syncSceneToSelection(activeSet, (meshId) => {
-    const regions = meshToRegions.get(meshId) || [meshId];
-    return regions.every(rid => hiddenRegionIds.has(rid));
-  });
 }
 
 function filterRegionVisibilityRows(regionIds) {
@@ -2545,13 +2450,14 @@ function enterRegionView(structureId, { expandTree = true, pushState = true } = 
       setHash(`region=${structureId}`);
     }
 
-    // Allen "init" view (root selected) is the colorful whole-brain look —
-    // every loaded mesh visible at its natural opacity. Macaque root and any
-    // non-root region get the normal spotlight (only that region visible).
-    if (newView === 'init' && activeAtlas.coordSystem === 'allen') {
-      showAllRegions();
+    // The init view shows the atlas's overview regions, where it names any.
+    // Every other region, and the root of the other atlases, shows on its own.
+    if (newView === 'init' && activeAtlas.overviewRegionIds) {
+      spotlightRegions(activeAtlas.overviewRegionIds);
     } else {
-      spotlightRegion(structureId);
+      spotlightRegions([structureId]).then((current) => {
+        if (current) highlightMesh(structureId);
+      });
       highlightMesh(structureId);
     }
 
@@ -2572,33 +2478,9 @@ function enterRegionView(structureId, { expandTree = true, pushState = true } = 
 function recomputeExtraMeshIds() {
   dandisetExtraMeshIds = new Set();
   for (const rid of dandisetExtraRegionIds) {
-    const meshId = meshObjects[rid] ? rid : findNearestAncestorWithMesh(rid);
-    if (meshId) dandisetExtraMeshIds.add(meshId);
+    const meshId = meshIdForRegion(rid);
+    if (meshId !== null) dandisetExtraMeshIds.add(meshId);
   }
-}
-
-// Reapply the dandiset view's scene state. Used after an extras mutation so
-// the new mesh (or removed mesh) transitions to its correct display mode.
-// Mirrors the activeSet computation in enterDandisetView, over the regions the
-// current view spotlights so a subject or session view keeps its narrower set.
-function refreshDandisetScene() {
-  if (selectedDandiset === null) return;
-  const structureIds = dandisetViewRegionIds;
-  const activeSet = new Set();
-  const meshToRegions = new Map();
-  for (const sid of structureIds) {
-    activeSet.add(sid);
-    const meshId = meshObjects[sid] ? sid : findNearestAncestorWithMesh(sid);
-    if (meshId) {
-      activeSet.add(meshId);
-      if (!meshToRegions.has(meshId)) meshToRegions.set(meshId, []);
-      meshToRegions.get(meshId).push(sid);
-    }
-  }
-  syncSceneToSelection(activeSet, (meshId) => {
-    const regions = meshToRegions.get(meshId) || [meshId];
-    return regions.every(rid => hiddenRegionIds.has(rid));
-  });
 }
 
 // Clear the region-of-interest extras and refresh the cache. Used by any
@@ -2649,12 +2531,12 @@ function syncTreeCheckboxes() {
 // comma-joined hash, and render the stacked region panel. Treats the most
 // recently added id as the "primary" (selectedId) so other code that reads
 // selectedId continues to work.
-async function enterMultiRegionView(ids, { pushState = true, expandTree = true } = {}) {
+function enterMultiRegionView(ids, { pushState = true, expandTree = true } = {}) {
   const uniqueIds = [...new Set(ids)];
   if (uniqueIds.length === 0) { enterInitView({ pushState }); return; }
   if (uniqueIds.length === 1) { enterRegionView(uniqueIds[0], { pushState, expandTree }); return; }
 
-  return transitionView('region', async () => {
+  transitionView('region', () => {
     for (const prevId of selectedRegionIds) unhighlightMesh(prevId);
 
     selectedRegionIds = uniqueIds.slice();
@@ -2669,9 +2551,7 @@ async function enterMultiRegionView(ids, { pushState = true, expandTree = true }
 
     if (pushState) setHash(`region=${uniqueIds.join(',')}`);
 
-    const gen = atlasLoadGeneration;
-    await spotlightRegions(uniqueIds);
-    if (atlasChangedSince(gen)) return;
+    spotlightRegions(uniqueIds);
 
     if (expandTree) {
       for (const rid of uniqueIds) expandToNode(rid);
@@ -3029,19 +2909,19 @@ function createTreeNode(node, depth) {
             overlayCb.checked = checkbox.checked;
             overlayCb.dispatchEvent(new Event('change'));
           } else {
-            refreshDandisetScene();
+            syncScene();
           }
         } else {
           if (checkbox.checked) {
             dandisetExtraRegionIds.add(node.id);
             const gen = atlasLoadGeneration;
-            await ensureMeshLoaded(node.id);
+            await loadRegionMesh(node.id);
             if (atlasChangedSince(gen)) return;
           } else {
             dandisetExtraRegionIds.delete(node.id);
           }
           recomputeExtraMeshIds();
-          refreshDandisetScene();
+          syncScene();
         }
         return;
       }
@@ -3058,7 +2938,6 @@ function createTreeNode(node, depth) {
       if (nextIds.length === 0) enterInitView({ pushState: true });
       else if (nextIds.length === 1) enterRegionView(nextIds[0], { expandTree: false });
       else enterMultiRegionView(nextIds, { expandTree: false });
-      ensureMeshLoaded(node.id);
     });
   }
 
@@ -3110,7 +2989,6 @@ function createTreeNode(node, depth) {
     } else {
       enterRegionView(node.id, { expandTree: false });
     }
-    ensureMeshLoaded(node.id);
     showPanel('details');
   });
 
@@ -3515,7 +3393,7 @@ async function applyURLState() {
   if (!sceneInitialized || wantedKey !== loadedAtlasKey) {
     activeAtlasKey = wantedKey;
     activeAtlas = ATLAS_CONFIGS[wantedKey];
-    await enterAtlas(wantedKey, { pushState: false });
+    await enterAtlas(wantedKey, { pushState: false, initView: params.size === 0 });
     if (params.size === 0) return;
   } else if (document.body.classList.contains('landing-active')) {
     // Forward from the landing into the atlas that is already loaded.
@@ -3551,8 +3429,13 @@ async function applyURLState() {
     if (ids.length === 1) {
       enterRegionView(ids[0], { expandTree: true, pushState: false });
     } else if (ids.length > 1) {
-      await enterMultiRegionView(ids, { expandTree: true, pushState: false });
+      enterMultiRegionView(ids, { expandTree: true, pushState: false });
+    } else {
+      enterInitView();
     }
+  } else {
+    // Nothing in this atlas matches the link.
+    enterInitView();
   }
 }
 

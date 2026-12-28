@@ -9,7 +9,7 @@
   <a href="data/last_updated.json"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fdandi%2Fdandi-atlas%2Fmain%2Fdata%2Flast_updated.json&query=%24.date&label=data%20updated&color=blue" alt="Data last updated"></a>
 </p>
 
-Interactive 3D viewer for finding data in the [DANDI Archive](https://dandiarchive.org) by brain region. Regions come from standard reference atlases and are shaded by how much data covers them, and selecting one lists the dandisets, subjects, and sessions that recorded there. Where a session provides electrode coordinates, the individual contacts are drawn in the same 3D space.
+Interactive 3D viewer for finding data in the [DANDI Archive](https://dandiarchive.org) by brain region. Regions come from standard reference atlases, and selecting one lists the dandisets, subjects, and sessions that recorded there. Where a session provides electrode coordinates, the individual contacts are drawn in the same 3D space.
 
 Live at **[atlas.dandiarchive.org](https://atlas.dandiarchive.org)**. There is a [blog post](https://about.dandiarchive.org/blog/2026/02/24/introducing-dandi-atlas-explorer-explore-the-dandi-archive-in-3d/) introducing the project, and a [demo video](https://www.youtube.com/watch?v=D8514CLVXYo) walking through what the viewer can do.
 
@@ -35,7 +35,7 @@ Coverage differs a great deal between them, and the Allen CCF is by far the most
 
 ## What the Viewer Does
 
-- Renders atlas region meshes with Three.js, colored by the atlas convention and shaded by how many files are associated with each region.
+- Renders atlas region meshes with Three.js, colored by the atlas convention. The Allen CCF opens on its 12 major divisions, and other regions load when a view shows them.
 - Lets you click a region to isolate it, dimming everything else, and shows the associated dandisets in the right sidebar with direct links to DANDI.
 - Provides a searchable, collapsible hierarchy tree in the left sidebar, with badges for direct and total counts per structure.
 - Drills from a dandiset down to its subjects and then to individual sessions, filtering the tree as you go.
