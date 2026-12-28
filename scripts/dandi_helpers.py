@@ -618,8 +618,12 @@ def build_dandi_regions(dandiset_assets, id_to_structure, parent_map):
 
     Aggregates per-structure counts and propagates to ancestors.
     Returns a dict of structure_id_str -> region info.
+
+    Files are collected as sets of asset IDs, not as running totals. A file
+    usually covers several regions, so adding up the counts of a region's
+    descendants counts that file once per descendant.
     """
-    # Direct counts: structure_id -> {dandisets: set, file_count: int}
+    # Direct data: structure_id -> {dandisets: set, files: set of asset IDs}
     region_data = {}
 
     for dandiset_id, assets in dandiset_assets.items():
@@ -629,9 +633,9 @@ def build_dandi_regions(dandiset_assets, id_to_structure, parent_map):
                 if sid not in id_to_structure:
                     continue
                 if sid not in region_data:
-                    region_data[sid] = {"dandisets": set(), "file_count": 0}
+                    region_data[sid] = {"dandisets": set(), "files": set()}
                 region_data[sid]["dandisets"].add(dandiset_id)
-                region_data[sid]["file_count"] += 1
+                region_data[sid]["files"].add((dandiset_id, asset["asset_id"]))
 
     # Build children map
     children_map = {}
@@ -645,7 +649,7 @@ def build_dandi_regions(dandiset_assets, id_to_structure, parent_map):
     for sid, data in region_data.items():
         aggregate_data[sid] = {
             "total_dandisets": set(data["dandisets"]),
-            "total_file_count": data["file_count"],
+            "total_files": set(data["files"]),
         }
 
     for sid in list(region_data.keys()):
@@ -653,10 +657,10 @@ def build_dandi_regions(dandiset_assets, id_to_structure, parent_map):
             if anc_id not in aggregate_data:
                 aggregate_data[anc_id] = {
                     "total_dandisets": set(),
-                    "total_file_count": 0,
+                    "total_files": set(),
                 }
             aggregate_data[anc_id]["total_dandisets"].update(region_data[sid]["dandisets"])
-            aggregate_data[anc_id]["total_file_count"] += region_data[sid]["file_count"]
+            aggregate_data[anc_id]["total_files"].update(region_data[sid]["files"])
 
     # Convert to JSON-serializable output
     dandi_regions = {}
@@ -667,10 +671,10 @@ def build_dandi_regions(dandiset_assets, id_to_structure, parent_map):
             "acronym": s["acronym"],
             "name": s["name"],
             "color_hex_triplet": s.get("color_hex_triplet", "AAAAAA"),
-            "file_count": direct["file_count"] if direct else 0,
+            "file_count": len(direct["files"]) if direct else 0,
             "dandiset_count": len(direct["dandisets"]) if direct else 0,
             "dandisets": sorted(direct["dandisets"]) if direct else [],
-            "total_file_count": agg["total_file_count"],
+            "total_file_count": len(agg["total_files"]),
             "total_dandiset_count": len(agg["total_dandisets"]),
             "total_dandisets": sorted(agg["total_dandisets"]),
         }
