@@ -205,6 +205,10 @@ let dandisetTitles = {};        // dandiset_id -> title string
 // lists. It is fetched once per page and merged into dandisetTitles, so the
 // per-dandiset DANDI API requests are only needed for IDs the file lacks.
 let dandisetTitlesPromise = null;
+// Entries of data/atlases_index.json: each atlas's key, display name, and the
+// dandisets it covers. Lets search and links reach dandisets that are not in
+// the loaded atlas.
+let atlasIndex = [];
 let dandisetAssets = {};        // dandiset_id -> [{path, asset_id, regions}]
 let selectedDandiset = null;
 let dandisetElectrodes = {};  // cache: dandiset_id -> {asset_id: [[x,y,z], ...]}
@@ -266,6 +270,7 @@ async function fetchJson(url) {
 
 async function loadAtlas(atlasKey, { initView = true } = {}) {
   const gen = ++atlasLoadGeneration;
+  loadedAtlasKey = null;  // the old atlas's data and meshes are cleared below
   activeAtlasKey = atlasKey;
   activeAtlas = ATLAS_CONFIGS[atlasKey];
 
@@ -324,9 +329,9 @@ async function loadAtlas(atlasKey, { initView = true } = {}) {
       .then(r => (r.ok ? r.json() : {}))
       .catch(() => ({}));
   }
-  let graphResp, regionsResp, manifestResp, assetsResp, electrodeManifestResp, titlesResp;
+  let graphResp, regionsResp, manifestResp, assetsResp, electrodeManifestResp, titlesResp, indexResp;
   try {
-    [graphResp, regionsResp, manifestResp, assetsResp, electrodeManifestResp, titlesResp] = await Promise.all([
+    [graphResp, regionsResp, manifestResp, assetsResp, electrodeManifestResp, titlesResp, indexResp] = await Promise.all([
       fetchJson(`${activeAtlas.dataPrefix}structure_graph.json${v}`),
       fetchJson(`${activeAtlas.dataPrefix}dandi_regions.json${v}`),
       fetchJson(`${activeAtlas.dataPrefix}mesh_manifest.json${v}`),
@@ -334,6 +339,8 @@ async function loadAtlas(atlasKey, { initView = true } = {}) {
       // Optional: an atlas without electrode data has no manifest.
       fetchJson(`${activeAtlas.dataPrefix}dandisets_with_electrodes.json${v}`).catch(() => []),
       dandisetTitlesPromise,
+      // Optional: without the index, search covers the loaded atlas only.
+      fetchAtlasIndex().catch(() => []),
     ]);
   } catch (err) {
     // Leave the overlay up with the message so the failure is visible in the
@@ -347,6 +354,7 @@ async function loadAtlas(atlasKey, { initView = true } = {}) {
 
   // Titles fetched at runtime (below) win over the file, so merge under them.
   dandisetTitles = { ...titlesResp, ...dandisetTitles };
+  atlasIndex = indexResp;
 
   structureGraph = graphResp;
   dandiRegions = regionsResp;
@@ -391,6 +399,9 @@ async function loadAtlas(atlasKey, { initView = true } = {}) {
   }
 
   buildHierarchyTree();
+  // The search box keeps its text across an atlas switch, so apply it to the
+  // new tree.
+  runSearch();
 
   updateLoadingText('Loading brain outline...');
   await loadRootMesh(gen);
@@ -425,12 +436,10 @@ async function init() {
   const directEntry = (atlasParam && ATLAS_CONFIGS[atlasParam]) || hasHash;
 
   if (directEntry) {
-    if (atlasParam && ATLAS_CONFIGS[atlasParam]) {
-      activeAtlasKey = atlasParam;
-      activeAtlas = ATLAS_CONFIGS[atlasParam];
-    }
-    await enterAtlas(activeAtlasKey, { pushState: false, initView: !hasHash });
-    if (hasHash) applyURLState();
+    // Uncover the loading overlay now: working out which atlas a link belongs
+    // to can take a request of its own.
+    document.body.classList.remove('landing-active');
+    await applyURLState();
   } else {
     // Bare load: render the landing and defer scene/atlas setup until a card
     // is clicked. The loading overlay is for atlas mesh fetches, not for the
@@ -513,6 +522,23 @@ async function showLastUpdated(elementId, label) {
   el.title = resp.timestamp;
 }
 
+// The landing cards, search, and links to a dandiset all read the index, so
+// the request is shared. A failure is not kept, so the next caller retries.
+let atlasIndexPromise = null;
+
+function fetchAtlasIndex() {
+  if (!atlasIndexPromise) {
+    atlasIndexPromise = dataVersion()
+      .then(v => fetchJson(`data/atlases_index.json?v=${v}`))
+      .then(index => index.atlases)
+      .catch(err => {
+        atlasIndexPromise = null;
+        throw err;
+      });
+  }
+  return atlasIndexPromise;
+}
+
 // The atlas whose data and meshes are currently in the scene. Set when
 // loadAtlas finishes; null until the first atlas has loaded. Lets a return
 // to an atlas from the landing page skip the reload when nothing changed.
@@ -566,9 +592,9 @@ async function setupLanding() {
     console.error('Landing container #atlas-landing-groups not found; app.js may be a stale cached copy.');
     return;
   }
-  let index;
+  let atlases;
   try {
-    index = await fetchJson(`data/atlases_index.json?v=${await dataVersion()}`);
+    atlases = await fetchAtlasIndex();
   } catch (err) {
     console.error('Failed to load atlases_index.json', err);
     return;
@@ -581,14 +607,14 @@ async function setupLanding() {
   // alphabetical sort, so the index file stays in control of which species
   // leads the page.
   const bySpecies = new Map();
-  for (const atlas of index.atlases) {
+  for (const atlas of atlases) {
     const species = atlas.species || 'Other';
     if (!bySpecies.has(species)) bySpecies.set(species, []);
     bySpecies.get(species).push(atlas);
   }
 
   container.innerHTML = '';
-  for (const [species, atlases] of bySpecies) {
+  for (const [species, speciesAtlases] of bySpecies) {
     const group = document.createElement('section');
     group.className = 'atlas-species-group';
     const heading = document.createElement('h2');
@@ -596,7 +622,7 @@ async function setupLanding() {
     heading.textContent = species;
     heading.append(Object.assign(document.createElement('span'), {
       className: 'atlas-species-count',
-      textContent: `${atlases.length} ${plural(atlases.length, 'atlas', 'atlases')}`,
+      textContent: `${speciesAtlases.length} ${plural(speciesAtlases.length, 'atlas', 'atlases')}`,
     }));
     group.appendChild(heading);
 
@@ -605,7 +631,7 @@ async function setupLanding() {
     group.appendChild(grid);
     container.appendChild(group);
 
-    renderAtlasCards(grid, atlases, fmt, plural);
+    renderAtlasCards(grid, speciesAtlases, fmt, plural);
   }
 }
 
@@ -1441,7 +1467,8 @@ async function enterDandisetView(dandisetId, { pushState = true, initialSubjectD
     // Returning to the same dandiset from one of its subject or session views
     // (browser Back) keeps the regions captured on the way in; the sub-views
     // leave selectedRegionIds empty, so recapturing would drop the button.
-    if (selectedDandiset !== dandisetId) {
+    // Going straight to another dandiset, as search does, keeps them too.
+    if (selectedDandiset !== dandisetId && selectedRegionIds.length > 0) {
       previousRegionIdsForDandiset = selectedRegionIds.slice();
     }
 
@@ -1544,6 +1571,7 @@ function filterTreeByDandiset(dandisetId) {
 function transitionView(newView, work) {
   currentView = newView;
   dandisetRegionFilter = null;
+  hideLinkNotice();
   // Clear every selected tree row (multi-select can mark more than one). Each
   // per-view function re-adds .selected on the rows it owns.
   document.querySelectorAll('.tree-node-content.selected').forEach(el => el.classList.remove('selected'));
@@ -3030,19 +3058,109 @@ function expandToNode(structureId) {
 }
 
 // ── Search ─────────────────────────────────────────────────────────────────
+// One box searches two things: brain regions, by filtering the tree, and
+// dandisets, which are listed above the tree.
 function setupSearch() {
   const searchBox = document.getElementById('search-box');
   let debounceTimer;
 
   searchBox.addEventListener('input', () => {
     clearTimeout(debounceTimer);
-    debounceTimer = setTimeout(() => {
-      const query = searchBox.value.trim().toLowerCase();
-      filterTree(query);
-    }, 200);
+    debounceTimer = setTimeout(runSearch, 200);
+  });
+
+  // Enter opens a dandiset typed or pasted by number.
+  searchBox.addEventListener('keydown', (e) => {
+    if (e.key !== 'Enter' || !/^\d{6}$/.test(searchQuery())) return;
+    clearTimeout(debounceTimer);
+    runSearch();
+    document.querySelector('#search-results .search-result')?.click();
+  });
+
+  document.getElementById('search-results').addEventListener('click', (e) => {
+    const result = e.target.closest('.search-result');
+    if (result) openSearchResult(result.dataset.atlasKey, result.dataset.dandisetId);
   });
 }
 
+// The search box's text in lower case. A pasted reference such as
+// "DANDI:000021" or a dandiarchive.org URL is reduced to the number.
+function searchQuery() {
+  const text = document.getElementById('search-box').value.trim().toLowerCase();
+  const reference = text.match(/(?:dandi:|dandiset\/)(\d{6})/);
+  return reference ? reference[1] : text;
+}
+
+function runSearch() {
+  const query = searchQuery();
+  const regionCount = filterTree(query);
+  const dandisetCount = renderDandisetResults(query);
+
+  const empty = document.getElementById('search-empty');
+  empty.classList.toggle('hidden', !query || regionCount > 0);
+  empty.textContent = dandisetCount > 0
+    ? 'No brain regions match.'
+    : `No brain regions or dandisets match \u201c${query}\u201d.`;
+}
+
+// List the dandisets whose number or title contains every word of the query:
+// those in the loaded atlas first, then those in other atlases. A dandiset in
+// several atlases gets a row for each. Returns the number of rows.
+function renderDandisetResults(query) {
+  const container = document.getElementById('search-results');
+  // One letter matches nearly every title.
+  const words = query.length > 1 ? query.split(/\s+/) : [];
+  const matches = (did) => {
+    const text = `${did} ${dandisetTitles[did] || ''}`.toLowerCase();
+    return words.length > 0 && words.every(word => text.includes(word));
+  };
+
+  const here = Object.keys(dandisetToStructures).filter(matches).sort()
+    .map(did => ({ did, atlasKey: activeAtlasKey }));
+  const elsewhere = atlasIndex
+    .filter(atlas => atlas.key !== activeAtlasKey && ATLAS_CONFIGS[atlas.key])
+    .flatMap(atlas => atlas.dandisets
+      .filter(matches)
+      .map(did => ({ did, atlasKey: atlas.key, atlasName: atlas.name })));
+
+  const row = ({ did, atlasKey, atlasName }) => `
+    <button type="button" class="search-result" data-atlas-key="${escapeHtml(atlasKey)}" data-dandiset-id="${escapeHtml(did)}">
+      <span class="search-result-top">
+        <span class="search-result-id">${escapeHtml(did)}</span>
+        ${atlasName ? `<span class="search-result-atlas">${escapeHtml(atlasName)}</span>` : ''}
+      </span>
+      <span class="search-result-title">${escapeHtml(dandisetTitles[did] || '')}</span>
+    </button>`;
+  const group = (heading, rows) => (rows.length === 0 ? '' : `
+    <h3 class="search-results-heading">${heading} (${rows.length})</h3>${rows.map(row).join('')}`);
+
+  container.innerHTML = group('Dandisets', here) + group('Dandisets in other atlases', elsewhere);
+  container.scrollTop = 0;
+  const count = here.length + elsewhere.length;
+  container.classList.toggle('hidden', count === 0);
+  return count;
+}
+
+function openSearchResult(atlasKey, dandisetId) {
+  // The tree is about to show the dandiset's regions, which the search text
+  // would hide.
+  document.getElementById('search-box').value = '';
+  runSearch();
+
+  if (atlasKey === loadedAtlasKey) {
+    enterDandisetView(dandisetId);
+  } else {
+    const url = new URL(window.location);
+    url.searchParams.set('atlas', atlasKey);
+    url.hash = `dandiset=${dandisetId}`;
+    history.pushState(null, '', url);
+    applyURLState();
+  }
+  showPanel('details');
+}
+
+// Hide the tree rows that do not match and are not on the way to one that
+// does. Returns the number of matching regions.
 function filterTree(query) {
   const container = document.getElementById('hierarchy-tree');
 
@@ -3051,7 +3169,7 @@ function filterTree(query) {
     container.querySelectorAll('.tree-node').forEach(n => {
       n.classList.remove('search-hidden');
     });
-    return;
+    return 0;
   }
 
   // First expand the entire tree so we can search all nodes
@@ -3060,6 +3178,7 @@ function filterTree(query) {
   // Mark matching nodes
   const allNodes = container.querySelectorAll('.tree-node');
   const matchingIds = new Set();
+  let matchCount = 0;
 
   // Find which structure IDs match
   for (const [sid, region] of Object.entries(dandiRegions)) {
@@ -3085,6 +3204,7 @@ function filterTree(query) {
       (s.name && s.name.toLowerCase().includes(query))
     ) {
       matchingIds.add(id);
+      matchCount++;
       let current = s.parent_structure_id;
       while (current != null) {
         matchingIds.add(current);
@@ -3101,6 +3221,7 @@ function filterTree(query) {
       n.classList.add('search-hidden');
     }
   });
+  return matchCount;
 }
 
 function expandAllForSearch() {
@@ -3375,6 +3496,43 @@ function setHash(hash) {
   history.pushState(null, '', '#' + hash);
 }
 
+// The atlas to open for a link to a dandiset: the one the link asks for if it
+// covers the dandiset, otherwise the first one that does.
+async function atlasForDandiset(dandisetId, wantedKey) {
+  let atlases;
+  try {
+    atlases = await fetchAtlasIndex();
+  } catch {
+    return wantedKey;
+  }
+  const keys = atlases
+    .filter(atlas => ATLAS_CONFIGS[atlas.key] && atlas.dandisets.includes(dandisetId))
+    .map(atlas => atlas.key);
+  return keys.length === 0 || keys.includes(wantedKey) ? wantedKey : keys[0];
+}
+
+// A line above the right panel that explains why a link opened something other
+// than what it asked for. The next change of view removes it.
+function showLinkNotice(text) {
+  document.getElementById('link-notice-text').textContent = text;
+  document.getElementById('link-notice').classList.remove('hidden');
+}
+
+function hideLinkNotice() {
+  document.getElementById('link-notice').classList.add('hidden');
+}
+
+document.getElementById('link-notice-close').addEventListener('click', hideLinkNotice);
+
+function atlasSwitchNotice(dandisetId, fromKey, toKey) {
+  const name = (key) => atlasIndex.find(atlas => atlas.key === key)?.name || key;
+  const others = atlasIndex
+    .filter(atlas => atlas.key !== toKey && ATLAS_CONFIGS[atlas.key] && atlas.dandisets.includes(dandisetId))
+    .map(atlas => atlas.name);
+  return `Dandiset ${dandisetId} has no regions in ${name(fromKey)}, so the viewer opened ${name(toKey)}.`
+    + (others.length > 0 ? ` It is also in ${others.join(' and ')}.` : '');
+}
+
 async function applyURLState() {
   // URLSearchParams handles URL-decoding and edge cases like '=' in values.
   // location.hash includes the leading '#' which URLSearchParams doesn't want.
@@ -3389,11 +3547,33 @@ async function applyURLState() {
     showLanding();
     return;
   }
-  const wantedKey = atlasKey || activeAtlasKey;
+
+  const did = params.get('dandiset');
+  let wantedKey = atlasKey || activeAtlasKey;
+  let switchedFrom = null;
+  if (did) {
+    const href = location.href;
+    const key = await atlasForDandiset(did, wantedKey);
+    // The user went somewhere else in the meantime.
+    if (location.href !== href) return;
+    if (key !== wantedKey) {
+      // A link that names no atlas was not wrong about it.
+      if (atlasKey) switchedFrom = atlasKey;
+      wantedKey = key;
+      // Region IDs mean different things in different atlases.
+      params.delete('region');
+      const url = new URL(location);
+      url.searchParams.set('atlas', key);
+      url.hash = params;
+      history.replaceState(null, '', url);
+    }
+  }
   if (!sceneInitialized || wantedKey !== loadedAtlasKey) {
     activeAtlasKey = wantedKey;
     activeAtlas = ATLAS_CONFIGS[wantedKey];
     await enterAtlas(wantedKey, { pushState: false, initView: params.size === 0 });
+    // The load failed, or another one replaced it.
+    if (loadedAtlasKey !== wantedKey) return;
     if (params.size === 0) return;
   } else if (document.body.classList.contains('landing-active')) {
     // Forward from the landing into the atlas that is already loaded.
@@ -3410,7 +3590,6 @@ async function applyURLState() {
     return;
   }
 
-  const did = params.get('dandiset');
   const region = params.get('region');
   const subject = params.get('subject');
   const session = params.get('session');
@@ -3424,6 +3603,9 @@ async function applyURLState() {
     if (subject) {
       enterSubjectViewFromURL(did, subject, session || null);
     }
+    if (switchedFrom && selectedDandiset === did) {
+      showLinkNotice(atlasSwitchNotice(did, switchedFrom, wantedKey));
+    }
   } else if (region) {
     const ids = region.split(',').map(x => parseInt(x)).filter(x => idToStructure[x]);
     if (ids.length === 1) {
@@ -3436,6 +3618,7 @@ async function applyURLState() {
   } else {
     // Nothing in this atlas matches the link.
     enterInitView();
+    if (did) showLinkNotice(`Dandiset ${did} has no brain region data in any of these atlases.`);
   }
 }
 
