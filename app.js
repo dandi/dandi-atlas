@@ -3095,6 +3095,8 @@ function runSearch() {
   const query = searchQuery();
   const regionCount = filterTree(query);
   const dandisetCount = renderDandisetResults(query);
+  // With no regions to show, the list may use the tree's space as well.
+  document.getElementById('search-results').classList.toggle('full-height', regionCount === 0);
 
   const empty = document.getElementById('search-empty');
   empty.classList.toggle('hidden', !query || regionCount > 0);

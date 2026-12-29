@@ -136,6 +136,10 @@ body {
   border-bottom: 1px solid var(--border-color);
 }
 
+.search-results.full-height {
+  max-height: none;
+}
+
 .search-results.hidden,
 .search-empty.hidden,
 .link-notice.hidden {
