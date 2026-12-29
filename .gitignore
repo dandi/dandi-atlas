@@ -35,6 +35,11 @@ atlas_sources/
 # Playwright render diagnostics
 debug_output/
 
+# Tests
+tests/node_modules/
+tests/test-results/
+tests/playwright-report/
+
 # uv project scaffolding (kept out of the repo; callers use uv run --with)
 /pyproject.toml
 /uv.lock

@@ -67,6 +67,19 @@ python -m http.server 8000
 
 Then open [http://localhost:8000](http://localhost:8000). A server is required rather than opening `index.html` from disk, because the app uses ES modules and `fetch`.
 
+## Running the Tests
+
+The tests run on every pull request. They need Node.js and Python, and they start their own local server.
+
+```bash
+cd tests
+npm ci
+npx playwright install --only-shell chromium    # first time only
+npx playwright test
+```
+
+`viewer.spec.js` opens the viewer in a browser and checks views, links, search, and changing views while meshes are still loading. `data.spec.js` checks the committed data: that no file is counted twice, that the counts match the file list, and that electrodes lie in the regions that their files name. Expected results come from the data files, so the nightly update does not break the tests.
+
 ## Updating the Data
 
 A [nightly GitHub Actions workflow](.github/workflows/update-data.yml) runs at 03:00 UTC, refreshes each atlas in turn, rebuilds the landing-page index and the dandiset title map, and commits any changes. Each atlas is allowed to fail without taking the others down, and the run is only marked failed if every atlas fails. You can also trigger it manually from the Actions tab and choose `full` instead of `incremental` for a complete rebuild.
@@ -116,7 +129,8 @@ The Allen pipeline predates this arrangement. `update_data.py --mode full` rebui
 │       ├── mesh_manifest.json       # Which regions have meshes
 │       ├── meshes/*.glb             # Region meshes (committed)
 │       └── electrodes/*.json        # Electrode coordinates per dandiset
-└── scripts/                         # Build and update pipeline
+├── scripts/                         # Build and update pipeline
+└── tests/                           # Playwright tests
 ```
 
 ## Data Sources
