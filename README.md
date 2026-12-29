@@ -38,6 +38,7 @@ Coverage differs a great deal between them, and the Allen CCF is by far the most
 - Renders atlas region meshes with Three.js, colored by the atlas convention. The Allen CCF opens on its 12 major divisions, and other regions load when a view shows them.
 - Lets you click a region to isolate it, dimming everything else, and shows the associated dandisets in the right sidebar with direct links to DANDI.
 - Provides a searchable, collapsible hierarchy tree in the left sidebar, with badges for direct and total counts per structure.
+- Searches dandisets by number or title from the same box, including dandisets that are only in another atlas.
 - Drills from a dandiset down to its subjects and then to individual sessions, filtering the tree as you go.
 - Draws electrode positions as points for sessions that record them, with separate opacity sliders for regions and electrodes so contacts inside a structure stay visible.
 - Snaps the camera to dorsal, ventral, anterior, posterior, left, and right views.
@@ -51,6 +52,8 @@ The current view lives in the URL hash, so any state can be linked or bookmarked
 #dandiset=000017&subject=sub-M1                    subject view
 #dandiset=000017&subject=sub-M1&session=<assetId>  session view
 ```
+
+If a link names a dandiset that has no regions in the chosen atlas, the viewer opens the first atlas that includes the dandiset and says so above the details panel.
 
 ## Running Locally
 

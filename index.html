@@ -9,7 +9,7 @@
        touch icon is the one variant with a solid navy background. -->
   <link rel="icon" href="favicon.ico" sizes="any">
   <link rel="apple-touch-icon" href="apple-touch-icon.png">
-  <link rel="stylesheet" href="style.css?v=14">
+  <link rel="stylesheet" href="style.css?v=15">
 </head>
 <body class="landing-active" data-panel="regions">
   <!-- GitHub mark, defined once and referenced by <use> from both the landing
@@ -62,7 +62,7 @@
         <option value="mebrains">MEBRAINS (Macaque)</option>
         <option value="whs_sd">WHS-SD v4 (Rat)</option>
       </select>
-      <input type="text" id="search-box" placeholder="Search regions..." autocomplete="off">
+      <input type="text" id="search-box" placeholder="Search regions or dandisets..." aria-label="Search regions or dandisets" autocomplete="off">
     </div>
     <div id="dandiset-filter-bar" class="dandiset-filter-bar hidden">
       <span id="dandiset-filter-label"></span>
@@ -72,6 +72,9 @@
       <span id="subject-filter-label"></span>
       <button id="subject-filter-clear" title="Clear subject filter">&times;</button>
     </div>
+    <!-- Dandisets that match the search box; regions are matched in the tree. -->
+    <div id="search-results" class="search-results hidden"></div>
+    <p id="search-empty" class="search-empty hidden" role="status"></p>
     <div id="hierarchy-tree" class="tree-container"></div>
     <div id="resize-handle" class="resize-handle"></div>
   </aside>
@@ -133,6 +136,11 @@
     <div class="sidebar-header">
       <h2>Region Details</h2>
     </div>
+    <!-- Says why a link opened something other than what it asked for. -->
+    <div id="link-notice" class="link-notice hidden" role="status">
+      <span id="link-notice-text"></span>
+      <button type="button" id="link-notice-close" aria-label="Dismiss" title="Dismiss">&times;</button>
+    </div>
     <div id="region-panel" class="region-panel">
       <p class="placeholder-text">Click a brain region to view details and associated DANDI datasets.</p>
     </div>
@@ -146,6 +154,6 @@
     }
   }
   </script>
-  <script type="module" src="app.js?v=37"></script>
+  <script type="module" src="app.js?v=38"></script>
 </body>
 </html>
