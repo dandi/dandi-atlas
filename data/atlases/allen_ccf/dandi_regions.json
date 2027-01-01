@@ -57,8 +57,8 @@
     "acronym": "VISp",
     "name": "Primary visual area",
     "color_hex_triplet": "08858C",
-    "file_count": 2270,
-    "dandiset_count": 22,
+    "file_count": 2310,
+    "dandiset_count": 23,
     "dandisets": [
       "000017",
       "000021",
@@ -81,10 +81,11 @@
       "001701",
       "001791",
       "001876",
-      "002105"
+      "002105",
+      "002178"
     ],
-    "total_file_count": 2516,
-    "total_dandiset_count": 32,
+    "total_file_count": 2556,
+    "total_dandiset_count": 33,
     "total_dandisets": [
       "000017",
       "000021",
@@ -117,7 +118,8 @@
       "001701",
       "001791",
       "001876",
-      "002105"
+      "002105",
+      "002178"
     ]
   },
   "409": {
@@ -717,8 +719,8 @@
       "001417",
       "001637"
     ],
-    "total_file_count": 1495,
-    "total_dandiset_count": 22,
+    "total_file_count": 1535,
+    "total_dandiset_count": 23,
     "total_dandisets": [
       "000017",
       "000021",
@@ -741,7 +743,8 @@
       "001421",
       "001568",
       "001637",
-      "001701"
+      "001701",
+      "002178"
     ]
   },
   "741": {
@@ -2803,8 +2806,8 @@
     "acronym": "PO",
     "name": "Posterior complex of the thalamus",
     "color_hex_triplet": "FF909F",
-    "file_count": 215,
-    "dandiset_count": 12,
+    "file_count": 255,
+    "dandiset_count": 13,
     "dandisets": [
       "000017",
       "000021",
@@ -2817,10 +2820,11 @@
       "001260",
       "001326",
       "001417",
-      "001637"
+      "001637",
+      "002178"
     ],
-    "total_file_count": 215,
-    "total_dandiset_count": 12,
+    "total_file_count": 255,
+    "total_dandiset_count": 13,
     "total_dandisets": [
       "000017",
       "000021",
@@ -2833,7 +2837,8 @@
       "001260",
       "001326",
       "001417",
-      "001637"
+      "001637",
+      "002178"
     ]
   },
   "629": {
@@ -8713,8 +8718,8 @@
     "dandisets": [
       "001172"
     ],
-    "total_file_count": 7421,
-    "total_dandiset_count": 43,
+    "total_file_count": 7461,
+    "total_dandiset_count": 44,
     "total_dandisets": [
       "000017",
       "000021",
@@ -8758,7 +8763,8 @@
       "001876",
       "001960",
       "002050",
-      "002105"
+      "002105",
+      "002178"
     ]
   },
   "671": {
@@ -12180,8 +12186,8 @@
       "000021",
       "000022"
     ],
-    "total_file_count": 6132,
-    "total_dandiset_count": 33,
+    "total_file_count": 6172,
+    "total_dandiset_count": 34,
     "total_dandisets": [
       "000017",
       "000021",
@@ -12215,7 +12221,8 @@
       "001701",
       "001791",
       "001876",
-      "002105"
+      "002105",
+      "002178"
     ]
   },
   "480149258": {
@@ -13081,8 +13088,8 @@
     "file_count": 0,
     "dandiset_count": 0,
     "dandisets": [],
-    "total_file_count": 10104,
-    "total_dandiset_count": 66,
+    "total_file_count": 10144,
+    "total_dandiset_count": 67,
     "total_dandisets": [
       "000003",
       "000017",
@@ -13149,7 +13156,8 @@
       "002096",
       "002100",
       "002101",
-      "002105"
+      "002105",
+      "002178"
     ]
   },
   "688": {
@@ -13159,8 +13167,8 @@
     "file_count": 0,
     "dandiset_count": 0,
     "dandisets": [],
-    "total_file_count": 10346,
-    "total_dandiset_count": 67,
+    "total_file_count": 10386,
+    "total_dandiset_count": 68,
     "total_dandisets": [
       "000003",
       "000017",
@@ -13228,7 +13236,8 @@
       "002096",
       "002100",
       "002101",
-      "002105"
+      "002105",
+      "002178"
     ]
   },
   "567": {
@@ -13238,8 +13247,8 @@
     "file_count": 0,
     "dandiset_count": 0,
     "dandisets": [],
-    "total_file_count": 10933,
-    "total_dandiset_count": 71,
+    "total_file_count": 10973,
+    "total_dandiset_count": 72,
     "total_dandisets": [
       "000003",
       "000017",
@@ -13311,7 +13320,8 @@
       "002100",
       "002101",
       "002105",
-      "002170"
+      "002170",
+      "002178"
     ]
   },
   "8": {
@@ -13321,8 +13331,8 @@
     "file_count": 0,
     "dandiset_count": 0,
     "dandisets": [],
-    "total_file_count": 12085,
-    "total_dandiset_count": 76,
+    "total_file_count": 12125,
+    "total_dandiset_count": 77,
     "total_dandisets": [
       "000003",
       "000017",
@@ -13399,7 +13409,8 @@
       "002100",
       "002101",
       "002105",
-      "002170"
+      "002170",
+      "002178"
     ]
   },
   "997": {
@@ -13409,8 +13420,8 @@
     "file_count": 0,
     "dandiset_count": 0,
     "dandisets": [],
-    "total_file_count": 12745,
-    "total_dandiset_count": 78,
+    "total_file_count": 12785,
+    "total_dandiset_count": 79,
     "total_dandisets": [
       "000003",
       "000017",
@@ -13489,7 +13500,8 @@
       "002100",
       "002101",
       "002105",
-      "002170"
+      "002170",
+      "002178"
     ]
   },
   "239": {
@@ -13526,8 +13538,8 @@
     "file_count": 0,
     "dandiset_count": 0,
     "dandisets": [],
-    "total_file_count": 1313,
-    "total_dandiset_count": 21,
+    "total_file_count": 1353,
+    "total_dandiset_count": 22,
     "total_dandisets": [
       "000017",
       "000021",
@@ -13549,7 +13561,8 @@
       "001417",
       "001568",
       "001637",
-      "001701"
+      "001701",
+      "002178"
     ]
   },
   "1129": {
@@ -13559,8 +13572,8 @@
     "file_count": 0,
     "dandiset_count": 0,
     "dandisets": [],
-    "total_file_count": 1921,
-    "total_dandiset_count": 25,
+    "total_file_count": 1961,
+    "total_dandiset_count": 26,
     "total_dandisets": [
       "000017",
       "000021",
@@ -13586,7 +13599,8 @@
       "001510",
       "001568",
       "001637",
-      "001701"
+      "001701",
+      "002178"
     ]
   },
   "343": {
@@ -13596,8 +13610,8 @@
     "file_count": 0,
     "dandiset_count": 0,
     "dandisets": [],
-    "total_file_count": 2977,
-    "total_dandiset_count": 28,
+    "total_file_count": 3017,
+    "total_dandiset_count": 29,
     "total_dandisets": [
       "000017",
       "000021",
@@ -13626,7 +13640,8 @@
       "001637",
       "001687",
       "001701",
-      "001777"
+      "001777",
+      "002178"
     ]
   },
   "822": {
@@ -14111,8 +14126,8 @@
     "file_count": 0,
     "dandiset_count": 0,
     "dandisets": [],
-    "total_file_count": 663,
-    "total_dandiset_count": 18,
+    "total_file_count": 703,
+    "total_dandiset_count": 19,
     "total_dandisets": [
       "000017",
       "000021",
@@ -14131,7 +14146,8 @@
       "001417",
       "001568",
       "001637",
-      "001701"
+      "001701",
+      "002178"
     ]
   },
   "141": {
